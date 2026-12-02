@@ -1,0 +1,512 @@
+{
+  "date": "2026-11-29",
+  "repositories": [
+    {
+      "repo": "shunshi-ai/fate-bench",
+      "url": "https://github.com/shunshi-ai/fate-bench",
+      "role": "case_benchmark",
+      "note": "紫微字段筛选与题目分层，保留原始出处；八字并列资料不进算法。",
+      "documents": [
+        {
+          "path": "README_zh.md",
+          "url": "https://github.com/shunshi-ai/fate-bench/blob/main/README_zh.md",
+          "local_present": true
+        },
+        {
+          "path": "data/fate_bench.jsonl",
+          "url": "https://github.com/shunshi-ai/fate-bench/blob/main/data/fate_bench.jsonl",
+          "local_present": true
+        },
+        {
+          "path": "data/cases.json",
+          "url": "https://github.com/shunshi-ai/fate-bench/blob/main/data/cases.json",
+          "local_present": true
+        },
+        {
+          "path": "data/hkjfma_qa.json",
+          "url": "https://github.com/shunshi-ai/fate-bench/blob/main/data/hkjfma_qa.json",
+          "local_present": true
+        },
+        {
+          "path": "data/human_baseline.json",
+          "url": "https://github.com/shunshi-ai/fate-bench/blob/main/data/human_baseline.json",
+          "local_present": true
+        }
+      ],
+      "source_state": "local_checkout",
+      "commit": "0a6e47c2f9efc927cc6a9f46e001768a2898175c",
+      "license_files": [
+        "LICENSE-CODE",
+        "LICENSE-DATA"
+      ]
+    },
+    {
+      "repo": "DestinyLinker/MingLi-Bench",
+      "url": "https://github.com/DestinyLinker/MingLi-Bench",
+      "role": "mixed_benchmark_crosscheck",
+      "note": "2022–2025 竞赛题，数据预排有紫微与八字；仪表与 fate-bench 中同源题做对照，不能视为独立新命例。",
+      "documents": [
+        {
+          "path": "data/data.json",
+          "url": "https://github.com/DestinyLinker/MingLi-Bench/blob/main/data/data.json",
+          "local_present": false
+        },
+        {
+          "path": "data/fortune_api_results.json",
+          "url": "https://github.com/DestinyLinker/MingLi-Bench/blob/main/data/fortune_api_results.json",
+          "local_present": false
+        }
+      ],
+      "commit": "b7433280fd86d7a7c27debbc47d0303c218f0bfd",
+      "source_state": "checkout_reviewed"
+    },
+    {
+      "repo": "ChenJiangxi/BaziQA",
+      "url": "https://github.com/ChenJiangxi/BaziQA",
+      "role": "competition_crosscheck",
+      "note": "仓库含 2010–2026 竞赛题与 17 批预排紫微盘。题目、答案和排盘来源分别登记，同一竞赛题合并审计。",
+      "documents": [],
+      "commit": "3bad3deaa5aa3a191c9c68b4d8b17f46decff45e",
+      "source_state": "checkout_reviewed"
+    },
+    {
+      "repo": "chenmisss/mingli-benchmark",
+      "url": "https://github.com/chenmisss/mingli-benchmark",
+      "role": "reference_only",
+      "note": "混合基准；无可核紫微专属字段时暂缓算法接入。",
+      "documents": [],
+      "commit": "baedb3d12db1d2081065efb708ff98e05bc561cb",
+      "source_state": "remote_head_verified"
+    },
+    {
+      "repo": "Coaixy/bazi-case-list",
+      "url": "https://github.com/Coaixy/bazi-case-list",
+      "role": "excluded_other_system",
+      "note": "八字案例。",
+      "documents": [],
+      "source_state": "local_checkout",
+      "commit": "38ebdb8e99ffaabc8911b88b1a965fd923e00ae6",
+      "license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "repo": "Kico-Tachagemofet/ziwei-feixing-skills",
+      "url": "https://github.com/Kico-Tachagemofet/ziwei-feixing-skills",
+      "role": "secondary_doctrine",
+      "note": "查已锁定深卡、规则编号与转引出处；二手条款按可追溯程度分级。",
+      "documents": [
+        {
+          "path": ".claude/skills/ziwei-feixing-core-v2/SKILL.md",
+          "url": "https://github.com/Kico-Tachagemofet/ziwei-feixing-skills/blob/main/.claude/skills/ziwei-feixing-core-v2/SKILL.md",
+          "local_present": true
+        }
+      ],
+      "source_state": "local_checkout",
+      "commit": "7a1b3093267747142e0583f7a6b7f95da3a9d176",
+      "license_files": []
+    },
+    {
+      "repo": "qianye-wuyu/qintian-sihua",
+      "url": "https://github.com/qianye-wuyu/qintian-sihua",
+      "role": "secondary_doctrine",
+      "note": "查飞宫步骤、体用、六体六用；待与原文核对后才用于新增运算。",
+      "documents": [
+        {
+          "path": "references/04-flying.md",
+          "url": "https://github.com/qianye-wuyu/qintian-sihua/blob/main/references/04-flying.md",
+          "local_present": true
+        }
+      ],
+      "source_state": "local_checkout",
+      "commit": "ce449c0a190df09ebe2c14be8aecaac4f7cbf194",
+      "license_files": []
+    },
+    {
+      "repo": "ZhangZangQian/xu-quanren",
+      "url": "https://github.com/ZhangZangQian/xu-quanren",
+      "role": "secondary_doctrine",
+      "note": "许氏流程蒸馏；作交叉线索，判据需另核原文。",
+      "documents": [
+        {
+          "path": "work.md",
+          "url": "https://github.com/ZhangZangQian/xu-quanren/blob/main/work.md",
+          "local_present": true
+        }
+      ],
+      "source_state": "local_checkout",
+      "commit": "7b8364bbd79a11e852899893ac5749a83be62836",
+      "license_files": []
+    },
+    {
+      "repo": "Linden-TR/ziwei-doushu-skill",
+      "url": "https://github.com/Linden-TR/ziwei-doushu-skill",
+      "role": "cross_school_reference",
+      "note": "三合／中州资料对照，飞化解释维持原家族。",
+      "documents": [],
+      "source_state": "local_checkout",
+      "commit": "a842dd65dabdc4ce42ec9688b88ae876858a9977",
+      "license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "repo": "Seanding1998/ziwei-doushu-skill",
+      "url": "https://github.com/Seanding1998/ziwei-doushu-skill",
+      "role": "crosscheck",
+      "note": "历法与排盘测试设计对照。",
+      "documents": [
+        {
+          "path": "docs/ziwei-03-verification.md",
+          "url": "https://github.com/Seanding1998/ziwei-doushu-skill/blob/main/docs/ziwei-03-verification.md",
+          "local_present": true
+        }
+      ],
+      "source_state": "local_checkout",
+      "commit": "250ce7e1dcb9d0702ccf7a8c64d1abfad6805449",
+      "license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "repo": "cxw745/ziwei-astrology-skills",
+      "url": "https://github.com/cxw745/ziwei-astrology-skills",
+      "role": "secondary_doctrine",
+      "note": "课程线索与校时流程；不据此反推个人出生时间。",
+      "documents": [],
+      "source_state": "local_checkout",
+      "commit": "1cde63f65c84040cc5bdcb09fa4724be741fa007",
+      "license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "repo": "AMariaIrving/ziwei-bazi",
+      "url": "https://github.com/AMariaIrving/ziwei-bazi",
+      "role": "mixed_reference",
+      "note": "混合体系候选资料，等待按章分离。",
+      "documents": [],
+      "commit": "85835e46817ffc3c22c31365d4dc02eafa3a4ac4",
+      "source_state": "remote_head_verified"
+    },
+    {
+      "repo": "oceanjustinlin/qimen",
+      "url": "https://github.com/oceanjustinlin/qimen",
+      "role": "cross_school_reference",
+      "note": "混合仓库中的紫微模块只记录来源线索。",
+      "documents": [],
+      "commit": "7e2a32021a3202c3be56081fd0aeb5577f65cb49",
+      "source_state": "remote_head_verified"
+    },
+    {
+      "repo": "dglijin-oss/ziwei-skill",
+      "url": "https://github.com/dglijin-oss/ziwei-skill",
+      "role": "crosscheck",
+      "note": "排盘参考；没有独立原典的解释只供比较。",
+      "documents": [],
+      "source_state": "local_checkout",
+      "commit": "2972be97eed709dc2487f1944e9d1b34ae59648b",
+      "license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "repo": "mxiaonian/ziwei",
+      "url": "https://github.com/mxiaonian/ziwei",
+      "role": "cross_school_reference",
+      "note": "同名仓库按提交分别登记。",
+      "documents": [],
+      "source_state": "local_checkout",
+      "commit": "000da99552cdfdbdfde49f6e76b014515b8ea51c",
+      "license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "repo": "onebluecloud/guanxiang-zhishi",
+      "url": "https://github.com/onebluecloud/guanxiang-zhishi",
+      "role": "reference_only",
+      "note": "知识参考，等待定位可逐条核验的飞星章。",
+      "documents": [],
+      "commit": "4c2c4d2890e4d30c7cb12d6265acc4a8c5f6f46c",
+      "source_state": "remote_head_verified"
+    },
+    {
+      "repo": "TheCrazyAnt/bazi-ziwei",
+      "url": "https://github.com/TheCrazyAnt/bazi-ziwei",
+      "role": "mixed_reference",
+      "note": "混合体系；无飞星原典或明确测试承诺的内容暂缓。",
+      "documents": [],
+      "commit": "955ca0b028381212495b666284d2fd0ecb39a922",
+      "source_state": "remote_head_verified"
+    },
+    {
+      "repo": "Renhuai123/ziwei-doushu",
+      "url": "https://github.com/Renhuai123/ziwei-doushu",
+      "role": "crosscheck",
+      "note": "排盘与教学案例，许可按源码、数据分别核对。",
+      "documents": [
+        {
+          "path": "releases",
+          "url": "https://github.com/Renhuai123/ziwei-doushu/releases",
+          "local_present": false
+        }
+      ],
+      "source_state": "local_checkout",
+      "commit": "a857a4fc2c2950cf27c8e4818c77a7090ad1c434",
+      "license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "repo": "SylarLong/iztro",
+      "url": "https://github.com/SylarLong/iztro",
+      "role": "differential_reference",
+      "note": "388 合成盘字段对拍。",
+      "documents": [],
+      "source_state": "local_checkout",
+      "commit": "99c99904e6d0c260a42a2ba0c9d45f7c34c60b01",
+      "license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "repo": "x-haose/x-iztro",
+      "url": "https://github.com/x-haose/x-iztro",
+      "role": "crosscheck",
+      "note": "独立实现接口和四化表配置对照。",
+      "documents": [
+        {
+          "path": "docs/content/docs/guide/about/accuracy.mdx",
+          "url": "https://github.com/x-haose/x-iztro/blob/main/docs/content/docs/guide/about/accuracy.mdx",
+          "local_present": true
+        },
+        {
+          "path": "docs/content/docs/guide/concepts/how-it-works.mdx",
+          "url": "https://github.com/x-haose/x-iztro/blob/main/docs/content/docs/guide/concepts/how-it-works.mdx",
+          "local_present": true
+        },
+        {
+          "path": "docs/content/docs/guide/concepts/mutagen.mdx",
+          "url": "https://github.com/x-haose/x-iztro/blob/main/docs/content/docs/guide/concepts/mutagen.mdx",
+          "local_present": true
+        },
+        {
+          "path": "docs/content/docs/guide/concepts/patterns.mdx",
+          "url": "https://github.com/x-haose/x-iztro/blob/main/docs/content/docs/guide/concepts/patterns.mdx",
+          "local_present": true
+        },
+        {
+          "path": "docs/content/docs/guide/guides/reverse.mdx",
+          "url": "https://github.com/x-haose/x-iztro/blob/main/docs/content/docs/guide/guides/reverse.mdx",
+          "local_present": true
+        }
+      ],
+      "source_state": "local_checkout",
+      "commit": "858a5a52c9a9d711acbd72881146c35f6d92e080",
+      "license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "repo": "x-haose/py-iztro",
+      "url": "https://github.com/x-haose/py-iztro",
+      "role": "crosscheck",
+      "note": "排盘程序对比。",
+      "documents": [],
+      "source_state": "local_checkout",
+      "commit": "29800e21793a0d1a541a9dbcc9547479278a6738",
+      "license_files": []
+    },
+    {
+      "repo": "gitstq/ZiweiForge",
+      "url": "https://github.com/gitstq/ZiweiForge",
+      "role": "crosscheck",
+      "note": "排盘与历法边界对照。",
+      "documents": [],
+      "source_state": "local_checkout",
+      "commit": "86f22cbdd2b4a3915ba2c2d216de2dc2806b2160",
+      "license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "repo": "a590116a/ziwei-doushu-public",
+      "url": "https://github.com/a590116a/ziwei-doushu-public",
+      "role": "crosscheck",
+      "note": "黄金样例对照，资料许可待核。",
+      "documents": [],
+      "source_state": "local_checkout",
+      "commit": "500a68d99a7edb960e6299694819e9df5704e033",
+      "license_files": []
+    },
+    {
+      "repo": "frankfika/ziwei",
+      "url": "https://github.com/frankfika/ziwei",
+      "role": "reference_only",
+      "note": "独立同名来源，待细分体系。",
+      "documents": [],
+      "commit": "057038945452ccf4541695806a7e228707d0dbf6",
+      "source_state": "remote_head_verified"
+    },
+    {
+      "repo": "solaroran-rgb/temposoul",
+      "url": "https://github.com/solaroran-rgb/temposoul",
+      "role": "reference_only",
+      "note": "了解数据与时序接口，待确认紫微专属依据。",
+      "documents": [],
+      "commit": "dc86ea17e005748c889ae35813ab505a35649a08",
+      "source_state": "remote_head_verified"
+    },
+    {
+      "repo": "liver-detox/bazi-ziwei-calculator",
+      "url": "https://github.com/liver-detox/bazi-ziwei-calculator",
+      "role": "crosscheck",
+      "note": "独立排盘验证文档，混合解释分流。",
+      "documents": [
+        {
+          "path": "docs/verification/independent-chart-rules.md",
+          "url": "https://github.com/liver-detox/bazi-ziwei-calculator/blob/main/docs/verification/independent-chart-rules.md",
+          "local_present": false
+        }
+      ],
+      "commit": "a24b9ff13e590d91374c03f264d3c1eebae7c7bd",
+      "source_state": "remote_head_verified"
+    },
+    {
+      "repo": "airicyu/fortel-ziweidoushu",
+      "url": "https://github.com/airicyu/fortel-ziweidoushu",
+      "role": "crosscheck",
+      "note": "检视独立 TypeScript 实现的主星与四化；候选验证，未以不同流派表的差异替换默认。",
+      "documents": [],
+      "commit": "2620cc895395f9f6994abd4927e739d31015c67d",
+      "source_state": "checkout_reviewed"
+    },
+    {
+      "repo": "anilsabaji/Birth-Time-Rectification",
+      "url": "https://github.com/anilsabaji/Birth-Time-Rectification",
+      "role": "excluded_other_system",
+      "note": "其他占星体系校时，对照方法，排除教义。",
+      "documents": [],
+      "commit": "b6e202469d5a9d1489910fc9716e0b51c8befa2b",
+      "source_state": "remote_head_verified"
+    },
+    {
+      "repo": "katelouie/stellium",
+      "url": "https://github.com/katelouie/stellium",
+      "role": "excluded_other_system",
+      "note": "西方占星校时，对照方法，排除教义。",
+      "documents": [
+        {
+          "path": "docs/astrology/RECTIFICATION.md",
+          "url": "https://github.com/katelouie/stellium/blob/main/docs/astrology/RECTIFICATION.md",
+          "local_present": false
+        }
+      ],
+      "commit": "4df853d127b85f9689e0c384ac9c68448f9684f4",
+      "source_state": "remote_head_verified"
+    }
+  ],
+  "local_books": [
+    {
+      "title": "飞星紫微斗数真言导引",
+      "author": "Allen",
+      "pages": 53,
+      "sha256": "f8894132baba4231c6ffb22a0a6898075d5b455b52eeba9a4000ca7a50f33a2c",
+      "role": "secondary_doctrine",
+      "status": "核读索引与第24、35页。属于个人讲义，缺月日完整递推法，列为对照。"
+    },
+    {
+      "title": "顾祥弘-飞星紫微斗数全书",
+      "format": "本地 OCR／教学整理",
+      "sha256": "b2ad64258311cb87199f9158104049415a76c92e36ddb0e7d699e8def725f24c",
+      "keyword_receipt": {
+        "流月": 0,
+        "流日": 0,
+        "斗君": 0,
+        "自化": 0,
+        "六内": 0
+      },
+      "role": "secondary_doctrine",
+      "status": "已检索并登记，文字仅作原文定位；尚需版本页和规则出处复核。"
+    },
+    {
+      "title": "南北山人_紫微斗数全书",
+      "format": "本地 OCR／教学整理",
+      "sha256": "dcf379747e25d73adbf77fc193c4a5177c4014ee697c3bae88645ca9c7fe60bf",
+      "keyword_receipt": {
+        "流月": 0,
+        "流日": 0,
+        "斗君": 0,
+        "自化": 0,
+        "六内": 0
+      },
+      "role": "cross_school_reference",
+      "status": "已检索并登记，文字仅作原文定位；尚需版本页和规则出处复核。"
+    },
+    {
+      "title": "天纪紫微斗数笔记详细有图版",
+      "format": "本地 OCR／教学整理",
+      "sha256": "f9e786eadd1024327ccfe1e3b98a35a451f7150dd76a2bb8eef5561e1d55fd35",
+      "keyword_receipt": {
+        "流月": 0,
+        "流日": 0,
+        "斗君": 0,
+        "自化": 0
+      },
+      "role": "cross_school_reference",
+      "status": "已检索并登记，文字仅作原文定位；尚需版本页和规则出处复核。"
+    },
+    {
+      "title": "天纪视频字幕_排盘图",
+      "format": "本地 OCR／教学整理",
+      "sha256": "6859956ef055ec94f32aebe1b957a187c3353a40f8c24e77b1217e32d340a0e1",
+      "keyword_receipt": {
+        "流月": 0,
+        "流日": 0,
+        "斗君": 0,
+        "自化": 0
+      },
+      "role": "cross_school_reference",
+      "status": "已检索并登记，文字仅作原文定位；尚需版本页和规则出处复核。"
+    },
+    {
+      "title": "倪师紫微斗数案例资料",
+      "format": "本地 OCR／教学整理",
+      "sha256": "7765ab20f0a11ea4b7aca72f795db6e96ad00dcf590956c9a946ea76fdcf946b",
+      "keyword_receipt": {
+        "流月": 0,
+        "流日": 0,
+        "斗君": 0,
+        "自化": 0
+      },
+      "role": "cross_school_reference",
+      "status": "已检索并登记，文字仅作原文定位；尚需版本页和规则出处复核。"
+    }
+  ],
+  "external_sources": [
+    {
+      "url": "https://hkjfma.org/",
+      "role": "case_origin; 直接访问受限，数据仓库已标出处",
+      "status": "403"
+    },
+    {
+      "url": "https://www.astro.com/astro-databank/Main_Page",
+      "role": "仅见访问挑战，未导入人物资料",
+      "status": "browser_challenge"
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.12889",
+      "role": "BaziQA 测评设计。方法参考，教义分流",
+      "status": "abstract_reviewed"
+    },
+    {
+      "url": "https://www.transtar-csft-liang.url.tw/hot_118673.html",
+      "role": "梁氏公开教材 5–6 节，校对追禄、追权条件"
+    },
+    {
+      "url": "https://www.transtar-csft-liang.url.tw/hot_251925.html",
+      "role": "作者课程页对应六七二象 P050，可校勘生年禄坐命宫一条"
+    }
+  ]
+}

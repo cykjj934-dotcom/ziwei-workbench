@@ -1,0 +1,2039 @@
+{
+  "registry_version": "1.1.0",
+  "generated_at": "2026-12-01T19:25:00+08:00",
+  "total_sources": 112,
+  "independence_groups": [
+    {
+      "group_id": "IND-DOCTRINE-LIANG-PRIMARY",
+      "description": "梁若瑜/张世贤官方教学网公开一手文献语料（237篇，梁派飞星最高领域权威）"
+    },
+    {
+      "group_id": "IND-CLASSICAL-QUANSHU",
+      "description": "Public-domain Ming/Qing printed compendium《紫微斗數全書》(attributed to Chen Tuan / edited by Luo Hongxian). Primary textual witness for Sanhe star placement, brightness poems, and classical four-transformation rhyme.",
+      "members": [
+        "SRC-2B-WIKISOURCE-QUANSHU"
+      ]
+    },
+    {
+      "group_id": "IND-CLASSICAL-QINTIAN-XU",
+      "description": "Modern Northern-School Qintian Sihua (钦天四化 / 飞星派) lineage derived from Xu Quanren (许铨仁)《钦天四化紫微斗数基础》and《紫微斗数命理学正解》. Independent interpretive doctrine from Sanhe, sharing the modern popular ten-stem mutagen table.",
+      "members": [
+        "SRC-2C-QINTIAN-SIHUA"
+      ]
+    },
+    {
+      "group_id": "IND-ENGINE-IZTRO",
+      "description": "SylarLong/iztro star-casting & 6tail/lunar-* (ShouXing) calendar lineage. Includes direct ports, bindings, wrappers, UI components, web SPAs, and agent skills built on iztro. MUST be counted as ONE algorithmic witness for star placement unless explicitly overridden (as in Renhuai123/ziwei-doushu's brightness/school tables).",
+      "members": [
+        "SRC-2C-IZTRO",
+        "SRC-2C-IZTRO-DOCS",
+        "SRC-2C-REACT-IZTRO",
+        "SRC-2C-ZIWEI-PUB",
+        "SRC-2C-X-IZTRO",
+        "SRC-2C-SEANDING-SKILL",
+        "SRC-2C-RENHUAI-ZIWEI-DOUSHU",
+        "SRC-2C-MINUTES-ZIWEIDOUSHU",
+        "SRC-2F-ZIWEICN-PP",
+        "SRC-2H-OPENAI-IZTRO-PY",
+        "SRC-2H-OPENAI-IZTRO-JS"
+      ]
+    },
+    {
+      "group_id": "IND-ENGINE-ZIWEIFORGE",
+      "description": "Independent zero-dependency Python astronomical & Ziwei charting engine (gitstq/ZiweiForge) using VSOP87 solar terms + Meeus lunations + standalone chart builder (checked out locally in 04_第三方源码库_repos/ZiweiForge). Useful as a genuinely independent algorithmic cross-check against IND-ENGINE-IZTRO.",
+      "members": [
+        "SRC-2C-BONUS-ZIWEIFORGE"
+      ]
+    },
+    {
+      "group_id": "IND-DATA-HKJFMA",
+      "description": "Hong Kong Junior Fengshui Master Association (香港青年術數家協會) Global Fortune Teller Competition (2010–2026) real-person blind-test corpus. fate-bench, MingLi-Bench, and BaziQA all transcribe overlapping editions of this single competition and MUST NOT be treated as independent datasets.",
+      "members": [
+        "SRC-2D-HKJFMA",
+        "SRC-2D-FATE-BENCH",
+        "SRC-2D-MINGLI-BENCH",
+        "SRC-2D-BAZIQA"
+      ]
+    },
+    {
+      "group_id": "IND-DATA-ASTRO-DATABANK",
+      "description": "Astrodienst / Lois Rodden Astro-Databank biographical birth-record methodology (Rodden Rating AA/A/B/C/DD/X).",
+      "members": [
+        "SRC-2D-ASTRO-DATABANK"
+      ]
+    },
+    {
+      "group_id": "IND-CAL-HKO",
+      "description": "Hong Kong Observatory (香港天文台) authoritative 1901–2100 Gregorian-Lunar & 24-solar-term conversion tables (computed from official astronomical ephemerides). hungtcs/traditional-chinese-calendar-database parses HKO's raw text files directly and belongs to this same group.",
+      "members": [
+        "SRC-2E-HKO-CONVERSION",
+        "SRC-2E-HUNGTCS-CALENDAR-DB"
+      ]
+    },
+    {
+      "group_id": "IND-CAL-SHOUXING",
+      "description": "Xu Jianwei's ShouXing WanNianLi (寿星万年历 / 寿星天文历) analytical nutation, ΔT, and ephemeris/table lineage. Shared by yuangu/sxtwl_cpp and 6tail's lunar-python / lunar-typescript / lunar-javascript / lunar-lite.",
+      "members": [
+        "SRC-2E-LUNAR-PYTHON",
+        "SRC-2E-SXTWL-CPP"
+      ]
+    },
+    {
+      "group_id": "IND-TZ-IANA",
+      "description": "IANA Time Zone Database (tzdata 2026f on macOS Python zoneinfo) civil-clock UTC offset & historical DST transition tables.",
+      "members": [
+        "SRC-2E-MACOS-ZONEINFO"
+      ]
+    },
+    {
+      "group_id": "IND-UI-REFERENCE",
+      "description": "External commercial/public Ziwei charting UIs studied strictly for public interaction patterns and information hierarchy (no code or asset reuse).",
+      "members": [
+        "SRC-2F-WINDADA",
+        "SRC-2F-ZIWEICN-PP",
+        "SRC-2F-WENMO-TIANJI"
+      ]
+    },
+    {
+      "group_id": "IND-FORMAL-TOOLS",
+      "description": "General-purpose formal reasoning, Datalog provenance, SMT solving, and property-based testing tools.",
+      "members": [
+        "SRC-2G-SOUFFLE",
+        "SRC-2G-HYPOTHESIS",
+        "SRC-2G-Z3"
+      ]
+    },
+    {
+      "group_id": "IND-PROTOCOL-MCP-CODEX",
+      "description": "Model Context Protocol (MCP) specification/SDK and OpenAI Codex AGENTS.md / Agent Skills integration standards.",
+      "members": [
+        "SRC-2H-MCP-SPEC",
+        "SRC-2H-MCP-PYTHON-SDK",
+        "SRC-2H-OPENAI-CODEX-SKILLS"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "SRC-2A-LIANG-01",
+      "section": "2A",
+      "name": "飛星紫微斗數-梁若瑜老師",
+      "url": "https://www.transtar-csft-liang.url.tw/",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "HTTP 200 verified 2026-12-01 (25074 bytes)",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点，不整篇复制)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "梁派飞星一手权威教材",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-LIANG-02",
+      "section": "2A",
+      "name": "教材--飞星紫微斗数",
+      "url": "https://www.transtar-csft-liang.url.tw/hot-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "HTTP 200 verified 2026-12-01 (49669 bytes)",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点，不整篇复制)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "梁派飞星一手权威教材",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-LIANG-03",
+      "section": "2A",
+      "name": "獨門心法【基礎班】--2027 (繁/簡 hot_cg14919-cn.html 118665B)",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_cg14919.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "HTTP 200 verified 2026-12-01 (118539 bytes)",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点，不整篇复制)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "梁派飞星一手权威教材",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-LIANG-04",
+      "section": "2A",
+      "name": "吉凶化串连示范",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_cg72148-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "HTTP 200 verified 2026-12-01 (15294 bytes)",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点，不整篇复制)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "梁派飞星一手权威教材",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-LIANG-05",
+      "section": "2A",
+      "name": "凶化串连逻辑纲要 (2017-05-29)",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_234680-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "HTTP 200 verified 2026-12-01 (57759 bytes)",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点，不整篇复制)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "梁派飞星一手权威教材",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-LIANG-06",
+      "section": "2A",
+      "name": "01-08-丑--壬--飞星紫微斗数化忌转忌追忌的串连手法",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_195757-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "HTTP 200 verified 2026-12-01 (46273 bytes)",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点，不整篇复制)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "梁派飞星一手权威教材",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-LIANG-07",
+      "section": "2A",
+      "name": "图例<01-03-申-乙>",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_333014-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "HTTP 200 verified 2026-12-01 (16219 bytes)",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点，不整篇复制)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "梁派飞星一手权威教材",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-LIANG-08",
+      "section": "2A",
+      "name": "文集 P107 (2005-11-29) 什麼叫「體、用」？歸回太極就是明白「體、用」",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_222027-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "HTTP 200 verified 2026-12-01 (28571 bytes)",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点，不整篇复制)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "梁派飞星一手权威教材",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-LIANG-09",
+      "section": "2A",
+      "name": "用不离体--20180724",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_283148-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "HTTP 200 verified 2026-12-01 (27020 bytes)",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点，不整篇复制)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "梁派飞星一手权威教材",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-LIANG-10",
+      "section": "2A",
+      "name": "斗数一得--2：祿權坐與祿權照",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_117574-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "HTTP 200 verified 2026-12-01 (23240 bytes)",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点，不整篇复制)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "梁派飞星一手权威教材",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-LIANG-11",
+      "section": "2A",
+      "name": "独门心法--10：论命要领",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_119161-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "HTTP 200 verified 2026-12-01 (62311 bytes)",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点，不整篇复制)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "梁派飞星一手权威教材",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-LIANG-12",
+      "section": "2A",
+      "name": "吉凶合参--20170316",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_225415-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "HTTP 200 verified 2026-12-01 (28336 bytes)",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点，不整篇复制)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "梁派飞星一手权威教材",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-LIANG-13",
+      "section": "2A",
+      "name": "运动、棋逢敌手",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_248001-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "HTTP 200 verified 2026-12-01 (31360 bytes)",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点，不整篇复制)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "梁派飞星一手权威教材",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-LIANG-14",
+      "section": "2A",
+      "name": "文集 P11–P12 (2005-10-03) 「一六共宗」的衍生 & 再為「祿、權、科、忌」說法",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_155392-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "HTTP 200 verified 2026-12-01 (24834 bytes)",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点，不整篇复制)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "梁派飞星一手权威教材",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-LIANG-15",
+      "section": "2A",
+      "name": "飞星紫微斗数书籍",
+      "url": "https://www.transtar-csft-liang.url.tw/product_cg215560-cn.html",
+      "category": "book_catalog_reference",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "HTTP 200 verified 2026-12-01 (74213 bytes)",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点，不整篇复制)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "CATALOG_ONLY",
+      "role": "梁派飞星一手权威教材",
+      "known_limitations": [
+        "书目与自序仅作章节名称核证，不据目录臆造未公开正文细则"
+      ]
+    },
+    {
+      "source_id": "SRC-2A-LIANG-16",
+      "section": "2A",
+      "name": "梁若瑜：飞星紫微斗数道藏飞秘的逻辑与功法_星易圖書",
+      "url": "https://www.xinyi.hk/goods-2769.html",
+      "category": "book_catalog_reference",
+      "owner": "星易图书 (出版书目)",
+      "commit_or_version": "HTTP 200 verified 2026-12-01 (55715 bytes)",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点，不整篇复制)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "CATALOG_ONLY",
+      "role": "梁派飞星一手权威教材",
+      "known_limitations": [
+        "书目与自序仅作章节名称核证，不据目录臆造未公开正文细则"
+      ]
+    },
+    {
+      "source_id": "SRC-2A-H117575",
+      "section": "2A",
+      "name": "斗数一得3：忌出的结构及举例",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_117575-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "HTTP 200 verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "定义忌出四式：化忌入父母、入迁移、本宫自化忌出、化忌入对宫直接忌出",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-H117577",
+      "section": "2A",
+      "name": "独门心法02：简介与名词解释、天地人三盘",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_117577-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "HTTP 200 verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "十干四化口诀、四组三方、照冲定义、同星禄忌交会、流月寅方/流日顺进/流时子起",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-H117787",
+      "section": "2A",
+      "name": "独门心法04：四化质性与624象更正",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_117787-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "HTTP 200 verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "证实672为口误、唯一总数为624象(576+48)；单忌/双忌/三忌/四忌量级",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-H117791",
+      "section": "2A",
+      "name": "四化推理解释与权科带领原则",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_117791-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "HTTP 200 verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "权与科非因缘不可单独转忌；科须禄或忌带领；三视角释象法",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-H118540",
+      "section": "2A",
+      "name": "04-3 命宫化科入12宫",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_118540-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "HTTP 200 verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "命宫化科入十二宫逐格条件式释义及科出定义",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-H118554",
+      "section": "2A",
+      "name": "斗数一得4：禄转忌与忌转忌后的再度转忌",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_118554-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "HTTP 200 verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "二度/三度再度转忌的充要前提（坐生年/命或相关宫追禄/追忌）",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-H118673",
+      "section": "2A",
+      "name": "独门心法5-6：化禄转忌、追禄、追权九则",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_118673-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "HTTP 200 verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "生年禄/命禄/自化禄/宫干禄必转忌；追禄追权必须同星；吉化停止三条件",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-H119411",
+      "section": "2A",
+      "name": "独门心法7-8：化忌转忌、追忌",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_119411-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "HTTP 200 verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "追忌不必同星；命忌入父母继续转忌入疾厄正例；凶化停止三条件",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-H165123",
+      "section": "2A",
+      "name": "文集P37：少小限与同宫自化",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_165123-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "HTTP 200 verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "第二大限以前寄夫妻宫少小限；自化忌出保留已坐忌数",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-H165124",
+      "section": "2A",
+      "name": "文集P40/P130：阴阳三方坐照与流日排法",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_165124-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "HTTP 200 verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "命三方喜照胜坐、田宅三方喜坐忌冲；流日初一落流月顺行下一宫",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-H165380",
+      "section": "2A",
+      "name": "文集P106：同星权忌合参",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_165380-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "HTTP 200 verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "同星同落点权忌争战合参，权不单独续链",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-H172549",
+      "section": "2A",
+      "name": "文集P59：1977丁巳男跨17帖核心命例",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_172549-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "HTTP 200 verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "少小限寄夫妻、事业自化忌削减冲力、2003置产、2005过手财、流月流日实盘",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-H180773",
+      "section": "2A",
+      "name": "文集P60/P65：1948戊子男完整12宫命例",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_180773-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "HTTP 200 verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "三偏财禄致富、四忌查封、四禄救应大劫",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-H189809",
+      "section": "2A",
+      "name": "文集P64：少小限寄夫妻归父母立太极",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_189809-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "HTTP 200 verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "少小限寄夫妻宫并以父母宫立太极；大限命宫取原宫干飞化",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-H191051",
+      "section": "2A",
+      "name": "文集P66-P67：逐题必要宫位选宫指引",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_191051-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "HTTP 200 verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "置产、离乡、在外奔波、结婚、离婚、婚姻相处、官非、穷通、际遇选宫",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-H195547",
+      "section": "2A",
+      "name": "忌的串连图例01：01-09-子--甲（4忌）",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_195547-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "HTTP 200 verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "完整12宫文字盘，验证父疾线两头见忌转子田线合呈4忌",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-H196405",
+      "section": "2A",
+      "name": "忌的串连图例03：05-04-酉--戊（6忌连通管）",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_196405-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "HTTP 200 verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "完整12宫文字盘，验证迁移坐3忌继续转忌、坐忌逢对宫忌出累加合呈6忌",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-H196882",
+      "section": "2A",
+      "name": "忌的串连图例04：01-08-丑--丙（3忌+4忌双结构）",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_196882-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "HTTP 200 verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "完整12宫文字盘，验证同一主题分散为体用合一3忌与用冲归体4忌两组结构",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-H198804",
+      "section": "2A",
+      "name": "忌的串连图例05：01-08-丑--甲（4忌）",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_198804-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "HTTP 200 verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "完整12宫文字盘，验证夫事线转福财线两头见忌合呈4忌",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-H198811",
+      "section": "2A",
+      "name": "忌的串连图例06：01-08-丑--乙（5忌）",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_198811-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "HTTP 200 verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "完整12宫文字盘，验证福财线3忌与子田线2忌会合于福德呈5忌",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-H203818",
+      "section": "2A",
+      "name": "文集P70：如何看贵（官运）",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_203818-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "HTTP 200 verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "官运主看兄弟、迁移，次看父母",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-H212500",
+      "section": "2A",
+      "name": "文集P99：直接忌出与本宫自化忌出辨析",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_212500-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "HTTP 200 verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "化入对宫为具执性之直接出，本宫自化为无原则之自我消散（非钦天向心/离心）",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-H223981",
+      "section": "2A",
+      "name": "文集P113：流年绝不用太岁干飞化",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_223981-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "HTTP 200 verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "飞星派不论小限，流年仅以所踏原命盘宫干飞化，绝不用流年太岁天干",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-H224855",
+      "section": "2A",
+      "name": "文集P114-P115：1976女命早晚子与1968男命",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_224855-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "HTTP 200 verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "确立过23点算次日子时；验证两头三忌与追权",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-H225376",
+      "section": "2A",
+      "name": "文集P116：1972壬子女命流年流月原宫干飞禄",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_225376-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "HTTP 200 verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "验证流年流月取原命盘宫干飞化",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-H237910",
+      "section": "2A",
+      "name": "文集P124/P128：1967丁未女命与纳甲十干证明",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_237910-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "HTTP 200 verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "震纳庚天同忌之星卦纳甲证明；紫微破军天梁永不化忌",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-H239585",
+      "section": "2A",
+      "name": "文集P129-P130：流月寅方与流日退一格实例",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_239585-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "HTTP 200 verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "流日一号落流月顺时针下一宫；流日干飞化归流月体仅述原则未给判定式",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-H250901",
+      "section": "2A",
+      "name": "文集P143-P144：1987丁卯男命与科忌纠缠例",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_250901-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "HTTP 200 verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "水二局限运、福德双忌转财帛及同星科忌纠缠",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-H251925",
+      "section": "2A",
+      "name": "六七二象P050：生年禄坐命宫与转宫同参",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_251925-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "HTTP 200 verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "生年禄坐命宫兼为交友之疾厄、夫妻之福德、父母之兄弟",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-H252006",
+      "section": "2A",
+      "name": "六七二象P096：我宫自化禄逢他宫同星忌遭劫",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_252006-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "HTTP 200 verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "同星禄忌：我宫自化禄露白逢他宫同星化忌入成双忌遭劫",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-H487191",
+      "section": "2A",
+      "name": "学理小教室：论闰月与双盘校对",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_487191-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "HTTP 200 verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "本命闰月1-15当月、16-30下月、中旬双盘核对；未延伸至流月动盘",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-CORPUS-RSS",
+      "section": "2A",
+      "name": "梁氏飞星官网全站公开教材文集语料 (hots.xml / hots-cn.xml)",
+      "url": "https://www.transtar-csft-liang.url.tw/hots-cn.xml",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "HTTP 200 verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "全站15分类共237篇公开文章（含18星性定义与59篇精修讲义），2026-12-01全量核验HTTP 200",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2B-WIKISOURCE-QUANSHU",
+      "section": "2B",
+      "name": "维基文库《紫微斗數全書》(卷一～卷三)",
+      "url": "https://zh.wikisource.org/zh-hans/紫微斗數全書",
+      "category": "classical_reference",
+      "owner": "Wikimedia Foundation / Public Domain Contributors (attributed to 陈抟 / 罗洪先编)",
+      "commit_or_version": "Index revid=850736 (2017-04-05); 卷一 revid=13706661 (2026-11-27); 卷二 revid=1963110 (2020-09-04); 卷三 revid=2268626 (2023-03-15)",
+      "license": "Public Domain ({{清朝作品}}) / CC BY-SA 4.0 wiki markup",
+      "accessibility": "public_open (HTTP 200 via HTTPS & MediaWiki API action=query)",
+      "independence_group": "IND-CLASSICAL-QUANSHU",
+      "authority_level": "CLASSICAL_REFERENCE",
+      "role": "Primary public-domain classical text for Sanhe star placement rhymes, star brightness (庙旺平陷) statements, palace treatises, and classical ten-stem four-transformations rhyme.",
+      "verified_findings": [
+        "Accessible directly at HTTP 200 and via MediaWiki API; contains 3 transcribed volumes: 卷一 (23,999 chars, 19 sections incl. 太微赋, 形性赋, 星垣论, 斗数准绳, 斗数发微论, 重补斗数彀率, 增补太微赋, 诸星问答论 [37 star Q&As], 斗数骨髓赋, 女命骨髓赋, 十二宫诸星得地/失陷诀, 定富/贵/贫贱/杂局), 卷二 (48,890 chars, 安身命例 + 12 palaces 命宫..父母), and 卷三 (13,416 chars, 20 treatises on 格局/男女/小儿/大限/二限太岁/羊陀迭并/七杀重逢/立命行限宫歌).",
+        "卷二·安身命例 preserves verbatim star-placement rules: 安身命 from 寅正月 ('寅上起正月，顺数至本生月止，又自人生月起子时逆至本生时安命，顺至本生时安身'), leap-month next-month rule ('又若闰月正月生者要在二月内起安身命，凡有闰月具要依此为例'), 五虎遁 ('甲己之岁起丙寅...'), 六十花甲子纳音歌, ASCII text grids (<nowiki>, zero images) for 起紫微图 across all 5 bureaus (e.g., 水二局 十五->申宫, 木三局 十五->午宫), 安南北斗诸星诀, and auxiliary star rhymes.",
+        "卷二·安禄权科忌四星变化诀 verbatim text: '甲廉破武阳为伴，乙机梁紫月交侵，丙同机昌廉贞位，丁月同机巨门寻，戊贪月弼机为主，己武贪梁曲最平，庚日武阴同为首，辛巨阳曲昌至临，壬梁紫府武宿是，癸破巨阴贪狼停。'",
+        "庚 stem verification: Wikisource 卷二 explicitly reads '庚日武阴同为首' (太阳禄、武曲权、太阴科、天同忌 = 庚阳武阴同), corroborated by 卷一·问天同 ('不宜六庚生人') and 卷三·论立命行限宫歌 ('天同丁庚生人多灾', '天同庚生人不宜'). By contrast, Zhongzhou school (陆斌兆/王亭之, iztro algorithm='zhongzhou') uses '庚阳武府同' (天府化科, 天同化忌), while other folk variants use 阳武同阴 / 阳武府相 / 阳武同相.",
+        "壬 stem & Four-Hua Five Elements divergence: Wikisource 卷二 reads '壬梁紫府武宿是' (天府化科), whereas modern popular/Qintian tables (iztro default, qintian-sihua) use '壬梁紫左武' (左辅化科). 卷二 also assigns five elements to Four Hua as '化禄属土、化权属木、化科属水、化忌属水' (diverging from modern '禄木/金、权火、科木/金、忌水' variants).",
+        "卷二·安大限诀 reads '阳男阴女从命前一宫起顺行 是父母宫。阴男阳女从命后一宫起逆行 是兄弟宫', whereas modern software (iztro, Wenmo Tianji) starts the first decadal period at 命宫 itself (a full 1-palace shift unless declared)."
+      ],
+      "known_limitations": [
+        "卷四 (pid=-1) is NOT transcribed on Chinese Wikisource (traditional 4-volume Nanyangtang/Qing printings include sample historical charts and 谭命活套 in later juan; cross-check against 识典古籍 SDZJ0170 when needed).",
+        "Contains unemended OCR/typesetting variants typical of popular printings (e.g., '斗数骨随赋' for 骨髓赋, '甲戊乙亥' for 甲戌乙亥, '廉真' for 廉贞, '火玲星' for 火铃星).",
+        "Brightness descriptions in 卷一·诸星问答论 omit explicit 12-branch tables for several stars (e.g., 天机, 天相), requiring post-classical synthesis tables to fill all 12 palaces."
+      ]
+    },
+    {
+      "source_id": "SRC-2C-IZTRO",
+      "section": "2C",
+      "name": "SylarLong/iztro",
+      "url": "https://github.com/SylarLong/iztro",
+      "category": "chart_engine_oss",
+      "owner": "SylarLong",
+      "commit_or_version": "v2.6.5 @ 99c99904e6d0c260a42a2ba0c9d45f7c34c60b01 (2026-11-24, matches GitHub main HEAD)",
+      "license": "MIT",
+      "accessibility": "local_checkout_and_public_github (4,461 stars)",
+      "independence_group": "IND-ENGINE-IZTRO",
+      "authority_level": "CROSS_VALIDATION_REFERENCE",
+      "role": "Primary TypeScript/JavaScript reference engine for Sanhe/Zhongzhou star placement, six-level horoscopes, and configuration switches.",
+      "verified_findings": [
+        "Local checkout is at exact upstream HEAD v2.6.5 (99c99904e6d0). Depends on lunar-lite@^0.2.8 and lunar-typescript@^1.8.6, dayjs, i18next (6 locales: zh-CN, zh-TW, en-US, ja-JP, ko-KR, vi-VN).",
+        "Default ten-stem mutagens (src/data/heavenlyStems.ts): 甲廉破武阳, 乙机梁紫月, 丙同机昌廉, 丁阴同机巨, 戊贪月弼机, 己武贪梁曲, 庚阳武阴同, 辛巨日曲昌, 壬梁紫左武, 癸破巨阴贪.",
+        "Supports 5 runtime boundary/school switches in src/astro/config.ts: yearDivide ('normal'=正月初一 default | 'exact'=立春), horoscopeDivide ('normal' | 'exact'), ageDivide ('normal'=calendar year | 'birthday'), dayDivide ('forward'=late Rat 23:00–23:59 advances to next day [default] | 'current'), algorithm ('default' | 'zhongzhou'), plus custom mutagens and brightness overrides. v2.6.2+ returns deep clones from getConfig() to prevent accidental mutation.",
+        "Leap-month default (fixLeap=true in bySolar/byLunar): splits leap month at day 15 (days 1–15 -> current lunar month, days 16+ -> next month). Has 18 Jest/TS test files under src/__tests__/."
+      ],
+      "known_limitations": [
+        "Does NOT implement true solar time (Equation of Time / longitude offset) or historical DST — accepts only a pre-resolved solar/lunar date and discrete timeIndex 0..12.",
+        "Default brightness table has 24 documented discrepancies against《紫微斗数全书》and Wenmo Tianji (verified in Renhuai123/ziwei-doushu/lib/ziwei/algorithm.ts): notably 太阴 in 寅 is '旺' instead of '陷', 贪狼 uses a 6-palace repeating symmetric array, and 铃星 erroneously copies 火星's brightness array.",
+        "astro.config() mutates module-global state unless scoped via withConfig(), creating race hazards in concurrent JS servers if misused."
+      ]
+    },
+    {
+      "source_id": "SRC-2C-X-IZTRO",
+      "section": "2C",
+      "name": "x-haose/x-iztro",
+      "url": "https://github.com/x-haose/x-iztro",
+      "category": "chart_engine_oss",
+      "owner": "昊色居士 (x-haose)",
+      "commit_or_version": "v0.9.0 @ local 858a5a52c9a9 (2026-11-23); upstream main HEAD 4e26daf599104059ae57643cc0c780435ce86c43 (2026-11-26)",
+      "license": "MIT (plus bundled src/calendar/LICENSE-lunar-typescript MIT)",
+      "accessibility": "local_checkout_and_public_github",
+      "independence_group": "IND-ENGINE-IZTRO",
+      "authority_level": "CROSS_VALIDATION_REFERENCE",
+      "role": "High-speed Rust port of iztro (with Python abi3, Go, and WASM/JS bindings) and source of 747,572 golden regression fixtures across edge dates and config switches.",
+      "verified_findings": [
+        "Implements zero-tolerance field-for-field parity with JS iztro v2.6.3, plus 64 named pattern detectors, BaZi reverse lookup (src/astro/reverse.rs), and LLM-ready text rendering.",
+        "src/calendar/mod.rs ports lunar-typescript directly into Rust (with memoized LunarYear cache for years 0–9999) after discovering operator-precedence and ΔT bugs in third-party Rust lunar crates; verified across all 3,652,061 Gregorian days of years 1–9999.",
+        "Contains 32 Rust integration test files and 9 layers totaling 747,572 chart golden cases in tests/golden/: Tier 1 (1,560 full-JSON charts: 60 yrs 1984–2043 × 13 hrs × 2 genders, 12.9 MB), Tier 2 (37,440 charts on 1st & 15th of every month, 60 JSON files, 23.9 MB), Tier 3 (586,430 hashed charts covering every day of 1984–2043 × 13 hrs × 2 genders + leap pass, 60 CSV files, 28.8 MB), Edge years 1–2100 incl. Julian era & 1582 Gregorian reform gap (78,156 cases, 85 CSV files), Horoscope 6-layer (5,760 cases, 12.8 MB), Variants (14,268 cases: leap lunar, zhongzhou, 6 locales), Config boundary switches at solar-term moments (11,424 cases), AstroType heaven/earth/human (12,488 cases), Date spellings/error paths (46 cases)."
+      ],
+      "known_limitations": [
+        "NOT an independent astrological source: intentionally replicates iztro v2.6.3 (including iztro's default brightness table and lunar-typescript's ShouXing calendar). Must be grouped in IND-ENGINE-IZTRO.",
+        "Does not emit a separate立春-based Four Pillars field ('jieqiPillar') when yearDivide='normal' (noted in Seanding1998/ziwei-doushu-skill/scripts/ziwei_doushu/engine_py.py)."
+      ]
+    },
+    {
+      "source_id": "SRC-2C-SEANDING-SKILL",
+      "section": "2C",
+      "name": "Seanding1998/ziwei-doushu-skill",
+      "url": "https://github.com/Seanding1998/ziwei-doushu-skill",
+      "category": "agent_skill_and_audit_workflow",
+      "owner": "Seanding1998",
+      "commit_or_version": "HEAD 250ce7e1dcb9d0702ccf7a8c64d1abfad6805449 (2026-10-15, matches GitHub main HEAD)",
+      "license": "Custom Non-Commercial License v1.0 (Personal/non-profit free; Commercial use requires prior paid written license; relicensing under open-source licenses prohibited)",
+      "accessibility": "local_checkout_and_public_github",
+      "independence_group": "IND-ENGINE-IZTRO",
+      "authority_level": "CROSS_VALIDATION_REFERENCE",
+      "role": "Architectural benchmark for strict separation of deterministic script computation vs LLM judgment, multi-school divergence disclosure, and automated post-generation report auditing.",
+      "verified_findings": [
+        "Enforces 'scripts compute deterministic facts; AI only performs rectification/weighing; 4 gates verify consistency' (audit_report.py, check_report_language.py, review-gate.md).",
+        "Dual-engine dispatcher (scripts/ziwei_doushu/engines.py) runs x-iztro (Python preferred) or iztro@2.6.2 (Node) and provides both random comparison (--compare N) and deterministic leap-month exhaustion (--leap-sweep A-B using lunar-typescript@1.8.6).",
+        "Pure-Python scripts/ziwei_doushu/astro.py computes true solar time (longitude + EoT), early/late Rat hour, centrifugal/centripetal self-transformations (离心/向心自化), 三方四正/夹宫, and 17 pattern candidate preconditions.",
+        "references/interpretation.md §6 explicitly catalogs 10 school divergences that must be declared side-by-side (3 mutagen variants on 戊/庚/壬, 3 decadal start-palace rules, 命主 by命支 vs 年支 [differing in ~92% of charts], leap-month rules, and Four-Hua five elements); docs/ziwei-03-verification.md verifies Wikisource 卷二 起紫微图 text grids."
+      ],
+      "known_limitations": [
+        "RESTRICTIVE LICENSE: Custom license prohibits commercial use and prohibits relicensing under MIT/Apache/GPL. Ziwei Workbench 1.0.0 MUST NOT copy any code, HTML templates, or prose from this repository.",
+        "Underlying star placement delegates 100% to x-iztro / iztro (IND-ENGINE-IZTRO)."
+      ]
+    },
+    {
+      "source_id": "SRC-2C-RENHUAI-ZIWEI-DOUSHU",
+      "section": "2C",
+      "name": "Renhuai123/ziwei-doushu",
+      "url": "https://github.com/Renhuai123/ziwei-doushu",
+      "category": "chart_engine_and_webapp_oss",
+      "owner": "Renhuai123 (紫微研究 / 王多鱼AI)",
+      "commit_or_version": "v0.1.0 @ a857a4fc2c2950cf27c8e4818c77a7090ad1c434 (2026-11-25, matches GitHub main HEAD)",
+      "license": "Code: MIT (LICENSE); Synthetic Datasets v3.0/v4.0: CC BY 4.0 (DATASET-LICENSE); Ni Haixia《天纪》transcripts: CC BY-NC-SA 4.0 (docs/tianji-ziwei/LICENSE.md)",
+      "accessibility": "local_checkout_and_public_github (20,498 stars)",
+      "independence_group": "IND-ENGINE-IZTRO",
+      "authority_level": "CROSS_VALIDATION_REFERENCE",
+      "role": "Reference for multi-school configuration switches (10 axes), audited brightness corrections vs iztro, non-destructive China DST handling, and edge-case regression tests.",
+      "verified_findings": [
+        "Next.js 16 + React 19 application wrapping iztro@^2.5.8 and lunar-javascript@^1.7.3, backed by 26 TypeScript regression suites in scripts/regression/ (e.g., dst-cn.test.ts, clock-adjust.test.ts, leap-policy-validation.test.ts, iztro-time-index-boundary.test.ts, sizhu-lichun-boundary.test.ts, natal-dual-sihua-same-palace.test.ts).",
+        "Documents and patches 24 brightness discrepancies between iztro defaults and《紫微斗数全书》/ Wenmo Tianji (e.g., 太阴, 贪狼, 铃星, 文曲, 擎羊, 紫微, 太阳, 天同, 天府, 天相, 天梁, 七杀) and provides 4 full brightness school tables (QS《全书》default, XD1, ZZ 中州, XD2).",
+        "Implements 10 school switches in lib/ziwei/school-config.ts: brightnessSchool, 5 Geng-year sihua variants (GYWYT 阳武阴同, GYWTY 阳武同阴, GYWFT 阳武府同, GYWFX 阳武府相, GYWTX 阳武同相), tianma (year vs month branch), tiankong, jiekong (3 modes), kuiyue (4 modes), tianshiTianshang, changsheng12 (3 modes), lateZishi (4 modes), and leapMonth (split [default] | next-month | prev-month | origin-month).",
+        "lib/ziwei/dst-cn.ts + clock-adjust.ts document the exact 1988 China DST start discrepancy (popular XLS_CN 1988-04-10 vs IANA Asia/Shanghai 1988-04-17) and intentionally present an opt-in reversible '-60 min' button rather than silently mutating user-entered birth hours."
+      ],
+      "known_limitations": [
+        "Base star-casting still relies on iztro (IND-ENGINE-IZTRO) with global astro.config() calls noted as a potential multi-tenant race if async.",
+        "Mixed licensing across subdirectories: docs/tianji-ziwei/ and research/nishi-video-reading/ carry NC/attribution constraints on Ni Haixia lecture transcripts; v3/v4 datasets (518k / 675k charts) are synthetic engine outputs, NOT verified real-person biographies."
+      ]
+    },
+    {
+      "source_id": "SRC-2C-QINTIAN-SIHUA",
+      "section": "2C",
+      "name": "qianye-wuyu/qintian-sihua",
+      "url": "https://github.com/qianye-wuyu/qintian-sihua",
+      "category": "school_methodology_skill",
+      "owner": "qianye-wuyu",
+      "commit_or_version": "HEAD ce449c0a190df09ebe2c14be8aecaac4f7cbf194 (2026-08-12, matches GitHub main HEAD)",
+      "license": "NO LICENSE (All Rights Reserved by default; distills copyrighted modern book by Xu Quanren 许铨仁)",
+      "accessibility": "local_checkout_and_public_github (51 stars)",
+      "independence_group": "IND-CLASSICAL-QINTIAN-XU",
+      "authority_level": "SEPARATE_SCHOOL_REFERENCE",
+      "role": "Structured doctrinal reference for Northern-School Qintian Sihua (来因宫, 生年四化体, 飞宫四化用, 离心/向心自化, 河洛一六共宗, 飞宫八大理则) and LLM OCR error modes on chart screenshots.",
+      "verified_findings": [
+        "Contains NO charting code; provides SKILL.md + 17 reference files in references/ (01-trinity.md through 13-laiyin.md, ten-gans-four-transform.md, verified-supplements.md, glossary.md, methodology-overview.md).",
+        "ten-gans-four-transform.md confirms Qintian Sihua uses the standard飞星 table: 甲廉破武阳, 乙机梁紫月, 丙同机昌廉, 丁阴同机巨, 戊贪月弼机, 己武贪梁曲, 庚阳武阴同, 辛巨日曲昌, 壬梁紫左武, 癸破巨阴贪 (noting Xu Quanren's prose explicitly exemplifies 甲, 戊, 壬, 癸).",
+        "verified-supplements.md documents 来因宫 rules (子/丑 excluded or secondary to 寅/卯 when Five-Tiger stems repeat), 河洛理数 pairings (一六共宗 命-疾, 二七同道 兄-迁, 三八为朋 夫-友, 四九为友 子-官, 五十同途 财-田, 10=田宅气数位, 9=官禄运途位), and Xu Quanren's 8 Flying-Palace Principles.",
+        "Documents practical multimodal failure mode: LLMs systematically misread dense Chinese 12-palace screenshots (confusing 官/交, 禄/友, 辰/酉, 未/午), motivating text-tree chart import/export."
+      ],
+      "known_limitations": [
+        "NO LICENSE file on GitHub and derived from Xu Quanren's modern copyrighted books/recordings — study concepts for cross-checking existing engine rules only; NEVER copy prose or ship files.",
+        "CALENDAR BUG IN SKILL.md (line 1474): instructs the agent to determine Ziwei birth-year stem using 立春 (LiChun) boundary ('若出生在公历当年立春之前，年干属上一年'), contradicting mainstream Ziwei / Wenmo Tianji's Lunar New Year (正月初一) rule."
+      ]
+    },
+    {
+      "source_id": "SRC-2C-IZTRO-DOCS",
+      "section": "2C",
+      "name": "iztro Official Documentation (紫微研习社)",
+      "url": "https://iztro.com/",
+      "category": "documentation_site",
+      "owner": "SylarLong",
+      "commit_or_version": "Live site HTTP 200 (mirrors iztro v2.6.5 docs/ build)",
+      "license": "MIT (part of SylarLong/iztro repo)",
+      "accessibility": "public_open_and_local_mirror",
+      "independence_group": "IND-ENGINE-IZTRO",
+      "authority_level": "CROSS_VALIDATION_REFERENCE",
+      "role": "API contract, type-definition, plugin/config guide, and introductory star/palace documentation for iztro.",
+      "verified_findings": [
+        "HTTP 200 OK ('紫微研习社 | iztro 文档与紫微斗数入门'); static VitePress build is also committed inside local iztro/docs/ across 6 languages (zh-CN, zh-TW, en-US, ja-JP, ko-KR, vi-VN).",
+        "Documents Astrolabe/Palace/Star/Horoscope TypeScript interfaces, kot() translation key system, and react-iztro / iztro-hook integration."
+      ],
+      "known_limitations": [
+        "Same authorship and algorithmic lineage as SylarLong/iztro (IND-ENGINE-IZTRO); not an independent astrological source."
+      ]
+    },
+    {
+      "source_id": "SRC-2C-REACT-IZTRO",
+      "section": "2C",
+      "name": "SylarLong/react-iztro",
+      "url": "https://github.com/SylarLong/react-iztro",
+      "category": "visualization_component_oss",
+      "owner": "SylarLong",
+      "commit_or_version": "v1.5.1 @ 007688bc9b6e0408aee9390192574c142b38fc62 (2026-11-17)",
+      "license": "MIT",
+      "accessibility": "public_github (537 stars, 112 forks)",
+      "independence_group": "IND-ENGINE-IZTRO",
+      "authority_level": "CROSS_VALIDATION_REFERENCE",
+      "role": "Open-source React component reference for rendering the 12-palace grid, center metadata panel, brightness/mutagen badges, and interactive decadal/yearly palace overlays.",
+      "verified_findings": [
+        "Verified via GitHub API and raw package.json (v1.5.1, MIT). Pure UI component consuming iztro FunctionalAstrolabe.",
+        "Implements color/size hierarchy for major/minor/adjective stars, palace stems/branches, dynamic horoscope indicator buttons (大限/小限/流年/流月/流日/流时), and re-ordered overlay palace names + horoscope mutagens upon selection."
+      ],
+      "known_limitations": [
+        "Pure presentation wrapper over iztro (IND-ENGINE-IZTRO); does not draw multi-palace Qintian flying-star vector arrows or self-transformation inward/outward glyphs out of the box."
+      ]
+    },
+    {
+      "source_id": "SRC-2C-ZIWEI-PUB",
+      "section": "2C",
+      "name": "紫微派 (ziwei.pub)",
+      "url": "https://ziwei.pub/",
+      "category": "web_application_reference",
+      "owner": "SylarLong",
+      "commit_or_version": "Live SPA inspected 2026-12-01 (bundle /assets/index-0n3N6GhN.js, /assets/astro-DGLm2Zch.js)",
+      "license": "Proprietary web frontend (powered by MIT iztro core)",
+      "accessibility": "public_open (HTTP 200 SPA)",
+      "independence_group": "IND-ENGINE-IZTRO",
+      "authority_level": "CROSS_VALIDATION_REFERENCE",
+      "role": "Live production web UI showcase by iztro's author demonstrating modern dark/light theme charting, quantitative view, and multi-layer horoscope interaction.",
+      "verified_findings": [
+        "HTTP 200 OK ('紫微派，以清晰的星盘与量化视角研习紫微斗数'). Built and operated by SylarLong on top of iztro.",
+        "Demonstrates clean responsive SPA theming (light/dark/system), client-side astro module preloading, and integrated AI/chart workspace."
+      ],
+      "known_limitations": [
+        "Shares SylarLong/iztro engine (IND-ENGINE-IZTRO) — MUST NOT be counted as independent chart verification against iztro. Website frontend code/CSS is not published under an open-source license."
+      ]
+    },
+    {
+      "source_id": "SRC-2C-MINUTES-ZIWEIDOUSHU",
+      "section": "2C",
+      "name": "minutes1125-star/ZIWEIDOUSHU",
+      "url": "https://github.com/minutes1125-star/ZIWEIDOUSHU",
+      "category": "agent_skill_and_validation_workflow",
+      "owner": "minutes1125-star",
+      "commit_or_version": "v1.0.0 @ 3ce39cf965a6533f7a5928a34b4bb837e3d2307c (2026-05-27)",
+      "license": "MIT",
+      "accessibility": "public_github (HTTP 200 raw & API)",
+      "independence_group": "IND-ENGINE-IZTRO",
+      "authority_level": "CROSS_VALIDATION_REFERENCE",
+      "role": "Reference workflow for fail-closed input validation, NOAA true-solar-time + China DST conversion, boundary-proximity warnings, and Codex/agent skill packaging (SKILL.md + agents/openai.yaml).",
+      "verified_findings": [
+        "Inspected full 35-file tree plus scripts/ziwei-chart.mjs, scripts/cross-check.mjs, scripts/validate-fixtures.mjs, docs/validation-policy.md, and agents/openai.yaml.",
+        "True solar time workflow: requires exact HH:MM (1900–2100), place or lat/lon+timezone, and gender; computes NOAA fractional-year Equation of Time + longitude correction 4 * (lon - offset * 15) where Asia/Shanghai offset switches from 8 to 9 during 1986–1991 China DST (algebraically subtracting 60m DST while correcting to 120°E); emits boundaryWarning=true whenever true solar time is within <=5 minutes of a 2-hour branch boundary.",
+        "Deterministic 7-stage validation blocks output (exit code 2) if 12 required palaces or 14 unique major stars fail partition checks, if any of the 4 year-stem mutagens cannot be located on the cast chart, if wuxingJu disagrees with local 60-Jiazi Nayin table, or if decadal direction violates yang-male/yin-female clockwise rule.",
+        "Includes Codex-compatible SKILL.md and agents/openai.yaml metadata."
+      ],
+      "known_limitations": [
+        "CROSS-CHECK BOUNDARY BUG in scripts/cross-check.mjs: compares iztro's summary.chineseDate (which uses yearDivide='normal' = Lunar New Year and dayDivide='forward') directly against lunar-javascript's getEightChar() (which uses 立春 year boundary and midnight day boundary), causing false failures between LiChun and Lunar New Year and during 23:00–23:59 late Rat hour.",
+        "Hardcodes 1988 China DST start as 1988-04-10T02:00 (diverging from IANA tzdata's 1988-04-17T02:00), hardcodes fixed non-DST TZ_OFFSETS for Asia/Hong_Kong (8), Asia/Taipei (8), America/New_York (-5) (ignoring all HK/TW/US historical DST!), and falls back to live network OpenStreetMap Nominatim for cities outside 16 Chinese aliases.",
+        "Wraps iztro@2.5.8 (IND-ENGINE-IZTRO), not an independent star-casting implementation."
+      ]
+    },
+    {
+      "source_id": "SRC-2C-BONUS-ZIWEIFORGE",
+      "section": "2C",
+      "name": "gitstq/ZiweiForge (Bonus Local Independent Engine)",
+      "url": "https://github.com/gitstq/ZiweiForge",
+      "category": "chart_engine_oss_independent",
+      "owner": "gitstq / ZiweiForge contributors",
+      "commit_or_version": "v1.0.0 @ 86f22cbdd2b4 (2026-10-28)",
+      "license": "MIT",
+      "accessibility": "local_checkout_and_public_github",
+      "independence_group": "IND-ENGINE-ZIWEIFORGE",
+      "authority_level": "CROSS_VALIDATION_REFERENCE",
+      "role": "Genuinely independent zero-dependency Python Ziwei & astronomical calendar engine (VSOP87 + Meeus) available locally to break single-source dependence on iztro / 6tail.",
+      "verified_findings": [
+        "Present in local 04_第三方源码库_repos/ZiweiForge (MIT, Python >=3.8, zero runtime dependencies).",
+        "Computes solar terms via VSOP87 (ziweiforge/astro/_vsop87.py), new moons via Meeus lunation formulas, lunar calendar arrangement, and Ziwei chart construction independently of SylarLong/iztro and 6tail/lunar-python."
+      ],
+      "known_limitations": [
+        "Smaller star/horoscope feature surface than iztro; school defaults must be aligned explicitly before differential testing."
+      ]
+    },
+    {
+      "source_id": "SRC-2D-FATE-BENCH",
+      "section": "2D",
+      "name": "shunshi-ai/fate-bench",
+      "url": "https://github.com/shunshi-ai/fate-bench",
+      "category": "validation_dataset",
+      "owner": "Shunshi.AI",
+      "commit_or_version": "HEAD 0a6e47c2f9efc927cc6a9f46e001768a2898175c (2026-10-18, matches GitHub main HEAD)",
+      "license": "Code: MIT (LICENSE-CODE); Compilation/Schema/Derived Charts: CC BY 4.0 (LICENSE-DATA; underlying exam items copyright HKJFMA & contributing masters)",
+      "accessibility": "local_checkout_and_public_github (also on Hugging Face datasets/shunshi-ai/fate-bench)",
+      "independence_group": "IND-DATA-HKJFMA",
+      "authority_level": "CROSS_VALIDATION_REFERENCE",
+      "role": "Primary empirical validation dataset pairing real individuals' birth records with sealed-answer, organizer-verified life events and human practitioner baselines.",
+      "verified_findings": [
+        "Exact verified counts: 71 distinct individuals/cases in data/cases.json (69 with precomputed BaZi & Ziwei charts via lunar-python + py-iztro; 2 with charts_unavailable: hkjfma_2013_c4 [birth hour is the exam question, 1 item] and hkjfma_2018_c6 [birth data omitted on HKJFMA source page, 5 items]) and 335 multiple-choice questions in data/hkjfma_qa.json & data/fate_bench.jsonl across 11 editions (2010–2013, 2018, 2021–2026).",
+        "Answer provenance breakdown (data/hkjfma_qa.json): 255 'official' items verified character-by-character against HKJFMA text/photographed answer sheets (2010:9, 2011:15, 2012:15, 2013:16, 2018:40, 2022:40, 2023:40, 2024:40, 2026:40) vs 80 'third-party' items where HKJFMA never published an answer sheet (2021:40 from BaziQA; 2025:40 from MingLi-Bench, cross-checked 40/40 with BaziQA).",
+        "Event category distribution (335 items): 婚姻 79, 事业 52, 家庭 51, 健康 35, 财运 31, 学业 26, 性格 22, 子女 18, 运势 7, 外貌 5, 灾劫 4, 官非 4, None 1. Edition 9 (2018, 40 items, bilingual zh+en) uniquely labels the contributing master's method (子平八字 ×6, 紫微斗數 ×2, 奇門遁甲 ×1).",
+        "Birth-time precision across 71 cases: 27 explicit HH:MM clock times (including all 4 子時 cases: 00:30, 23:15, 23:34, 00:35 — so early vs late Rat hour is unambiguous in all 4), 17 integer clock hours (:00), 6 two-hour windows printed as HH:MM ranges (e.g., 19:00–20:59 parsed as 19:00), 19 traditional shichen-only cases (resolved to 2-hour midpoint), and 2 unavailable.",
+        "data/human_baseline.json records published top professional practitioner scores (noting diving-style drop-best/drop-worst scoring from 9th edition onward vs raw score ceiling, e.g., 2022 best raw score 21/40 vs random 10/40)."
+      ],
+      "known_limitations": [
+        "SCHEMA GOTCHA: data/fate_bench.jsonl OMITS the 'answer_provenance' field ('official' vs 'third-party') that exists in data/hkjfma_qa.json! Consumers must join with hkjfma_qa.json by 'id' to filter out the 80 third-party items (2021 & 2025).",
+        "NO TRUE-SOLAR-TIME OR HISTORICAL DST APPLIED in precomputed charts: resolved_time explicitly states 'as published (no true-solar-time correction applied)'. E.g., mlb_case_28 (1993-04-08 23:34 Singapore, ~103.8°E on UTC+8 clock -> ~22:29 true solar 亥時!), mlb_case_30 (1973-08-24 00:35 Malaysia, UTC+07:30 civil clock pre-1982), and multiple 1946–1979 Hong Kong summer births (HKST UTC+9). Precomputed charts in cases.json also come from py-iztro (IND-ENGINE-IZTRO).",
+        "Underlying HKJFMA exam prose is reproduced for research/evaluation with attribution (LICENSE-DATA explicitly disclaims granting commercial republication rights over HKJFMA's original exam text)."
+      ]
+    },
+    {
+      "source_id": "SRC-2D-HKJFMA",
+      "section": "2D",
+      "name": "香港青年術數家協會 (HKJFMA — 全球算命師大賽)",
+      "url": "https://hkjfma.org/",
+      "category": "primary_case_organizer",
+      "owner": "Hong Kong Junior Fengshui Master Association (香港青年術數家協會)",
+      "commit_or_version": "Editions 1–17 (2010–2026); live site verified HTTP 200 on 2026-12-01",
+      "license": "Publicly posted competition archives (copyright retained by HKJFMA & contributing masters; robots.txt allows public pages)",
+      "accessibility": "public_open (HTTP 200; 79 source images & transcripts archived locally in fate-bench/data/raw/hkjfma/)",
+      "independence_group": "IND-DATA-HKJFMA",
+      "authority_level": "CROSS_VALIDATION_REFERENCE",
+      "role": "Upstream primary source of anonymized real-person birth data and post-contest official answer keys.",
+      "verified_findings": [
+        "https://hkjfma.org/ returns HTTP 200 OK; fate-bench/data/raw/hkjfma/_pages_index.json and INVENTORY.md document every edition URL and why intermediate editions without public answer keys (e.g., 2014–2017, 2019–2020) were excluded.",
+        "2011 (2nd edition) prints the contributing master's hand-cast Four Pillars alongside birth data (3/3 verified matching in cases.json)."
+      ],
+      "known_limitations": [
+        "Editions 2021 and 2025 have no official answer key on hkjfma.org; birth records are anonymized and normally omit hospital-certificate verification (equivalent to Rodden A/B practitioner-submitted records rather than AA civil certificates)."
+      ]
+    },
+    {
+      "source_id": "SRC-2D-MINGLI-BENCH",
+      "section": "2D",
+      "name": "DestinyLinker/MingLi-Bench",
+      "url": "https://github.com/DestinyLinker/MingLi-Bench",
+      "category": "validation_dataset_upstream",
+      "owner": "Destiny Linker",
+      "commit_or_version": "HEAD b7433280fd86d7a7c27debbc47d0303c218f0bfd (2026-05-09)",
+      "license": "MIT",
+      "accessibility": "local_vendored_and_public_github (2,633 stars)",
+      "independence_group": "IND-DATA-HKJFMA",
+      "authority_level": "CROSS_VALIDATION_REFERENCE",
+      "role": "Upstream normalized transcription of HKJFMA 2022–2025 (160 items, 32 cases) vendored into fate-bench.",
+      "verified_findings": [
+        "GitHub HEAD b7433280fd86 (2026-05-09) matches the verbatim copy vendored in fate-bench/data/vendor/minglibench/.",
+        "2022–2024 answers (120/120) match HKJFMA's photographed official answer sheets; fortune_api_results.json was precomputed with SylarLong/iztro."
+      ],
+      "known_limitations": [
+        "Subset of IND-DATA-HKJFMA (already 100% merged into fate-bench — do NOT double-count); 2025 answers (40 items) lack an official HKJFMA answer sheet; raw/*.txt uses inconsistent inline answer markers across years."
+      ]
+    },
+    {
+      "source_id": "SRC-2D-BAZIQA",
+      "section": "2D",
+      "name": "ChenJiangxi/BaziQA",
+      "url": "https://github.com/ChenJiangxi/BaziQA",
+      "category": "validation_dataset_upstream",
+      "owner": "Chen & Liu (arXiv:2602.12889)",
+      "commit_or_version": "Upstream HEAD 3bad3deaa5aa3a191c9c68b4d8b17f46decff45e (2026-10-22); vendored @ 8ea8222f8bd8ef8a6f1a5fb012344935a66e7686",
+      "license": "README states MIT grant/badge, but NO LICENSE file present in repository (GitHub SPDX: NOASSERTION)",
+      "accessibility": "local_vendored_subset_and_public_github (90 stars)",
+      "independence_group": "IND-DATA-HKJFMA",
+      "authority_level": "CROSS_VALIDATION_REFERENCE",
+      "role": "Cross-check transcription for HKJFMA 2021–2025 (contest8_*.json) and methodological reference on stated/clock/true_solar modes (paipan/README.md).",
+      "verified_findings": [
+        "Matches HKJFMA official answer sheets 120/120 on 2022–2024 and agrees 40/40 with MingLi-Bench on 2025; supplies the 40 third-party answers for 2021.",
+        "Upstream repo expanded to 555 questions (2010–2026) by 2026-10-22, still derived from the same HKJFMA contest (IND-DATA-HKJFMA)."
+      ],
+      "known_limitations": [
+        "SEVERE DATA QUALITY BUG in celebrity50_zh.json (deliberately excluded by fate-bench): 44 of 50 public figures have placeholder birth time '12:00' (time unknown) while falsely marked 'approximate: false', which corrupts Ziwei 命宫.",
+        "contest8_2021.json mislabels two question IDs on the 9th subject as P033-Q39/Q40; missing formal LICENSE file."
+      ]
+    },
+    {
+      "source_id": "SRC-2D-ASTRO-DATABANK",
+      "section": "2D",
+      "name": "Astro-Databank & Rodden Rating Methodology (astro.com)",
+      "url": "https://www.astro.com/astro-databank/Astro-Databank%3AData_collecting",
+      "category": "birth_time_provenance_methodology",
+      "owner": "Astrodienst AG / Lois Rodden",
+      "commit_or_version": "Live web check 2026-12-01 (Rodden Rating standard AA/A/B/C/DD/X/XX)",
+      "license": "Proprietary database (Astrodienst AG; bulk scraping/redistribution prohibited)",
+      "accessibility": "gated_by_antibot_js_challenge (redirects to /cgi/prep.cgi/... 'Checking your browser... Enable JavaScript to proceed' — NOT bypassed per compliance policy)",
+      "independence_group": "IND-DATA-ASTRO-DATABANK",
+      "authority_level": "CROSS_VALIDATION_REFERENCE",
+      "role": "Methodological standard for grading birth-time source reliability (Rodden Rating) in Ziwei Workbench case schemas.",
+      "verified_findings": [
+        "Direct HTTP GET to https://www.astro.com/astro-databank/ and Astro-Databank:Data_collecting redirects to Astrodienst's JS browser-check interstitial (/cgi/prep.cgi/). Per strict policy, we stopped immediately without attempting bypass.",
+        "Lois Rodden's public classification scale provides the exact taxonomy needed for Ziwei case provenance metadata: AA (official birth certificate / civil registry / contemporaneously written family record), A (quoted directly by subject/kin/associate), B (biography/autobiography), C (caution / unverified source / rectified from events), DD (dirty data — conflicting birth times), X (date known, birth time unknown — MUST NOT be defaulted to 12:00!)."
+      ],
+      "known_limitations": [
+        "Gated against automated HTTP clients and proprietary in copyright — adopt ONLY the conceptual Rodden Rating scale (AA/A/B/C/DD/X) in Ziwei Workbench's case metadata schema; do NOT scrape or bundle Astro-Databank records."
+      ]
+    },
+    {
+      "source_id": "SRC-2E-HKO-CONVERSION",
+      "section": "2E",
+      "name": "香港天文台《公历与农历日期对照表》(1901–2100)",
+      "url": "https://www.hko.gov.hk/sc/gts/time/conversion.htm",
+      "category": "authoritative_calendar_reference",
+      "owner": "Hong Kong Observatory (香港特别行政区政府香港天文台)",
+      "commit_or_version": "1901–2100 annual tables T1901c.txt..T2100c.txt (verified HTTP 200 on 2026-12-01)",
+      "license": "HKO Intellectual Property Notice (free public viewing & non-commercial research reference; commercial redistribution requires HKO permission)",
+      "accessibility": "public_open (HTTP 200 on conversion.htm, conversion1_text.htm, and T1901c.txt..T2100c.txt)",
+      "independence_group": "IND-CAL-HKO",
+      "authority_level": "OBSERVATORY_GROUND_TRUTH",
+      "role": "Authoritative observatory ground truth (1901–2100) for Gregorian-Lunar dates, leap months, month sizes (大小月), and 24 solar-term dates, independent of ShouXing analytical approximations.",
+      "verified_findings": [
+        "conversion.htm and conversion1_text.htm return HTTP 200 OK and link to 200 UTF-8 plain-text annual tables at https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T<YEAR>c.txt (and English T<YEAR>e.txt), verified on T2096c.txt.",
+        "Each table lists header sexagenary year & zodiac (e.g., '2096(丙辰 - 肖龍)年公曆與農曆日期對照表') followed by daily rows of Gregorian date, Lunar month/day (with 閏月 markers), weekday, and solar term name (節氣)."
+      ],
+      "known_limitations": [
+        "Covers 1901–2100 only; gives solar terms at date resolution (not exact HH:MM:SS交节 timestamps); HKO IP terms restrict raw table redistribution in commercial bundles (use for offline CI verification or cite without bundling raw HKO files)."
+      ]
+    },
+    {
+      "source_id": "SRC-2E-HUNGTCS-CALENDAR-DB",
+      "section": "2E",
+      "name": "hungtcs/traditional-chinese-calendar-database",
+      "url": "https://github.com/hungtcs/traditional-chinese-calendar-database",
+      "category": "calendar_verification_dataset",
+      "owner": "鸿则 (hungtcs)",
+      "commit_or_version": "v0.0.2-1 @ d3525214eae0e5d5639c5a1421a73eb662b889aa (2022-08-01)",
+      "license": "Code/packaging: MIT; Underlying data: Hong Kong Observatory terms ('数据来源于香港天文台，请遵守相关协议使用')",
+      "accessibility": "public_github (854 files, HTTP 200)",
+      "independence_group": "IND-CAL-HKO",
+      "authority_level": "OBSERVATORY_GROUND_TRUTH",
+      "role": "Machine-readable JSON/CSV/binary compilation of HKO 1901–2100 Gregorian-Lunar-SolarTerm tables for automated CI differential testing against lunar-python / sxtwl / ziwei-engine.",
+      "verified_findings": [
+        "Verified HEAD d3525214eae0e5d5639c5a1421a73eb662b889aa: ships database/origin/ (raw HKO text files), database/all.csv, database/all.json, database/all.bin (639 KB zlib), and per-year database/json/1901.json..2100.json.",
+        "Verified JSON record schema on 1901.min.json: { day: '星期二', gregorian: { year: 1901, month: 1, date: 1 }, lunar: { year: '庚子', month: '十一月', date: '十一', leapMonth: false }, zodiac: '鼠', solarTerm?: '小寒' }.",
+        "Provides an ideal 73,049-day (1901–2100) independent oracle against IND-CAL-SHOUXING (lunar-python / iztro / sxtwl_cpp)."
+      ],
+      "known_limitations": [
+        "Shares upstream data with HKO (IND-CAL-HKO) — NOT independent of HKO, and inherits HKO's underlying data terms.",
+        "Author explicitly notes in README: converted JSON was not exhaustively hand-audited against database/origin; any CI mismatch should be triaged against raw HKO T<YEAR>c.txt."
+      ]
+    },
+    {
+      "source_id": "SRC-2E-LUNAR-PYTHON",
+      "section": "2E",
+      "name": "6tail/lunar-python",
+      "url": "https://github.com/6tail/lunar-python",
+      "category": "calendar_library_oss",
+      "owner": "6tail",
+      "commit_or_version": "v1.4.9 @ 1645ad3b3653 (2026-11-05)",
+      "license": "MIT",
+      "accessibility": "local_checkout_and_public_github",
+      "independence_group": "IND-CAL-SHOUXING",
+      "authority_level": "CROSS_VALIDATION_REFERENCE",
+      "role": "Pure-Python zero-dependency calendar library for Solar/Lunar conversion, exact JieQi timestamps, and BaZi EightChar (sect=1 vs sect=2 late-Rat handling).",
+      "verified_findings": [
+        "Local checkout v1.4.9 (MIT, Python >=3.8, zero external dependencies, 20 unit test suites in test/).",
+        "Inspected lunar_python/util/ShouXingUtil.py: uses ShouXing WanNianLi nutation (__NUT_B) and ΔT (__DT_AT) polynomials plus precomputed lunar month tables.",
+        "Supports EightChar.setSect(1) (23:00 advances day pillar) vs setSect(2) (default: 23:00 keeps current day pillar while advancing hour stem)."
+      ],
+      "known_limitations": [
+        "Shares 6tail / ShouXing lineage (IND-CAL-SHOUXING) with lunar-typescript and lunar-javascript used by iztro and x-iztro — agreement between lunar-python and iztro is single-lineage agreement, NOT independent astronomical verification!",
+        "Does not perform timezone/DST or longitude true-solar-time conversion internally."
+      ]
+    },
+    {
+      "source_id": "SRC-2E-SXTWL-CPP",
+      "section": "2E",
+      "name": "yuangu/sxtwl_cpp",
+      "url": "https://github.com/yuangu/sxtwl_cpp",
+      "category": "astronomical_calendar_library_oss",
+      "owner": "元谷 (yuangu)",
+      "commit_or_version": "v2.x @ 7598b0601a76 (2024-11-04)",
+      "license": "BSD-3-Clause",
+      "accessibility": "local_checkout_and_public_github",
+      "independence_group": "IND-CAL-SHOUXING",
+      "authority_level": "CROSS_VALIDATION_REFERENCE",
+      "role": "C++ astronomical ephemeris reference (BC 722 onward) based on ShouXing TianWenLi for wide-epoch Julian Day & exact solar-term verification.",
+      "verified_findings": [
+        "Local checkout at 7598b0601a76 (BSD-3-Clause); C++ core in src/ (eph.cpp, SSQ.cpp, JD.cpp, sxtwl.cpp) with SWIG bindings in export/ (Python, Go, C#, Java, PHP7, Lua) and archived original sxwnl.7z in doc/.",
+        "Computes lunations and solar terms directly from ShouXing ephemeris series without relying on 1900–2100 bitmask tables, historically accurate from BC 722 onward."
+      ],
+      "known_limitations": [
+        "Derives from Xu Jianwei's 寿星天文历 (IND-CAL-SHOUXING), same theoretical root as lunar-python's ShouXingUtil; requires C++/SWIG compilation if not installed from prebuilt wheel."
+      ]
+    },
+    {
+      "source_id": "SRC-2E-MACOS-ZONEINFO",
+      "section": "2E",
+      "name": "IANA Time Zone Database (macOS Python zoneinfo)",
+      "url": "https://www.iana.org/time-zones",
+      "category": "timezone_and_dst_database",
+      "owner": "IANA / Paul Eggert et al. (bundled in macOS / Python stdlib zoneinfo)",
+      "commit_or_version": "tzdata 2026f (verified on host Python 3.9.6 via /usr/share/zoneinfo/+VERSION and /var/db/timezone/zoneinfo/+VERSION)",
+      "license": "Public Domain (tzdb data)",
+      "accessibility": "builtin_stdlib_on_host",
+      "independence_group": "IND-TZ-IANA",
+      "authority_level": "CROSS_VALIDATION_REFERENCE",
+      "role": "Civil timezone offset and historical Daylight Saving Time (DST) lookup for Mainland China, Hong Kong, Taiwan, Macau, and global birthplaces.",
+      "verified_findings": [
+        "Asia/Shanghai (26 transitions 1940–2005): 14 wartime/ROC Shanghai transitions (1940–1942, 1945–1949), ZERO transitions 1950–1985, and 12 PRC nationwide DST transitions (1986–1991, switching 02:00->03:00 CDT UTC+9 in spring and 02:00->01:00 CST UTC+8 in autumn): 1986 (05-04..09-14), 1987 (04-12..09-13), 1988 (04-17..09-11 in IANA!), 1989 (04-16..09-17), 1990 (04-15..09-16), 1991 (04-14..09-15).",
+        "Asia/Hong_Kong (68 transitions 1940–2005): 1941 HKST/HKWT (+08:30) & wartime JST (+09:00 until 1945-11-18), annual Hong Kong Summer Time (HKST UTC+9, switching mostly at 03:30 local time!) every year 1946–1976 (including winter oil-crisis DST 1973-12-30..1974-10-20), hiatus 1977–1978, final HKST 1979-05-13 03:30..1979-10-21 03:30, none since 1980.",
+        "Asia/Taipei (39 transitions 1940–2005): JST (+09:00) until 1945-09-21 01:00->00:00 CST, annual Taiwan DST (CDT UTC+9) 1946–1961, hiatus 1962–1973, oil-crisis DST 1974–1975 (Apr 1 – Sep 30), hiatus 1976–1978, final Taiwan DST 1979-07-01 00:00..1979-09-30 24:00.",
+        "Asia/Macau has 70 transitions (1941–1979, incl. wartime UTC+10 in 1942–1943); Asia/Chongqing matches Asia/Shanghai (26 transitions) in modern tzdata; Asia/Urumqi is fixed UTC+06:00 with 0 transitions."
+      ],
+      "known_limitations": [
+        "CRITICAL 1988 CHINA DST DISCREPANCY: IANA tzdata 2026f encodes PRC rule 'Sun>=11' -> 1988-04-17 02:00, whereas Chinese State Council notices and mainstream astrology software (Wenmo Tianji XLS_CN, Renhuai123/ziwei-doushu, ZIWEIDOUSHU) record 1988-04-10 02:00! Births in Mainland China during 1988-04-10..1988-04-17 MUST surface an explicit ambiguity warning.",
+        "Asia/Shanghai pre-1949 reflects Shanghai municipal history, NOT nationwide rural/interior China; Asia/Urumqi encodes UTC+6 whereas most Xinjiang official birth records use Beijing Time (UTC+8); furthermore, software cannot know whether a user already subtracted 1h DST mentally, so DST adjustment must be explicit/toggleable rather than silent."
+      ]
+    },
+    {
+      "source_id": "SRC-2F-WINDADA",
+      "section": "2F",
+      "name": "Windada 免费紫微斗数算命 (fate.windada.com)",
+      "url": "https://fate.windada.com/cgi-bin/fate_gb",
+      "category": "product_ui_reference",
+      "owner": "Windada (www.windada.com)",
+      "commit_or_version": "Live CGI page inspected 2026-12-01 (HTTP 200 UTF-8)",
+      "license": "Proprietary web service (UI/interaction study only)",
+      "accessibility": "public_open (HTTP 200 on entry form; no CAPTCHA triggered on form GET)",
+      "independence_group": "IND-UI-REFERENCE",
+      "authority_level": "CROSS_VALIDATION_REFERENCE",
+      "role": "Classic CGI form & palace-drilldown UX benchmark for wide-year (AD 1–3400) input and explicit early/late Rat hour disambiguation.",
+      "verified_findings": [
+        "Entry page returns HTTP 200 UTF-8 with clean form controls (Sex, Solar/Lunar, Year 1–3400, Month 1–12, Leap checkbox, Day 1–31, and 24 one-hour slots explicitly separating '子 00:00~00:59' and '子 23:00~23:59').",
+        "Companion navigation links DST lookup, world time, lat/lon lookup, and true solar time calculators; output chart supports clicking 12 palace titles, decadal ranges (大限), or nominal ages (小限) for contextual readings."
+      ],
+      "known_limitations": [
+        "Traditional server-rendered CGI page reload model; lacks client-side real-time flying-star vector overlays or multi-layer side-by-side comparison. Proprietary content/HTML must not be copied."
+      ]
+    },
+    {
+      "source_id": "SRC-2F-ZIWEICN-PP",
+      "section": "2F",
+      "name": "紫微斗数学堂在线排盘 (ziweicn.com/pp)",
+      "url": "https://www.ziweicn.com/pp/",
+      "category": "product_ui_reference",
+      "owner": "紫微斗数学堂 / 炎一 (www.ziweicn.com)",
+      "commit_or_version": "Live web app inspected 2026-12-01 (HTTP 200 UTF-8)",
+      "license": "Proprietary web frontend (footer credits MIT iztro charting engine)",
+      "accessibility": "public_open (HTTP 200, no CAPTCHA)",
+      "independence_group": "IND-UI-REFERENCE",
+      "authority_level": "CROSS_VALIDATION_REFERENCE",
+      "role": "Modern web UI reference for combining Sanhe / Sihua / Feixing mode tabs, per-mutagen arrow filtering, self-transformation glyphs, and palace-click behaviors.",
+      "verified_findings": [
+        "Footer explicitly states '排盘引擎 iztro · 三合／四化／飞星三式解读为本地规则引擎生成' (confirming chart engine is also IND-ENGINE-IZTRO).",
+        "Public UI toolbar exposes high-signal interaction concepts: (1) 3 school view tabs (三合派 / 四化派 / 飞星派); (2) mutagen filter pills (全部 / 只看禄 / 只看权 / 只看科 / 只看忌); (3) temporal stepper (大限 / 流年 ‹ › / 流月 / 流日) + overlay toggles (叠加大限 / 叠加流年); (4) visual encoding legend ('箭头朝外＝离心／朝内＝向心', '虚线小框＝自化，实心底色＝生年四化'); (5) split click targets ('点击宫位＝高亮该宫三方四正并开详解（再点一次取消）· 点宫名＝只看详解 · 飞星派模式显示飞化连线（点宫位切换飞星起点）'); (6) export actions (本命盘 / 大限盘 / PNG / 账本)."
+      ],
+      "known_limitations": [
+        "Proprietary site assets/CSS/copy — study UX affordances only; underlying chart engine is iztro (not an independent algorithmic reference)."
+      ]
+    },
+    {
+      "source_id": "SRC-2F-WENMO-TIANJI",
+      "section": "2F",
+      "name": "文墨天机 (Wenmo Tianji)",
+      "url": "https://www.wenmotianji.com/",
+      "category": "product_ui_reference",
+      "owner": "文墨天机团队 (Commercial cross-platform app)",
+      "commit_or_version": "Publicly documented interaction & text-export conventions (verified via public docs & local repo cross-references 2026-12-01)",
+      "license": "Proprietary commercial software (strictly zero asset/code copying)",
+      "accessibility": "public_documentation_and_text_format_reference",
+      "independence_group": "IND-UI-REFERENCE",
+      "authority_level": "CROSS_VALIDATION_REFERENCE",
+      "role": "Industry-standard UX reference for 12-palace grid density, 三方四正 lines, flying-star arrows, temporal layer strip, and plain-text tree export.",
+      "verified_findings": [
+        "Canonical 4×4 square grid with 12 perimeter palaces (寅 at bottom-left, clockwise branches 子..亥) surrounding a 2×2 central metadata panel (中宫: birth clock/true-solar time, Four Pillars, Five-Elements Bureau, 命主/身主, 来因宫).",
+        "Interaction model: tapping a palace highlights its 三方四正 (triad + opposite palace) via connecting lines/borders and emits color-coded 4-transformation flying arrows (禄/权/科/忌) from that palace's stem, while inward/outward mini-arrows mark 向心/离心自化.",
+        "Bottom temporal selector strip enables 1-tap switching/stacking across 本命 -> 大限 -> 流年 -> 流月 -> 流日 -> 流时 without re-entering birth data.",
+        "Provides a widely adopted plain-text tree export ('文墨天机紫微斗数命盘 / ├基本信息 / ├命盘十二宫', documented in qintian-sihua/README.md) that eliminates OCR errors when sharing charts with AI tools."
+      ],
+      "known_limitations": [
+        "Closed-source commercial product; default school switches (e.g., split leap month, XLS_CN 1988-04-10 DST prompt without auto-subtraction, QS brightness default) are empirically documented in Renhuai123/ziwei-doushu audits rather than open source code."
+      ]
+    },
+    {
+      "source_id": "SRC-2G-SOUFFLE",
+      "section": "2G",
+      "name": "Soufflé Datalog Engine (souffle-lang)",
+      "url": "https://souffle-lang.github.io/provenance",
+      "category": "symbolic_reasoning_engine",
+      "owner": "souffle-lang contributors",
+      "commit_or_version": "Release 2.5 @ HEAD 2adf8c07210fe54f235e6e2d343c49b9d131463d (2026-10-31)",
+      "license": "UPL-1.0 (Universal Permissive License 1.0)",
+      "accessibility": "public_github_and_docs (not installed on host macOS)",
+      "independence_group": "IND-FORMAL-TOOLS",
+      "authority_level": "CROSS_VALIDATION_REFERENCE",
+      "role": "Architectural reference for Horn-clause derivation and minimal-height proof-tree provenance ('-t explain').",
+      "verified_findings": [
+        "Verified GitHub release 2.5 (UPL-1.0 permissive license) and official provenance documentation (https://souffle-lang.github.io/provenance).",
+        "Soufflé's provenance transformer (-t explain / -t explore) instruments Datalog rules to synthesize minimal-height proof trees explaining why any derived tuple holds or fails (subproof negation/explain)."
+      ],
+      "known_limitations": [
+        "NOT RECOMMENDED AS A RUNTIME DEPENDENCY for Ziwei Workbench 1.0.0: requires an external C++ compiler/binary ('souffle' is absent on this macOS host), lacks a lightweight pure-Python wheel, and ziwei-engine already implements a pure-Python typed proof layer (pipeline.py -> compose.py -> 证明层). Adopt minimal-height proof-tree semantics in Python without adding Soufflé binary coupling."
+      ]
+    },
+    {
+      "source_id": "SRC-2G-HYPOTHESIS",
+      "section": "2G",
+      "name": "Hypothesis (Property-Based Testing for Python)",
+      "url": "https://github.com/HypothesisWorks/hypothesis",
+      "category": "verification_and_testing_tool",
+      "owner": "HypothesisWorks / David R. MacIver et al.",
+      "commit_or_version": "PyPI v6.170.27 @ b1841830afc2504199a6f7d2519f6b9db03742d7 (2026-11-30)",
+      "license": "MPL-2.0",
+      "accessibility": "public_pypi_and_github (pure-Python wheel)",
+      "independence_group": "IND-FORMAL-TOOLS",
+      "authority_level": "CROSS_VALIDATION_REFERENCE",
+      "role": "Primary property-based & stateful fuzzing framework for testing Ziwei calendar boundaries, star-partition invariants, and six-layer temporal rules in CI.",
+      "verified_findings": [
+        "Latest PyPI release 6.170.27 (2026-11-30, MPL-2.0, requires Python >=3.11; earlier 6.x supports Python 3.9+).",
+        "Directly applicable to shrinking minimal counterexamples across (date, minute, longitude, timezone, gender, school_config): e.g., verifying 14-major-star exact cardinality, 天府/紫微 reflection symmetry, 禄存-擎羊-陀罗 adjacency, 4-mutagen uniqueness per stem, and HKO vs engine lunar conversion parity."
+      ],
+      "known_limitations": [
+        "Latest Hypothesis 6.170.x requires Python >=3.11 (host /usr/bin/python3 is 3.9.6, so Workbench 1.0.0 dev/runtime venv should standardize on Python >=3.11). MPL-2.0 is weak file-level copyleft and used strictly as a dev/test dependency (not shipped in runtime wheel if undesired)."
+      ]
+    },
+    {
+      "source_id": "SRC-2G-Z3",
+      "section": "2G",
+      "name": "Z3 Theorem Prover (z3-solver)",
+      "url": "https://github.com/Z3Prover/z3",
+      "category": "smt_formal_verification",
+      "owner": "Microsoft Research / Z3Prover",
+      "commit_or_version": "PyPI z3-solver v5.4.1.0 (2026-11-11); GitHub release z3-5.3.3 / HEAD 433f6dc34c1b (2026-11-30)",
+      "license": "MIT",
+      "accessibility": "public_pypi_and_github (8 prebuilt platform wheels incl. macOS)",
+      "independence_group": "IND-FORMAL-TOOLS",
+      "authority_level": "CROSS_VALIDATION_REFERENCE",
+      "role": "Optional offline/CI SMT solver for formally proving consistency, reachability, and mutual exclusion of symbolic rules in rules/techniques.json and school tables.",
+      "verified_findings": [
+        "PyPI z3-solver 5.4.1.0 (MIT License) ships prebuilt wheels (~tens of MB) with finite-domain/bitvector/enum theories ideal for 12-branch × 10-stem × 14-star × 4-mutagen finite constraints.",
+        "Can statically prove that every technique in rules/techniques.json is satisfiable by at least one astronomically valid (year_stem, lunar_month, lunar_day, shichen) tuple (catching impossible/dead composite rules that naïve unit tests miss) and synthesize exact witness charts where two school configs diverge."
+      ],
+      "known_limitations": [
+        "Native C++ shared library (~30–50 MB wheel) — keep strictly in optional dev/audit dependencies (pyproject.toml [project.optional-dependencies] verify/dev), NOT in the zero-dependency offline runtime core."
+      ]
+    },
+    {
+      "source_id": "SRC-2H-MCP-SPEC",
+      "section": "2H",
+      "name": "Model Context Protocol (MCP) Specification",
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28",
+      "category": "protocol_specification",
+      "owner": "Model Context Protocol (Linux Foundation /LF Projects)",
+      "commit_or_version": "Latest Specification 2026-07-28 (repo HEAD fc5ae9668276d3acec47edcc16ef80f2e522c0f9, 2026-12-01)",
+      "license": "Open Specification (MIT / CC BY 4.0 docs)",
+      "accessibility": "public_open (HTTP 200 at /specification/latest -> /specification/2026-07-28 and /llms.txt)",
+      "independence_group": "IND-PROTOCOL-MCP-CODEX",
+      "authority_level": "PROTOCOL_SPECIFICATION",
+      "role": "Normative protocol specification for Ziwei Workbench 1.0.0's local stdio and loopback HTTP MCP server surfaces.",
+      "verified_findings": [
+        "https://modelcontextprotocol.io/specification/latest resolves to version 2026-07-28 (which removes mandatory stateful connection/session handshakes for stateless tool servers while preserving compatibility with existing clients).",
+        "Standardizes two active transports: (1) stdio (newline-delimited JSON-RPC over stdin/stdout; stderr reserved for logs — never write non-JSON-RPC text to stdout!) and (2) Streamable HTTP (single HTTP endpoint e.g. http://127.0.0.1:<port>/mcp supporting POST/GET with JSON or SSE responses; standalone legacy SSE transport is deprecated).",
+        "Security specification mandates binding local HTTP servers exclusively to loopback (127.0.0.1 / ::1) and validating Origin/Host headers (TransportSecuritySettings) to prevent DNS-rebinding attacks from malicious browser tabs."
+      ],
+      "known_limitations": [
+        "Clients in the wild span MCP spec revisions (2024-11-05, 2025-03-26, 2025-06-18, 2026-07-28); using the official Python SDK handles protocol negotiation automatically."
+      ]
+    },
+    {
+      "source_id": "SRC-2H-MCP-PYTHON-SDK",
+      "section": "2H",
+      "name": "modelcontextprotocol/python-sdk (PyPI: mcp)",
+      "url": "https://github.com/modelcontextprotocol/python-sdk",
+      "category": "mcp_sdk_oss",
+      "owner": "Model Context Protocol",
+      "commit_or_version": "PyPI mcp v2.3.0 @ 77001c96f9507be0f4d009b83210a384a5e08bda (release 2026-10-02, main HEAD 2026-11-05)",
+      "license": "MIT",
+      "accessibility": "public_pypi_and_github (25,025 stars)",
+      "independence_group": "IND-PROTOCOL-MCP-CODEX",
+      "authority_level": "PROTOCOL_SPECIFICATION",
+      "role": "Official Python SDK for implementing Ziwei Workbench 1.0.0's MCP server (tools, resources, prompts) over stdio and loopback Streamable HTTP.",
+      "verified_findings": [
+        "Latest stable PyPI version is mcp==2.3.0 (MIT, pyproject.toml requires-python >=3.11).",
+        "CRITICAL BREAKING API CHANGE IN v2.x (verified in docs/whats-new.md, docs/migration.md, and src/mcp/server/__init__.py): FastMCP was RENAMED to MCPServer (`from mcp.server import MCPServer`) and `mcp.server.fastmcp` was REMOVED (moved to `mcp.server.mcpserver`)! Other v2 renames: `McpError` -> `MCPError`, camelCase model attributes (`inputSchema`) -> `snake_case` (`input_schema`), resource URIs -> plain `str` (not `AnyUrl`), `get_context()` removed in favor of typed `ctx: Context` parameter.",
+        "Verified `MCPServer.run()` overloads in `src/mcp/server/mcpserver/server.py`: supports `mcp.run(transport='stdio')` (default) and `mcp.run(transport='streamable-http', host='127.0.0.1', port=..., streamable_http_path='/mcp', json_response=True, stateless_http=True, transport_security=...)`."
+      ],
+      "known_limitations": [
+        "Host `/usr/bin/python3` on this macOS machine is Python 3.9.6, whereas `mcp>=2.0` requires Python >=3.11 (`mcp 1.x` required >=3.10). Ziwei Workbench 1.0.0 must either require/bundle Python >=3.11 for its MCP entry point or ship a zero-dependency minimal JSON-RPC stdio fallback alongside `mcp>=2.3.0`!",
+        "Code written for v1 (`from mcp.server.fastmcp import FastMCP`) crashes immediately on `pip install mcp` (2.3.0) unless targeting `MCPServer` (or using a 4-line try/except compatibility import if supporting both v1 and v2)."
+      ]
+    },
+    {
+      "source_id": "SRC-2H-OPENAI-CODEX-SKILLS",
+      "section": "2H",
+      "name": "OpenAI Codex AGENTS.md & Agent Skills (openai/skills -> openai/plugins)",
+      "url": "https://github.com/openai/skills",
+      "category": "agent_integration_standard",
+      "owner": "OpenAI",
+      "commit_or_version": "openai/skills @ 49f948faa925 (2026-06-24, deprecated) -> superseded by https://github.com/openai/plugins (inspected 2026-12-01)",
+      "license": "Open standard (agentskills.io) / per-skill Apache-2.0 or MIT",
+      "accessibility": "public_github_and_docs (developers.openai.com/codex)",
+      "independence_group": "IND-PROTOCOL-MCP-CODEX",
+      "authority_level": "CROSS_VALIDATION_REFERENCE",
+      "role": "Specification for repository-level Codex integration via root AGENTS.md, .agents/skills/<name>/SKILL.md, agents/openai.yaml, and .codex-plugin/plugin.json.",
+      "verified_findings": [
+        "Two-tier Codex guidance architecture: (1) root `AGENTS.md` is always loaded into session context for global build/test commands, architecture invariants, and 'never hand-calculate charts' guardrails; (2) `.agents/skills/<skill-name>/SKILL.md` (with YAML frontmatter `name` + `description`, optional `agents/openai.yaml` [`display_name`, `short_description`, `default_prompt`], `scripts/`, `references/`, `assets/`) uses progressive disclosure (metadata scanned at startup, body loaded on demand).",
+        "IMPORTANT UPSTREAM DEPRECATION VERIFIED: `openai/skills` README now carries a top banner stating '**This repository is deprecated.** For current Codex skill and plugin examples, use the OpenAI Plugins repository (https://github.com/openai/plugins).' In `openai/plugins`, full bundles live under `plugins/<name>/` with `.codex-plugin/plugin.json` + optional `.mcp.json` + `skills/`."
+      ],
+      "known_limitations": [
+        "Codex scans `.agents/skills/` from CWD up to repo root (while WorkBuddy/Claude/Antigravity may scan `.claude/skills/` or `~/.workbuddy/skills/`); shipping canonical skill files under `.agents/skills/ziwei-workbench/` plus `AGENTS.md` and `.codex-plugin/plugin.json` (or `.mcp.json`) maximizes cross-agent compatibility."
+      ]
+    },
+    {
+      "source_id": "SRC-2H-OPENAI-IZTRO-PY",
+      "section": "2H",
+      "name": "SylarLong/openai-iztro-agents-python",
+      "url": "https://github.com/SylarLong/openai-iztro-agents-python",
+      "category": "agent_sdk_wrapper_oss",
+      "owner": "SylarLong (iztro)",
+      "commit_or_version": "v0.2.2 @ cdab5e548f98ce3e5afc4016fe4035ac71bb988a (2026-10-28)",
+      "license": "MIT",
+      "accessibility": "public_github_and_pypi",
+      "independence_group": "IND-ENGINE-IZTRO",
+      "authority_level": "CROSS_VALIDATION_REFERENCE",
+      "role": "Reference for OpenAI Agents SDK (`openai-agents>=0.13`) ergonomics, local `@function_tool` + `agents.mcp` attachment, and session design.",
+      "verified_findings": [
+        "Inspected raw README.md, LICENSE, and pyproject.toml (v0.2.2, MIT, Python >=3.10, depends ONLY on `openai-agents>=0.13` and `httpx>=0.24` — does NOT depend on local iztro/x-iztro!).",
+        "Exposes `iztro_ziwei_agent`, `iztro_qimen_agent`, `iztro_hybrid_agent`, and `ChatSession`, returning a stock `agents.Agent` backed by a remote hosted model (`ZIWEI_API_KEY='sk_ziwei_...'`) while running developer `@function_tool` and `mcp` servers locally."
+      ],
+      "known_limitations": [
+        "CLOUD-DEPENDENT & NON-OFFLINE: Astrology chart casting and reasoning execute on SylarLong's closed remote server using a paid/issued `sk_ziwei_*` API key, transmitting user birth dates/times over the network. Incompatible with Ziwei Workbench 1.0.0's strict offline-first, zero-exfiltration privacy guarantee — use ONLY as an SDK pattern reference, never as a dependency."
+      ]
+    },
+    {
+      "source_id": "SRC-2H-OPENAI-IZTRO-JS",
+      "section": "2H",
+      "name": "SylarLong/openai-iztro-agents-js",
+      "url": "https://github.com/SylarLong/openai-iztro-agents-js",
+      "category": "agent_sdk_wrapper_oss",
+      "owner": "SylarLong (iztro)",
+      "commit_or_version": "v0.2.2 @ 9d9c76c3379fb4bd49a874715b69c8c569b91d64 (2026-10-28)",
+      "license": "MIT",
+      "accessibility": "public_github_and_npm",
+      "independence_group": "IND-ENGINE-IZTRO",
+      "authority_level": "CROSS_VALIDATION_REFERENCE",
+      "role": "TypeScript twin of openai-iztro-agents-python demonstrating `@openai/agents` (`^0.12.0`) + `mcpServers` + `needsApproval` integration.",
+      "verified_findings": [
+        "Inspected raw README.md, LICENSE, package.json (v0.2.2, MIT, Node >=18, depends on `@openai/agents@^0.12.0`, `openai@^6.45.0`, `zod`), src/index.ts, and src/agent.ts.",
+        "Mirrors the Python package API (`iztroZiweiAgent({ tools, mcpServers, apiKey })`, `ChatSession`, streaming `IZTRO_TOOLS_EVENT_TYPE`)."
+      ],
+      "known_limitations": [
+        "Same cloud-hosted `sk_ziwei_*` architecture as openai-iztro-agents-python: does not bundle or execute local iztro chart casting, requires internet access and external API credentials, and sends birth data off-device."
+      ]
+    },
+    {
+      "source_id": "SRC-2A-H117573",
+      "section": "2A",
+      "name": "斗数一得--1：多忌坐疾厄久卧与多忌冲疾厄猝死或摘除器官",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_117573-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "Full 237-article XML & HTML corpus verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点，不整篇复制)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "梁派飞星一手权威教材与实战命例",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-H118520",
+      "section": "2A",
+      "name": "命理小教室：重听耳聋与幼年语言发展迟缓及疾病四级",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_118520-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "Full 237-article XML & HTML corpus verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点，不整篇复制)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "梁派飞星一手权威教材与实战命例",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-H121001",
+      "section": "2A",
+      "name": "命理小教室：眼疾反覆发作（阴阳多忌逢同星禄）",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_121001-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "Full 237-article XML & HTML corpus verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点，不整篇复制)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "梁派飞星一手权威教材与实战命例",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-H121665",
+      "section": "2A",
+      "name": "时事命理：性格三宫桃花暗曜忌出加权之冲动失控辨",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_121665-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "Full 237-article XML & HTML corpus verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点，不整篇复制)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "梁派飞星一手权威教材与实战命例",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-H121775",
+      "section": "2A",
+      "name": "时事命理：不平则鸣大炮性格（福德权忌入迁父逢交友禄）",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_121775-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "Full 237-article XML & HTML corpus verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点，不整篇复制)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "梁派飞星一手权威教材与实战命例",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-H124445",
+      "section": "2A",
+      "name": "命理小教室：柳下惠坐怀不乱清敛格",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_124445-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "Full 237-article XML & HTML corpus verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点，不整篇复制)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "梁派飞星一手权威教材与实战命例",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-H137525",
+      "section": "2A",
+      "name": "命理小教室：孝子三分（真孝/无奈孝/愚孝）与老年失智症",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_137525-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "Full 237-article XML & HTML corpus verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点，不整篇复制)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "梁派飞星一手权威教材与实战命例",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-H152165",
+      "section": "2A",
+      "name": "文集 P6：命忌甘愿付出与福德忌偏执烈性之别",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_152165-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "Full 237-article XML & HTML corpus verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点，不整篇复制)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "梁派飞星一手权威教材与实战命例",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-H155393",
+      "section": "2A",
+      "name": "文集 P15：小富由俭、大富由天（田宅三方交会福德三方偏财星）",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_155393-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "Full 237-article XML & HTML corpus verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点，不整篇复制)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "梁派飞星一手权威教材与实战命例",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-H157097",
+      "section": "2A",
+      "name": "文集 P16：一六十参宫与财库顺聚逆散律",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_157097-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "Full 237-article XML & HTML corpus verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点，不整篇复制)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "梁派飞星一手权威教材与实战命例",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-H158942",
+      "section": "2A",
+      "name": "文集 P19：节俭守财与福德武曲忌吝啬浪费之别",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_158942-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "Full 237-article XML & HTML corpus verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点，不整篇复制)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "梁派飞星一手权威教材与实战命例",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-H160108",
+      "section": "2A",
+      "name": "文集 P24：标准离婚格命例（1954甲午9月午时男）",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_160108-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "Full 237-article XML & HTML corpus verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点，不整篇复制)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "梁派飞星一手权威教材与实战命例",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-H161866",
+      "section": "2A",
+      "name": "文集 P30：六亲宫位逢双忌来冲非死即伤实例（1967丁未5月亥时女）",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_161866-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "Full 237-article XML & HTML corpus verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点，不整篇复制)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "梁派飞星一手权威教材与实战命例",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-H164604",
+      "section": "2A",
+      "name": "文集 P35-P36：隐藏于命盘十二宫后面的活盘象义",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_164604-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "Full 237-article XML & HTML corpus verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点，不整篇复制)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "梁派飞星一手权威教材与实战命例",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-H167279",
+      "section": "2A",
+      "name": "文集 P47：韩信点兵多多益善命例（甲戌11月5日午时男）",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_167279-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "Full 237-article XML & HTML corpus verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点，不整篇复制)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "梁派飞星一手权威教材与实战命例",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-H170711",
+      "section": "2A",
+      "name": "文集 P48-P49：斗数阳宅十二方位动阳静阴与庙旺利陷辨",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_170711-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "Full 237-article XML & HTML corpus verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点，不整篇复制)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "梁派飞星一手权威教材与实战命例",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-H170712",
+      "section": "2A",
+      "name": "文集 P51：十八星封神原型与双妻命 vs 分段再婚命辨",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_170712-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "Full 237-article XML & HTML corpus verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点，不整篇复制)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "梁派飞星一手权威教材与实战命例",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-H172548",
+      "section": "2A",
+      "name": "文集 P56：问题家庭与六亲双忌五凶象（1988戊辰5月卯时女）",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_172548-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "Full 237-article XML & HTML corpus verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点，不整篇复制)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "梁派飞星一手权威教材与实战命例",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-H205411",
+      "section": "2A",
+      "name": "文集 P78：轻生自残三要件与三禄救应不死律",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_205411-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "Full 237-article XML & HTML corpus verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点，不整篇复制)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "梁派飞星一手权威教材与实战命例",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-H205412",
+      "section": "2A",
+      "name": "文集 P71：忌转忌会双忌冲锐不可当丧父肾癌例（1977丁巳10月辰时男）",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_205412-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "Full 237-article XML & HTML corpus verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点，不整篇复制)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "梁派飞星一手权威教材与实战命例",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-H205985",
+      "section": "2A",
+      "name": "文集 P82：兄弟与姐妹顺逆借宫定位法",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_205985-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "Full 237-article XML & HTML corpus verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点，不整篇复制)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "梁派飞星一手权威教材与实战命例",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-H206818",
+      "section": "2A",
+      "name": "文集 P93：论不同事有不同的必要相关条件宫位（三：11至18项）",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_206818-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "Full 237-article XML & HTML corpus verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点，不整篇复制)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "梁派飞星一手权威教材与实战命例",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-H212499",
+      "section": "2A",
+      "name": "文集 P100：诸子诸女顺逆借宫与祖母母亲借盘归回太极律",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_212499-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "Full 237-article XML & HTML corpus verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点，不整篇复制)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "梁派飞星一手权威教材与实战命例",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-H225798",
+      "section": "2A",
+      "name": "命理小教室：收藏嗜好（命疾福贪狼同星禄忌）",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_225798-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "Full 237-article XML & HTML corpus verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点，不整篇复制)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "梁派飞星一手权威教材与实战命例",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-H228785",
+      "section": "2A",
+      "name": "文集 P118：斗数阳宅升扬动阳场与敛藏静阴场精解",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_228785-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "Full 237-article XML & HTML corpus verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点，不整篇复制)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "梁派飞星一手权威教材与实战命例",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-H233371",
+      "section": "2A",
+      "name": "文集 P123：辅弼昌曲星性精补、五寿星晚发与六驿马日夜颠倒",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_233371-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "Full 237-article XML & HTML corpus verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点，不整篇复制)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "梁派飞星一手权威教材与实战命例",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-H233372",
+      "section": "2A",
+      "name": "文集 P121：小富无孕丧妻向忌宅与车祸要件例（1954甲午8月巳时男）",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_233372-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "Full 237-article XML & HTML corpus verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点，不整篇复制)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "梁派飞星一手权威教材与实战命例",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-H243370",
+      "section": "2A",
+      "name": "文集 P131-P132：莫名婚姻与疾厄自化忌出摘除子宫例（1957丁酉12月未时女）",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_243370-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "Full 237-article XML & HTML corpus verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点，不整篇复制)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "梁派飞星一手权威教材与实战命例",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-H249873",
+      "section": "2A",
+      "name": "文集 P141：福德破尽夫妻忌出58岁喉癌作古例（1934甲戌11月卯时男）",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_249873-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "Full 237-article XML & HTML corpus verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点，不整篇复制)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "梁派飞星一手权威教材与实战命例",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-H251932",
+      "section": "2A",
+      "name": "文集 P150：排盘要素、命宫四化等同生年及唯独太阳太阴审庙旺陷",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_251932-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "Full 237-article XML & HTML corpus verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点，不整篇复制)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "梁派飞星一手权威教材与实战命例",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2A-H495045",
+      "section": "2A",
+      "name": "命理小教室：双胞胎借兄弟宫立太极推命法",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_495045-cn.html",
+      "category": "primary_liang_doctrine",
+      "owner": "梁若瑜 / 张世贤 (梁氏飞星紫微斗数官网)",
+      "commit_or_version": "Full 237-article XML & HTML corpus verified 2026-12-01",
+      "license": "Copyright © 梁若瑜/张世贤 (公开免费教学网页，仅提取结构化规则谓词与短引文锚点，不整篇复制)",
+      "accessibility": "public_open_http_200",
+      "independence_group": "IND-DOCTRINE-LIANG-PRIMARY",
+      "authority_level": "PRIMARY_AUTHORITATIVE",
+      "role": "梁派飞星一手权威教材与实战命例",
+      "known_limitations": []
+    },
+    {
+      "source_id": "SRC-2C-BONUS-LEARNWITHU-ZIWEI",
+      "section": "2C",
+      "name": "learnwithu/mingli-master (ziwei V2.1 — 空宫借星衰减、三维格局量化与时空叠忌压力扫描)",
+      "url": "https://github.com/learnwithu/mingli-master",
+      "category": "open_source_engine_and_calibration",
+      "owner": "learnwithu (Bob)",
+      "commit_or_version": "V2.1 local clone verified 2026-12-01",
+      "license": "MIT License",
+      "accessibility": "local_verified_clone",
+      "independence_group": "IND-ENGINE-IZTRO",
+      "authority_level": "AUXILIARY_CALIBRATION_REFERENCE",
+      "role": "空宫借对宫星性衰减与三方四正行为维度量化对照参考（不覆盖梁派宫干飞化主权）",
+      "known_limitations": [
+        "排盘依赖 iztro-py，格局层偏三合中州口径，仅作星格对照层"
+      ]
+    }
+  ]
+}

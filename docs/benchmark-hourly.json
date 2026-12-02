@@ -1,0 +1,26 @@
+{
+  "format": "0.10.0/2026.11.29.1/3",
+  "mode": "hourly",
+  "hardware": "macOS-26.7.1-arm64-arm-64bit-Mach-O",
+  "python": "3.13.14",
+  "cold_process": true,
+  "restart_test": "fresh connection; OS page cache retained",
+  "storage": "external APFS workspace",
+  "rows": 379860,
+  "days": 29220,
+  "daily_rows": 29220,
+  "hour_rows": 350640,
+  "chart_seconds": 0.00199537500157021,
+  "core_daily_seconds": null,
+  "full_inference_and_persist_seconds": 212.6078732080059,
+  "reopen_seconds": 0.0017442079988541082,
+  "first_after_reopen_ms": 1.3910420093452558,
+  "indexed_query_ms": {
+    "p50": 2.4703340022824705,
+    "p95": 3.4301660052733496,
+    "max": 4.244749987265095
+  },
+  "database_bytes": 2197438464,
+  "peak_rss_bytes": 135086080,
+  "llm_calls": 0
+}

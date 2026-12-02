@@ -1,0 +1,87 @@
+{
+  "T047": {
+    "level": "书目／旧规则卡",
+    "source": "https://ncc.com.tw/books/goods.php?id=6207",
+    "limit": "保留旧棋谱结构算子；不同分类、救应例外和优先级待原著逐式核校。"
+  },
+  "T048": {
+    "level": "书目／旧规则卡",
+    "source": "https://ncc.com.tw/books/goods.php?id=6207",
+    "limit": "保留旧棋谱相遇和对冲等结构；各式完整前提和例外待原著核校。"
+  },
+  "T055": {
+    "level": "旧规则卡／结构验证",
+    "source": "https://github.com/Kico-Tachagemofet/ziwei-feixing-skills/tree/7a1b3093267747142e0583f7a6b7f95da3a9d176",
+    "limit": "D15 可验证同星禄忌来自不同宫干；象数算法、权重、合并例外待证。"
+  },
+  "T056": {
+    "level": "馆藏／商品简介",
+    "source": "https://www.sanmin.com.tw/search?au=%E6%A2%81%E8%8B%A5%E7%91%9C&pd=400-599",
+    "limit": "当前词表只辅助基本宫职释义；未录入完整 672 象。 作者公开课程对应 P050 的生年禄坐命与三种相对宫职已结构化；余条待逐条校勘。"
+  },
+  "T057": {
+    "level": "公开课程简介",
+    "source": "https://www.youtube.com/watch?v=lt7pQu0lLKg",
+    "limit": "确认公开课程提到三个维度；缺逐条落宫和转化条件，暂不加自动判定。"
+  },
+  "T059": {
+    "level": "作者公开文章的明确子集",
+    "source": "https://www.transtar-csft-liang.url.tw/hot_155392-cn.html",
+    "limit": "D20 只取梁文点列的命疾、财田、官兄三组。旧河图表另作术语资料，完整理数仍待证。"
+  },
+  "T060": {
+    "level": "作者讲课的公开整理子集",
+    "source": "https://www.ziweicn.com/yiyuxinshu/baijiazatan/4152.html",
+    "limit": "D21 复现同一讲次中的生年科与来因宫双条件。十字全式、假象优先及合时仍待证。"
+  },
+  "T061": {
+    "level": "出版社书目",
+    "source": "https://www.chinyuan.com.tw/all_book/more?id=2906",
+    "limit": "已定位原著；缺可合法核对的完整公式和例外。"
+  },
+  "T062": {
+    "level": "作者公开教材及文章",
+    "source": "https://www.transtar-csft-liang.url.tw/hot_118673.html",
+    "limit": "覆盖每次续转都核对生年、命宫和（禄支）自化合会的部分；特定论题的起宫选择与整部功法待证。 追权节仅放行已有同星禄前提下的同星权会合证据，继续沿原禄链。"
+  },
+  "T009": {
+    "level": "作者公开四化表及合成盘验证",
+    "source": "https://www.xuanmen.com.cn/archives/627.html",
+    "limit": "确认庚干天同、天相同为化忌；跨流派如何定强弱仍保留开放。"
+  },
+  "T064": {
+    "level": "工程时间关联",
+    "source": "ziwei_e/temporal.py",
+    "limit": "同一证据的时序比较，解释限定于盘面关系。"
+  },
+  "D06": {
+    "level": "研习规则卡和独立手算",
+    "source": "https://github.com/Kico-Tachagemofet/ziwei-feixing-skills/tree/7a1b3093267747142e0583f7a6b7f95da3a9d176/source-cards/timing/deep",
+    "limit": "以实测宫职和同一飞化链逐级缩小范围，各流派口径仍待独立对拍。"
+  },
+  "D20": {
+    "level": "梁若瑜公开原文",
+    "source": "https://www.transtar-csft-liang.url.tw/hot_155392-cn.html",
+    "limit": "从落宫提示另一宫的解释角度，不增加一次化象。"
+  },
+  "D21": {
+    "level": "许铨仁讲课公开整理",
+    "source": "https://www.ziweicn.com/yiyuxinshu/baijiazatan/4152.html",
+    "limit": "原书双条件在本命检验；同宫日时触发只是索引，不推算应期。"
+  },
+  "D14": {
+    "level": "作者公开教材与分层校勘",
+    "source": "https://www.transtar-csft-liang.url.tw/hot_cg14919.html",
+    "limit": "日、时为独立投影；可异星的明确来源，不自动选择论事相关宫。"
+  },
+  "D16": {
+    "level": "作者公开教材与分层校勘",
+    "source": "https://www.transtar-csft-liang.url.tw/hot_118673.html",
+    "limit": "逐步证据；日、时各自产生化象。同星会合只采用可明确核对的来源。"
+  },
+  "D17": {
+    "level": "作者公开教材与分层校勘",
+    "source": "https://www.transtar-csft-liang.url.tw/hot_118673.html",
+    "limit": "逐步证据；日、时各自产生化象。同星会合只采用可明确核对的来源。"
+  }
+}

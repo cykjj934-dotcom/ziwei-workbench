@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools==84.2.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ziwei-engine"
+version = "1.0.0"
+description = "梁派飞星紫微斗数确定性专家系统内核与桌面工作台（纯本地推理，零Token依赖）"
+requires-python = ">=3.11"
+dependencies = [
+  "lunar-python==1.4.9",
+  "orjson==3.13.0",
+  "zstandard==0.25.0",
+  "mcp==2.3.0",
+]
+
+[project.optional-dependencies]
+test = [
+  "pytest==9.2.0",
+  "hypothesis==6.170.27",
+  "ephem==4.2.1",
+]
+build = [
+  "pyinstaller==6.22.3",
+]
+
+[project.scripts]
+ziwei = "ziwei_e.cli:main"
+ziwei-mcp = "ziwei_e.mcp_server:main"
+
+[tool.setuptools]
+packages = ["ziwei_e", "ziwei_e.liang"]
+
+[tool.setuptools.package-data]
+ziwei_e = [
+  "data/*.json",
+  "data/kb/*.md",
+  "data/kb/*/*.md",
+  "data/benchmark/*.json",
+  "data/benchmark/*.jsonl",
+  "data/benchmarks/*.json",
+  "data/benchmarks/*.json.gz",
+  "web/*.html",
+  "web/*.css",
+  "web/*.js",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

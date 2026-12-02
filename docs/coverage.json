@@ -1,0 +1,6815 @@
+{
+  "version": "2026.11.29.1",
+  "workload": "80 years daily; 540 double-hour slots across five schools; storage smoke",
+  "measurement": "calls at marked operations; only actual D/C proof emissions are asserted, not original-text fidelity",
+  "summary": {
+    "registered": 114,
+    "with_calls": 101,
+    "audited_legacy_paths": 21,
+    "implemented_declared": 105,
+    "compositions_fired": [
+      "C01",
+      "C02",
+      "C03",
+      "C04",
+      "C05",
+      "C07",
+      "C09"
+    ]
+  },
+  "rows": [
+    {
+      "id": "T001",
+      "name": "命宫/身宫定位",
+      "school": "通用",
+      "status": "implemented",
+      "module": "chart.build_chart",
+      "source": "安身命诀（iztro 源码核对）",
+      "track_id": "T001",
+      "test_ref": "test_chart_golden.py::test_soul_body_ju",
+      "calls": 10,
+      "evaluated": 10,
+      "not_applicable": 0,
+      "fired": 10,
+      "not_fired": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "安身命诀（iztro 源码核对）",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "本命"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T002",
+      "name": "宫干五虎遁",
+      "school": "通用",
+      "status": "implemented",
+      "module": "chart.build_chart",
+      "source": "五虎遁诀",
+      "track_id": "T002",
+      "test_ref": "test_chart_golden.py::test_palace_stems",
+      "calls": 10,
+      "evaluated": 10,
+      "not_applicable": 0,
+      "fired": 10,
+      "not_fired": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "五虎遁诀",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "本命"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T003",
+      "name": "五行局（纳音）",
+      "school": "通用",
+      "status": "implemented",
+      "module": "chart.build_chart",
+      "source": "六十甲子纳音",
+      "track_id": "T003",
+      "test_ref": "test_chart_golden.py::test_soul_body_ju",
+      "calls": 10,
+      "evaluated": 10,
+      "not_applicable": 0,
+      "fired": 10,
+      "not_fired": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "六十甲子纳音",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "本命"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T004",
+      "name": "紫微/天府定位（求商借数）",
+      "school": "通用",
+      "status": "implemented",
+      "module": "chart._ziwei_branch",
+      "source": "紫微安星诀",
+      "track_id": "T004",
+      "test_ref": "test_layers.py::test_layer_mapping",
+      "calls": 10,
+      "evaluated": 10,
+      "not_applicable": 0,
+      "fired": 10,
+      "not_fired": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "紫微安星诀",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "本命"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T005",
+      "name": "十四主星安星",
+      "school": "通用",
+      "status": "implemented",
+      "module": "chart.build_chart",
+      "source": "紫微星系/天府星系诀",
+      "track_id": "T005",
+      "test_ref": "test_chart_golden.py::test_major_stars",
+      "calls": 10,
+      "evaluated": 10,
+      "not_applicable": 0,
+      "fired": 10,
+      "not_fired": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "紫微星系/天府星系诀",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "本命"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T006",
+      "name": "十四辅星安星（辅弼昌曲魁钺禄马羊陀火铃空劫）",
+      "school": "通用",
+      "status": "implemented",
+      "module": "chart.build_chart",
+      "source": "诸辅星诀",
+      "track_id": "T006",
+      "test_ref": "test_chart_golden.py::test_major_stars",
+      "calls": 10,
+      "evaluated": 10,
+      "not_applicable": 0,
+      "fired": 10,
+      "not_fired": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "诸辅星诀",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "本命"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T007",
+      "name": "年曜/月曜（鸾喜刑姚华盖咸池孤寡哭虚破碎蜚廉龙池凤阁官福厨德空旬截）",
+      "school": "通用",
+      "status": "implemented",
+      "module": "chart.build_chart",
+      "source": "年曜诸诀",
+      "track_id": "T007",
+      "test_ref": "test_chart_golden.py::test_major_stars",
+      "calls": 10,
+      "evaluated": 10,
+      "not_applicable": 0,
+      "fired": 10,
+      "not_fired": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "年曜诸诀",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "本命"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T008",
+      "name": "庙旺利陷亮度表",
+      "school": "通用",
+      "status": "implemented",
+      "module": "constants.BRIGHTNESS",
+      "source": "iztro stars.ts（MIT）",
+      "track_id": "T008",
+      "test_ref": "test_workbench_06.py::test_registered_path_receipt",
+      "calls": 10,
+      "evaluated": 10,
+      "not_applicable": 0,
+      "fired": 10,
+      "not_fired": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "iztro stars.ts（MIT）",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "targeted_receipt": {
+        "calls": 1,
+        "evaluated": 1,
+        "fired": 1,
+        "not_fired": 0,
+        "not_applicable": 0,
+        "proof": 0,
+        "composite": 0,
+        "temporal": 0,
+        "narrative": 0,
+        "background": 0,
+        "query_only": 0,
+        "scopes": [
+          "亮度表"
+        ],
+        "batch": 0
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "亮度表"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T009",
+      "name": "生年四化（四流派可配置）",
+      "school": "通用",
+      "status": "implemented",
+      "module": "constants.sihua_table",
+      "source": "horosa ziweiSchools.js 表值 + 传统口诀",
+      "track_id": "T009",
+      "test_ref": "test_chart_golden.py::test_sihua",
+      "calls": 10,
+      "evaluated": 10,
+      "not_applicable": 0,
+      "fired": 10,
+      "not_fired": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "作者公开四化表及合成盘验证",
+        "source": "https://www.xuanmen.com.cn/archives/627.html",
+        "limit": "确认庚干天同、天相同为化忌；跨流派如何定强弱仍保留开放。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "本命"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T010",
+      "name": "大限（阳男阴女顺/阴男阳女逆）",
+      "school": "通用",
+      "status": "implemented",
+      "module": "chart.build_chart",
+      "source": "大限诀；阴阳基准可配置(年支/年干)",
+      "track_id": "T010",
+      "test_ref": "test_layers.py::test_age_and_decadal",
+      "calls": 10,
+      "evaluated": 10,
+      "not_applicable": 0,
+      "fired": 10,
+      "not_fired": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "大限诀；阴阳基准可配置(年支/年干)",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "本命"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T011",
+      "name": "小限（寅午戌起辰/申子辰起戌/巳酉丑起未/亥卯未起丑）",
+      "school": "通用",
+      "status": "implemented",
+      "module": "chart.build_chart",
+      "source": "小限诀",
+      "track_id": "T011",
+      "test_ref": "test_layers.py::test_minor_limit_mutagen",
+      "calls": 10,
+      "evaluated": 10,
+      "not_applicable": 0,
+      "fired": 10,
+      "not_fired": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "小限诀",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "本命"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T012",
+      "name": "斗君（流月定位）",
+      "school": "通用",
+      "status": "implemented",
+      "module": "layers.build_horoscope",
+      "source": "斗君诀；逐年顺推校验",
+      "track_id": "T012",
+      "test_ref": "test_layers.py::test_doujun_progression",
+      "calls": 29401,
+      "evaluated": 29401,
+      "not_applicable": 0,
+      "fired": 29401,
+      "not_fired": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "斗君诀；逐年顺推校验",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "流月"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T013",
+      "name": "流年/流月/流日/流时四化",
+      "school": "通用",
+      "status": "implemented",
+      "module": "layers.Layer",
+      "source": "四化层叠",
+      "track_id": "T013",
+      "test_ref": "test_layers.py::test_layer_stars_present",
+      "calls": 29401,
+      "evaluated": 29401,
+      "not_applicable": 0,
+      "fired": 29401,
+      "not_fired": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "四化层叠",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "流层四化"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T014",
+      "name": "流日两派定位（日支法/传统法）",
+      "school": "通用",
+      "status": "implemented",
+      "module": "layers.build_horoscope",
+      "source": "05 §3",
+      "track_id": "T014",
+      "test_ref": "test_layers.py::test_hour_gan_wushudun",
+      "calls": 29401,
+      "evaluated": 29401,
+      "not_applicable": 0,
+      "fired": 29401,
+      "not_fired": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "05 §3",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "流日"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T015",
+      "name": "流曜（流禄羊陀马魁钺昌曲鸾喜）",
+      "school": "通用",
+      "status": "implemented",
+      "module": "pipeline.Pipeline._year_stars",
+      "source": "流曜表",
+      "track_id": "T015",
+      "test_ref": "test_layers.py::test_relations",
+      "calls": 124,
+      "evaluated": 124,
+      "not_applicable": 0,
+      "fired": 124,
+      "not_fired": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "流曜表",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "流曜"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T016",
+      "name": "岁前十二神/将前十二神",
+      "school": "通用",
+      "status": "implemented",
+      "module": "pipeline.Pipeline._year_stars",
+      "source": "岁前/将前起法",
+      "track_id": "T016",
+      "test_ref": "test_layers.py::test_relations",
+      "calls": 124,
+      "evaluated": 124,
+      "not_applicable": 0,
+      "fired": 124,
+      "not_fired": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "岁前/将前起法",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "流曜"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T017",
+      "name": "十二宫四十八条宫干飞化",
+      "school": "xu",
+      "status": "implemented",
+      "module": "feixing.FlyingGraph.all_flights",
+      "source": "飞宫四化",
+      "track_id": "T017",
+      "test_ref": "test_chart_golden.py::test_48_flights",
+      "calls": 549,
+      "evaluated": 549,
+      "not_applicable": 0,
+      "fired": 549,
+      "not_fired": 0,
+      "proof": 549,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "飞宫四化",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "计算"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T018",
+      "name": "生年四化入宫（体）",
+      "school": "xu",
+      "status": "implemented",
+      "module": "chart.Chart.sihua_landing",
+      "source": "生年四化为体",
+      "track_id": "T018",
+      "test_ref": "test_chart_golden.py::test_sihua",
+      "calls": 23,
+      "evaluated": 23,
+      "not_applicable": 0,
+      "fired": 23,
+      "not_fired": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "生年四化为体",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "本命"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T019",
+      "name": "自化（宫干化回本宫）",
+      "school": "beipai",
+      "status": "implemented",
+      "module": "feixing.FlyingGraph.self_hua",
+      "source": "北派自化",
+      "track_id": "T019",
+      "test_ref": "test_feixing.py::test_ji_zhuan_ji_self_stop",
+      "calls": 8772,
+      "evaluated": 8772,
+      "not_applicable": 0,
+      "fired": 8772,
+      "not_fired": 0,
+      "proof": 8772,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "北派自化",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "计算"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T020",
+      "name": "视同自化（化入对宫）",
+      "school": "beipai",
+      "status": "implemented",
+      "module": "feixing.FlyingGraph.vis_self_hua",
+      "source": "许铨仁视同自化",
+      "track_id": "T020",
+      "test_ref": "test_reference_rules.py::test_reference_vis_self_hua_not_self",
+      "calls": 3072,
+      "evaluated": 3072,
+      "not_applicable": 0,
+      "fired": 3072,
+      "not_fired": 0,
+      "proof": 3072,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "许铨仁视同自化",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "计算"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T021",
+      "name": "向心/离心自化判定",
+      "school": "beipai",
+      "status": "implemented",
+      "module": "feixing.FlyingGraph.centripetal",
+      "source": "北派向心离心",
+      "track_id": "T021",
+      "test_ref": "test_feixing.py::test_ji_zhuan_ji_self_stop",
+      "calls": 264,
+      "evaluated": 264,
+      "not_applicable": 0,
+      "fired": 264,
+      "not_fired": 0,
+      "proof": 264,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "北派向心离心",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "计算"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T022",
+      "name": "禄转忌（果）",
+      "school": "xu",
+      "status": "implemented",
+      "module": "feixing.FlyingGraph.zhuan_ji",
+      "source": "转忌不多算一忌",
+      "track_id": "T022",
+      "test_ref": "test_feixing.py::test_zhuan_ji_terminates",
+      "calls": 47,
+      "evaluated": 47,
+      "not_applicable": 0,
+      "fired": 47,
+      "not_fired": 0,
+      "proof": 47,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "转忌不多算一忌",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "飞化图遍历"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T023",
+      "name": "忌转忌（含二度/三度）",
+      "school": "xu",
+      "status": "implemented",
+      "module": "feixing.FlyingGraph.zhui_ji",
+      "source": "连环追忌",
+      "track_id": "T023",
+      "test_ref": "test_feixing.py::test_no_infinite_loop",
+      "calls": 47,
+      "evaluated": 47,
+      "not_applicable": 0,
+      "fired": 47,
+      "not_fired": 0,
+      "proof": 47,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "连环追忌",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "飞化图遍历"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T024",
+      "name": "追禄（同星曜严格口径）",
+      "school": "xu",
+      "status": "implemented",
+      "module": "feixing.FlyingGraph.zhui_lu",
+      "source": "追禄须同星曜",
+      "track_id": "T024",
+      "test_ref": "test_feixing.py::test_zhui_lu_same_star_rule",
+      "calls": 47,
+      "evaluated": 47,
+      "not_applicable": 0,
+      "fired": 47,
+      "not_fired": 0,
+      "proof": 47,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "追禄须同星曜",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "飞化图遍历"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T025",
+      "name": "转化链终止（自化/闭环/星不在盘/深度）",
+      "school": "xu",
+      "status": "implemented",
+      "module": "feixing.FlyingGraph.trace",
+      "source": "引擎不变量",
+      "track_id": "T025",
+      "test_ref": "test_fastscan.py::test_property_flights",
+      "calls": 1219,
+      "evaluated": 1219,
+      "not_applicable": 0,
+      "fired": 1219,
+      "not_fired": 0,
+      "proof": 1219,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "引擎不变量",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "计算"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T026",
+      "name": "禄忌交会（同星同宫）",
+      "school": "xu",
+      "status": "implemented",
+      "module": "feixing.FlyingGraph.lu_ji_jiaohui",
+      "source": "禄随忌走",
+      "track_id": "T026",
+      "test_ref": "test_feixing.py::test_lu_ji_jiaohui_structure",
+      "calls": 22,
+      "evaluated": 22,
+      "not_applicable": 0,
+      "fired": 22,
+      "not_fired": 0,
+      "proof": 22,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "禄随忌走",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "计算"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T027",
+      "name": "同宫双象结构检测",
+      "school": "xu",
+      "status": "implemented",
+      "module": "feixing.FlyingGraph.dual_palace_hua",
+      "source": "双象六组（结构层）",
+      "track_id": "T027",
+      "test_ref": "test_xiang.py::test_dual_pairs",
+      "calls": 22,
+      "evaluated": 22,
+      "not_applicable": 0,
+      "fired": 22,
+      "not_fired": 0,
+      "proof": 22,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "双象六组（结构层）",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "计算"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T028",
+      "name": "双象六组语义归类",
+      "school": "xu",
+      "status": "implemented",
+      "module": "xiang.dual_pairs",
+      "source": "双象六组语义表（族属/财官/婚恋）+6 成立场景",
+      "track_id": "T028",
+      "test_ref": "test_xiang.py::test_dual_table_completeness",
+      "calls": 78,
+      "evaluated": 78,
+      "not_applicable": 0,
+      "fired": 78,
+      "not_fired": 0,
+      "proof": 78,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "双象六组语义表（族属/财官/婚恋）+6 成立场景",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "计算"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T029",
+      "name": "理则一（互为阴阳 A+B=象）",
+      "school": "xu",
+      "status": "implemented",
+      "module": "xiang.principle_one",
+      "source": "A+B=象 结构式计算（48 条全量）",
+      "track_id": "T029",
+      "test_ref": "test_xiang.py::test_principle_one",
+      "calls": 22,
+      "evaluated": 22,
+      "not_applicable": 0,
+      "fired": 22,
+      "not_fired": 0,
+      "proof": 22,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "A+B=象 结构式计算（48 条全量）",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "计算"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T030",
+      "name": "理则二（各为阴阳：忌入B冲C）",
+      "school": "xu",
+      "status": "implemented",
+      "module": "feixing.FlyingGraph.principle_checks",
+      "source": "冲照自动推导",
+      "track_id": "T030",
+      "test_ref": "test_feixing.py::test_principles",
+      "calls": 78,
+      "evaluated": 78,
+      "not_applicable": 0,
+      "fired": 78,
+      "not_fired": 0,
+      "proof": 78,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "冲照自动推导",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "计算"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T031",
+      "name": "理则三（十一宫忌冲本命命宫）",
+      "school": "xu",
+      "status": "implemented",
+      "module": "feixing.FlyingGraph.principle_checks",
+      "source": "一忌走天涯",
+      "track_id": "T031",
+      "test_ref": "test_workbench_06.py::test_registered_path_receipt",
+      "calls": 78,
+      "evaluated": 78,
+      "not_applicable": 0,
+      "fired": 62,
+      "not_fired": 16,
+      "proof": 62,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "一忌走天涯",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "targeted_receipt": {
+        "calls": 1,
+        "evaluated": 1,
+        "fired": 0,
+        "not_fired": 1,
+        "not_applicable": 0,
+        "proof": 0,
+        "composite": 0,
+        "temporal": 0,
+        "narrative": 0,
+        "background": 0,
+        "query_only": 0,
+        "scopes": [
+          "本命十一宫"
+        ],
+        "batch": 0
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "本命十一宫"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T032",
+      "name": "理则四（大限同名宫冲本命同名宫）",
+      "school": "xu",
+      "status": "implemented",
+      "module": "feixing.FlyingGraph.principle_checks",
+      "source": "用冲体",
+      "track_id": "T032",
+      "test_ref": "test_feixing.py::test_principles",
+      "calls": 25,
+      "evaluated": 25,
+      "not_applicable": 0,
+      "fired": 25,
+      "not_fired": 0,
+      "proof": 25,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "用冲体",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "大限"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T033",
+      "name": "理则五（元太极不可冲）",
+      "school": "xu",
+      "status": "implemented",
+      "module": "daily.Static.evaluate",
+      "source": "元太极对宫结构；日、月、年层作独立核对",
+      "track_id": "T033",
+      "test_ref": "test_workbench_06.py::test_registered_path_receipt",
+      "calls": 30684,
+      "evaluated": 30684,
+      "not_applicable": 0,
+      "fired": 360,
+      "not_fired": 30324,
+      "proof": 360,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "元太极对宫结构；日、月、年层作独立核对",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "targeted_receipt": {
+        "calls": 10,
+        "evaluated": 10,
+        "fired": 1,
+        "not_fired": 9,
+        "not_applicable": 0,
+        "proof": 1,
+        "composite": 0,
+        "temporal": 0,
+        "narrative": 0,
+        "background": 0,
+        "query_only": 0,
+        "scopes": [
+          "动态元太极"
+        ],
+        "batch": 0
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "动态元太极"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T034",
+      "name": "理则六（宫职由小归大）",
+      "school": "xu",
+      "status": "implemented",
+      "module": "xiang.principle_six",
+      "source": "宫职由小归大：按层时间跨度解析主名",
+      "track_id": "T034",
+      "test_ref": "test_xiang.py::test_principle_six",
+      "calls": 30685,
+      "evaluated": 30685,
+      "not_applicable": 0,
+      "fired": 30685,
+      "not_fired": 0,
+      "proof": 30685,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "宫职由小归大：按层时间跨度解析主名",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "计算"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T035",
+      "name": "理则七（交易象逢伏象）",
+      "school": "xu",
+      "status": "implemented",
+      "module": "daily.Static.evaluate",
+      "source": "象象碰撞",
+      "track_id": "T035",
+      "test_ref": "test_workbench_regression.py::test_coverage_does_not_borrow_counts",
+      "calls": 30684,
+      "evaluated": 30684,
+      "not_applicable": 0,
+      "fired": 30684,
+      "not_fired": 0,
+      "proof": 30684,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "象象碰撞",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "日时"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T036",
+      "name": "理则八（交易象逢自化象）",
+      "school": "xu",
+      "status": "implemented",
+      "module": "daily.Static.evaluate",
+      "source": "自化碰撞",
+      "track_id": "T036",
+      "test_ref": "test_workbench_regression.py::test_coverage_does_not_borrow_counts",
+      "calls": 30684,
+      "evaluated": 30684,
+      "not_applicable": 0,
+      "fired": 30684,
+      "not_fired": 0,
+      "proof": 30684,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "自化碰撞",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "日时"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T037",
+      "name": "忌星棋谱·流出忌",
+      "school": "qipu",
+      "status": "implemented",
+      "module": "feixing.FlyingGraph.patterns",
+      "source": "06 §1",
+      "track_id": "T037",
+      "test_ref": "test_feixing.py::test_patterns_hit_shape",
+      "calls": 78,
+      "evaluated": 78,
+      "not_applicable": 0,
+      "fired": 3,
+      "not_fired": 75,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "06 §1",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "大限"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T038",
+      "name": "忌星棋谱·流水忌",
+      "school": "qipu",
+      "status": "implemented",
+      "module": "feixing.FlyingGraph.patterns",
+      "source": "06 §2",
+      "track_id": "T038",
+      "test_ref": "test_feixing.py::test_patterns_hit_shape",
+      "calls": 78,
+      "evaluated": 78,
+      "not_applicable": 0,
+      "fired": 78,
+      "not_fired": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "06 §2",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "大限"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T039",
+      "name": "忌星棋谱·循环忌",
+      "school": "qipu",
+      "status": "implemented",
+      "module": "feixing.FlyingGraph.patterns",
+      "source": "06 §3",
+      "track_id": "T039",
+      "test_ref": "test_feixing.py::test_cycles_exclude_self",
+      "calls": 78,
+      "evaluated": 78,
+      "not_applicable": 0,
+      "fired": 0,
+      "not_fired": 78,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "06 §3",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "大限"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T040",
+      "name": "忌星棋谱·反弓忌",
+      "school": "qipu",
+      "status": "implemented",
+      "module": "feixing.FlyingGraph.patterns",
+      "source": "06 §4（需大限）",
+      "track_id": "T040",
+      "test_ref": "test_feixing.py::test_patterns_hit_shape",
+      "calls": 78,
+      "evaluated": 56,
+      "not_applicable": 22,
+      "fired": 3,
+      "not_fired": 53,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "06 §4（需大限）",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "大限"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T041",
+      "name": "忌星棋谱·是非忌",
+      "school": "qipu",
+      "status": "implemented",
+      "module": "feixing.FlyingGraph.patterns",
+      "source": "06 §5",
+      "track_id": "T041",
+      "test_ref": "test_feixing.py::test_patterns_hit_shape",
+      "calls": 78,
+      "evaluated": 78,
+      "not_applicable": 0,
+      "fired": 62,
+      "not_fired": 16,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "06 §5",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "大限"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T042",
+      "name": "忌星棋谱·纠缠忌",
+      "school": "qipu",
+      "status": "implemented",
+      "module": "feixing.FlyingGraph.patterns",
+      "source": "06 §6",
+      "track_id": "T042",
+      "test_ref": "test_feixing.py::test_patterns_hit_shape",
+      "calls": 78,
+      "evaluated": 78,
+      "not_applicable": 0,
+      "fired": 78,
+      "not_fired": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "06 §6",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "大限"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T043",
+      "name": "忌星棋谱·逆水忌",
+      "school": "qipu",
+      "status": "implemented",
+      "module": "feixing.FlyingGraph.patterns",
+      "source": "06 §7",
+      "track_id": "T043",
+      "test_ref": "test_feixing.py::test_patterns_hit_shape",
+      "calls": 78,
+      "evaluated": 78,
+      "not_applicable": 0,
+      "fired": 0,
+      "not_fired": 78,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "06 §7",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "大限"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T044",
+      "name": "忌星棋谱·水泄忌",
+      "school": "qipu",
+      "status": "implemented",
+      "module": "feixing.FlyingGraph.patterns",
+      "source": "06 §8",
+      "track_id": "T044",
+      "test_ref": "test_feixing.py::test_patterns_hit_shape",
+      "calls": 78,
+      "evaluated": 78,
+      "not_applicable": 0,
+      "fired": 0,
+      "not_fired": 78,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "06 §8",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "大限"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T045",
+      "name": "忌星棋谱·拆马忌",
+      "school": "qipu",
+      "status": "implemented",
+      "module": "feixing.FlyingGraph.patterns",
+      "source": "06 §9",
+      "track_id": "T045",
+      "test_ref": "test_feixing.py::test_patterns_hit_shape",
+      "calls": 78,
+      "evaluated": 78,
+      "not_applicable": 0,
+      "fired": 3,
+      "not_fired": 75,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "06 §9",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "大限"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T046",
+      "name": "忌星棋谱·入库忌/泄库忌",
+      "school": "qipu",
+      "status": "implemented",
+      "module": "feixing.FlyingGraph.patterns",
+      "source": "06 §10",
+      "track_id": "T046",
+      "test_ref": "test_feixing.py::test_patterns_hit_shape",
+      "calls": 156,
+      "evaluated": 156,
+      "not_applicable": 0,
+      "fired": 62,
+      "not_fired": 94,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "06 §10",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "大限"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T047",
+      "name": "忌星棋谱·绝命忌",
+      "school": "qipu",
+      "status": "partial",
+      "module": "feixing.FlyingGraph.patterns",
+      "source": "棋谱二手资料 §11，可计算子集。完整校勘和救应强弱待原典。",
+      "track_id": "T047",
+      "test_ref": "test_research3.py::test_jueming_has_rescue_field",
+      "calls": 78,
+      "evaluated": 56,
+      "not_applicable": 22,
+      "fired": 0,
+      "not_fired": 56,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "书目／旧规则卡",
+        "source": "https://ncc.com.tw/books/goods.php?id=6207",
+        "limit": "保留旧棋谱结构算子；不同分类、救应例外和优先级待原著逐式核校。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "大限"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T048",
+      "name": "忌星棋谱·一气生死诀",
+      "school": "qipu",
+      "status": "partial",
+      "module": "feixing.FlyingGraph.patterns",
+      "source": "棋谱二手资料 §12，可计算子集。完整校勘待原典。",
+      "track_id": "T048",
+      "test_ref": "test_feixing.py::test_patterns_hit_shape",
+      "calls": 78,
+      "evaluated": 56,
+      "not_applicable": 22,
+      "fired": 55,
+      "not_fired": 1,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "书目／旧规则卡",
+        "source": "https://ncc.com.tw/books/goods.php?id=6207",
+        "limit": "保留旧棋谱相遇和对冲等结构；各式完整前提和例外待原著核校。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "大限"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T049",
+      "name": "来因宫判定（宫干=生年干且不取子丑）",
+      "school": "cai",
+      "status": "implemented",
+      "module": "chart.build_chart",
+      "source": "horosa isLaiyinPalace 源码级核对",
+      "track_id": "T049",
+      "test_ref": "test_feixing.py::test_principles",
+      "calls": 10,
+      "evaluated": 10,
+      "not_applicable": 0,
+      "fired": 10,
+      "not_fired": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "horosa isLaiyinPalace 源码级核对",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "本命"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T050",
+      "name": "宫位重叠读法（大限/流年叠本命）",
+      "school": "cai",
+      "status": "implemented",
+      "module": "xiang.taiji_overlap",
+      "source": "大限/流年/流月/流日命宫=太极点，输出本命宫职×层宫职重叠",
+      "track_id": "T050",
+      "test_ref": "test_xiang.py::test_taiji",
+      "calls": 56,
+      "evaluated": 56,
+      "not_applicable": 0,
+      "fired": 56,
+      "not_fired": 0,
+      "proof": 56,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "大限/流年/流月/流日命宫=太极点，输出本命宫职×层宫职重叠",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "计算"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T051",
+      "name": "六内六外分类",
+      "school": "cai",
+      "status": "implemented",
+      "module": "feixing.FlyingGraph.patterns",
+      "source": "六内六外分类供是非忌的六亲宫前提使用",
+      "track_id": "T051",
+      "test_ref": "test_workbench_06.py::test_registered_path_receipt",
+      "calls": 167,
+      "evaluated": 167,
+      "not_applicable": 0,
+      "fired": 0,
+      "not_fired": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "六内六外分类供是非忌的六亲宫前提使用",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "targeted_receipt": {
+        "calls": 4,
+        "evaluated": 4,
+        "fired": 0,
+        "not_fired": 0,
+        "not_applicable": 0,
+        "proof": 0,
+        "composite": 0,
+        "temporal": 0,
+        "narrative": 0,
+        "background": 0,
+        "query_only": 0,
+        "scopes": [
+          "六亲宫分类"
+        ],
+        "batch": 0
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "六亲宫分类"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T052",
+      "name": "法象归宗",
+      "school": "cai",
+      "status": "implemented",
+      "module": "xiang.faxiang_guizong",
+      "source": "自化/视同自化归还同类生年四化宫",
+      "track_id": "T052",
+      "test_ref": "test_xiang.py::test_faxiang",
+      "calls": 78,
+      "evaluated": 78,
+      "not_applicable": 0,
+      "fired": 78,
+      "not_fired": 0,
+      "proof": 78,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "自化/视同自化归还同类生年四化宫",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "计算"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T053",
+      "name": "立太极/太极转换/回归太极",
+      "school": "cai",
+      "status": "implemented",
+      "module": "xiang.huigui_taiji",
+      "source": "回归太极=用归于体（梁若瑜 hot_161865 原文）；立太极/六亲转换/重排三式齐备",
+      "track_id": "T053",
+      "test_ref": "test_research3.py::test_huigui_taiji_uses_natal_name",
+      "calls": 855,
+      "evaluated": 855,
+      "not_applicable": 0,
+      "fired": 855,
+      "not_fired": 0,
+      "proof": 855,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "回归太极=用归于体（梁若瑜 hot_161865 原文）；立太极/六亲转换/重排三式齐备",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "本命"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T054",
+      "name": "三象缘起",
+      "school": "xu",
+      "status": "implemented",
+      "module": "xiang.triple_palaces",
+      "source": "三象结构检测+选象规则（09 §4：须含忌、分禄忌/权科两组）",
+      "track_id": "T054",
+      "test_ref": "test_research3.py::test_helo_and_triple_selection",
+      "calls": 78,
+      "evaluated": 78,
+      "not_applicable": 0,
+      "fired": 78,
+      "not_fired": 0,
+      "proof": 78,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "三象结构检测+选象规则（09 §4：须含忌、分禄忌/权科两组）",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "计算"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T055",
+      "name": "象数平衡/组合",
+      "school": "xu",
+      "status": "partial",
+      "module": "feixing.FlyingGraph.lu_ji_jiaohui",
+      "source": "同星禄忌交会由 T026 和 D15 独立记录，象数平衡缺计算定义。",
+      "track_id": "T055",
+      "test_ref": "test_feixing.py::test_lu_ji_jiaohui_structure",
+      "calls": 0,
+      "evaluated": 0,
+      "not_applicable": 0,
+      "fired": 0,
+      "not_fired": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "旧规则卡／结构验证",
+        "source": "https://github.com/Kico-Tachagemofet/ziwei-feixing-skills/tree/7a1b3093267747142e0583f7a6b7f95da3a9d176",
+        "limit": "D15 可验证同星禄忌来自不同宫干；象数算法、权重、合并例外待证。"
+      },
+      "integrated_subrules": [
+        "D15"
+      ],
+      "layers_observed": [],
+      "role": "registered",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T056",
+      "name": "十二宫六七二象（梁派取象）",
+      "school": "liang",
+      "status": "documented",
+      "module": "interpret.PALACE_DOMAIN",
+      "source": "语义词库已入；完整六七二象判读需人工",
+      "track_id": "T056",
+      "test_ref": "test_xiang.py::test_dual_table_completeness",
+      "calls": 1,
+      "evaluated": 1,
+      "not_applicable": 0,
+      "fired": 0,
+      "not_fired": 1,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "馆藏／商品简介",
+        "source": "https://www.sanmin.com.tw/search?au=%E6%A2%81%E8%8B%A5%E7%91%9C&pd=400-599",
+        "limit": "当前词表只辅助基本宫职释义；未录入完整 672 象。 作者公开课程对应 P050 的生年禄坐命与三种相对宫职已结构化；余条待逐条校勘。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "六七二象P050"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T057",
+      "name": "人/事/物三解",
+      "school": "liang",
+      "status": "documented",
+      "module": "interpret.three_axis_candidates",
+      "source": "知识库层：仅提供人/事/物抽象候选槽位；逐条落宫与转化条件未取得，不作自动判定。",
+      "track_id": "T057",
+      "test_ref": "test_workbench_07.py::test_three_axis_candidates_are_abstract",
+      "calls": 0,
+      "evaluated": 0,
+      "not_applicable": 0,
+      "fired": 0,
+      "not_fired": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "公开课程简介",
+        "source": "https://www.youtube.com/watch?v=lt7pQu0lLKg",
+        "limit": "确认公开课程提到三个维度；缺逐条落宫和转化条件，暂不加自动判定。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [],
+      "role": "registered",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T058",
+      "name": "天/地/人三盘对应",
+      "school": "liang",
+      "status": "implemented",
+      "module": "xiang.sanpan",
+      "source": "天地人三盘：梁氏(本命/大限/流年)、蔡氏(四正/四库/四马)、王亭之(身宫/福德重排)三传承并列",
+      "track_id": "T058",
+      "test_ref": "test_research3.py::test_sanpan_three_traditions",
+      "calls": 30707,
+      "evaluated": 30707,
+      "not_applicable": 0,
+      "fired": 30707,
+      "not_fired": 0,
+      "proof": 30707,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "天地人三盘：梁氏(本命/大限/流年)、蔡氏(四正/四库/四马)、王亭之(身宫/福德重排)三传承并列",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "本命"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T059",
+      "name": "河图洛书理数在飞星的应用",
+      "school": "he_luo",
+      "status": "partial",
+      "module": "advanced.add_verified",
+      "source": "河图宫位等号五组已算法化（一六共宗…五十同途，并入双象输出）；理数运算缺原文",
+      "track_id": "T059",
+      "test_ref": "test_advanced_pass.py::test_source_pairings_require_liang_setting",
+      "calls": 803,
+      "evaluated": 803,
+      "not_applicable": 0,
+      "fired": 803,
+      "not_fired": 0,
+      "proof": 803,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "作者公开文章的明确子集",
+        "source": "https://www.transtar-csft-liang.url.tw/hot_155392-cn.html",
+        "limit": "D20 只取梁文点列的命疾、财田、官兄三组。旧河图表另作术语资料，完整理数仍待证。"
+      },
+      "integrated_subrules": [
+        "D20"
+      ],
+      "layers_observed": [
+        "计算"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T060",
+      "name": "十字真诀",
+      "school": "he_luo",
+      "status": "partial",
+      "module": "advanced.add_verified",
+      "source": "许铨仁高级班公开笔记及索引有术语与示例。完整规则、例外与停止条件待原章校勘。",
+      "track_id": "T060",
+      "test_ref": "test_advanced_pass.py::test_both_recognition_conditions",
+      "calls": 0,
+      "evaluated": 0,
+      "not_applicable": 0,
+      "fired": 0,
+      "not_fired": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "作者讲课的公开整理子集",
+        "source": "https://www.ziweicn.com/yiyuxinshu/baijiazatan/4152.html",
+        "limit": "D21 复现同一讲次中的生年科与来因宫双条件。十字全式、假象优先及合时仍待证。"
+      },
+      "integrated_subrules": [
+        "D21"
+      ],
+      "layers_observed": [],
+      "role": "registered",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T061",
+      "name": "飞星秘仪（高阶功法）",
+      "school": "cai",
+      "status": "blocked",
+      "module": "-",
+      "source": "《华山钦天四化飞星秘仪》正文未取得",
+      "track_id": "T061",
+      "test_ref": "",
+      "calls": 0,
+      "evaluated": 0,
+      "not_applicable": 0,
+      "fired": 0,
+      "not_fired": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "出版社书目",
+        "source": "https://www.chinyuan.com.tw/all_book/more?id=2906",
+        "limit": "已定位原著；缺可合法核对的完整公式和例外。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [],
+      "role": "registered",
+      "test_categories": {},
+      "test_collected": false,
+      "test_in_release": false
+    },
+    {
+      "id": "T062",
+      "name": "道藏飞秘的逻辑与功法",
+      "school": "liang",
+      "status": "partial",
+      "module": "daily.Static._build_transfer_cache",
+      "source": "《斗数一得》4 与独门心法第 5–6 节支持逐次检查独立会合前提；整部功法待证",
+      "track_id": "T062",
+      "test_ref": "test_workbench_06.py::test_transfer_premises",
+      "calls": 30686,
+      "evaluated": 30686,
+      "not_applicable": 0,
+      "fired": 3091,
+      "not_fired": 27595,
+      "proof": 3091,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "作者公开教材及文章",
+        "source": "https://www.transtar-csft-liang.url.tw/hot_118673.html",
+        "limit": "覆盖每次续转都核对生年、命宫和（禄支）自化合会的部分；特定论题的起宫选择与整部功法待证。 追权节仅放行已有同星禄前提下的同星权会合证据，继续沿原禄链。"
+      },
+      "integrated_subrules": [
+        "D14",
+        "D16",
+        "D17"
+      ],
+      "layers_observed": [
+        "有条件二度转忌",
+        "禄会同星权"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T063",
+      "name": "连续时间逐日推演",
+      "school": "engine",
+      "status": "implemented",
+      "module": "scan.scan",
+      "source": "本引擎核心功能",
+      "track_id": "T063",
+      "test_ref": "test_workbench_06.py::test_registered_path_receipt",
+      "calls": 0,
+      "evaluated": 0,
+      "not_applicable": 0,
+      "fired": 0,
+      "not_fired": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "本引擎核心功能",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "targeted_receipt": {
+        "calls": 1,
+        "evaluated": 1,
+        "fired": 1,
+        "not_fired": 0,
+        "not_applicable": 0,
+        "proof": 0,
+        "composite": 0,
+        "temporal": 0,
+        "narrative": 0,
+        "background": 0,
+        "query_only": 0,
+        "scopes": [
+          "批量"
+        ],
+        "batch": 0
+      },
+      "integrated_subrules": [],
+      "layers_observed": [],
+      "role": "registered",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T064",
+      "name": "时序差分（缘起、转折、归结）",
+      "school": "engine",
+      "status": "implemented",
+      "module": "temporal.compare",
+      "source": "本引擎核心功能",
+      "track_id": "T064",
+      "test_ref": "test_workbench_regression.py::test_temporal_turn_keeps_prior_state",
+      "calls": 30685,
+      "evaluated": 30685,
+      "not_applicable": 0,
+      "fired": 30685,
+      "not_fired": 0,
+      "proof": 30685,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "工程时间关联",
+        "source": "ziwei_e/temporal.py",
+        "limit": "同一证据的时序比较，解释限定于盘面关系。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "时序"
+      ],
+      "role": "observed_operator",
+      "test_categories": {
+        "positive": "test_workbench_regression.py::test_temporal_turn_keeps_prior_state",
+        "negative": "test_advanced_pass.py::test_related_between_non_adjacent_periods_and_granularities"
+      },
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T065",
+      "name": "象义模板生成（无大模型）",
+      "school": "engine",
+      "status": "implemented",
+      "module": "interpret.render_signal",
+      "source": "本引擎核心功能",
+      "track_id": "T065",
+      "test_ref": "test_chart_golden.py::test_brightness",
+      "calls": 30685,
+      "evaluated": 30685,
+      "not_applicable": 0,
+      "fired": 30685,
+      "not_fired": 0,
+      "proof": 30685,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "本引擎核心功能",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "解释"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T066",
+      "name": "流派冲突登记（四化三变体）",
+      "school": "engine",
+      "status": "implemented",
+      "module": "constants.SIHUA_VARIANTS",
+      "source": "流派差异不暗混",
+      "track_id": "T066",
+      "test_ref": "test_workbench_06.py::test_registered_path_receipt",
+      "calls": 0,
+      "evaluated": 0,
+      "not_applicable": 0,
+      "fired": 0,
+      "not_fired": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "流派差异不暗混",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "targeted_receipt": {
+        "calls": 1,
+        "evaluated": 1,
+        "fired": 1,
+        "not_fired": 0,
+        "not_applicable": 0,
+        "proof": 0,
+        "composite": 0,
+        "temporal": 0,
+        "narrative": 0,
+        "background": 0,
+        "query_only": 1,
+        "scopes": [
+          "版本差异"
+        ],
+        "batch": 0
+      },
+      "integrated_subrules": [],
+      "layers_observed": [],
+      "role": "registered",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T067",
+      "name": "中州派命主/身主异说",
+      "school": "zhongzhou",
+      "status": "implemented",
+      "module": "chart.build_chart",
+      "source": "中州派命主按生年年支查表（两独立源一致）；天伤天使阴男阳女互换",
+      "track_id": "T067",
+      "test_ref": "test_workbench_06.py::test_registered_path_receipt",
+      "calls": 1,
+      "evaluated": 1,
+      "not_applicable": 0,
+      "fired": 1,
+      "not_fired": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "中州派命主按生年年支查表（两独立源一致）；天伤天使阴男阳女互换",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "targeted_receipt": {
+        "calls": 1,
+        "evaluated": 1,
+        "fired": 1,
+        "not_fired": 0,
+        "not_applicable": 0,
+        "proof": 0,
+        "composite": 0,
+        "temporal": 0,
+        "narrative": 0,
+        "background": 0,
+        "query_only": 0,
+        "scopes": [
+          "中州本命"
+        ],
+        "batch": 0
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "中州本命"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T068",
+      "name": "闰月修正（前后半月）",
+      "school": "通用",
+      "status": "implemented",
+      "module": "calendar.BirthData",
+      "source": "通行两派，本引擎取精细派",
+      "track_id": "T068",
+      "test_ref": "test_workbench_06.py::test_registered_path_receipt",
+      "calls": 5,
+      "evaluated": 5,
+      "not_applicable": 0,
+      "fired": 0,
+      "not_fired": 5,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "通行两派，本引擎取精细派",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "targeted_receipt": {
+        "calls": 2,
+        "evaluated": 2,
+        "fired": 1,
+        "not_fired": 1,
+        "not_applicable": 0,
+        "proof": 0,
+        "composite": 0,
+        "temporal": 0,
+        "narrative": 0,
+        "background": 0,
+        "query_only": 0,
+        "scopes": [
+          "本命闰月"
+        ],
+        "batch": 0
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "本命闰月"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T069",
+      "name": "真太阳时校正",
+      "school": "通用",
+      "status": "implemented",
+      "module": "calendar.true_solar_time",
+      "source": "经度时差+均时差",
+      "track_id": "T069",
+      "test_ref": "test_workbench_06.py::test_registered_path_receipt",
+      "calls": 0,
+      "evaluated": 0,
+      "not_applicable": 0,
+      "fired": 0,
+      "not_fired": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "经度时差+均时差",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "targeted_receipt": {
+        "calls": 1,
+        "evaluated": 1,
+        "fired": 1,
+        "not_fired": 0,
+        "not_applicable": 0,
+        "proof": 0,
+        "composite": 0,
+        "temporal": 0,
+        "narrative": 0,
+        "background": 0,
+        "query_only": 0,
+        "scopes": [
+          "真太阳时"
+        ],
+        "batch": 0
+      },
+      "integrated_subrules": [],
+      "layers_observed": [],
+      "role": "registered",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T070",
+      "name": "子时换日（23点/0点可配）",
+      "school": "通用",
+      "status": "implemented",
+      "module": "calendar.BirthData",
+      "source": "通行两派",
+      "track_id": "T070",
+      "test_ref": "test_workbench_06.py::test_registered_path_receipt",
+      "calls": 5,
+      "evaluated": 5,
+      "not_applicable": 0,
+      "fired": 5,
+      "not_fired": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "通行两派",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "targeted_receipt": {
+        "calls": 2,
+        "evaluated": 2,
+        "fired": 1,
+        "not_fired": 1,
+        "not_applicable": 0,
+        "proof": 0,
+        "composite": 0,
+        "temporal": 0,
+        "narrative": 0,
+        "background": 0,
+        "query_only": 0,
+        "scopes": [
+          "zi00",
+          "zi23"
+        ],
+        "batch": 0
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "zi23"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T071",
+      "name": "本地 JSON API（chart/fly/patterns/scan/graph）",
+      "school": "engine",
+      "status": "implemented",
+      "module": "api.dispatch",
+      "source": "stdlib http.server",
+      "track_id": "T071",
+      "test_ref": "test_workbench_06.py::test_registered_path_receipt",
+      "calls": 0,
+      "evaluated": 0,
+      "not_applicable": 0,
+      "fired": 0,
+      "not_fired": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "stdlib http.server",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "targeted_receipt": {
+        "calls": 1,
+        "evaluated": 1,
+        "fired": 1,
+        "not_fired": 0,
+        "not_applicable": 0,
+        "proof": 0,
+        "composite": 0,
+        "temporal": 0,
+        "narrative": 0,
+        "background": 0,
+        "query_only": 0,
+        "scopes": [
+          "API"
+        ],
+        "batch": 0
+      },
+      "integrated_subrules": [],
+      "layers_observed": [],
+      "role": "registered",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T072",
+      "name": "飞化有向图导出（可视化数据接口）",
+      "school": "engine",
+      "status": "implemented",
+      "module": "feixing.FlyingGraph.export_graph",
+      "source": "48 边+节点+自化标记",
+      "track_id": "T072",
+      "test_ref": "test_api.py::test_fly_and_graph",
+      "calls": 1,
+      "evaluated": 1,
+      "not_applicable": 0,
+      "fired": 1,
+      "not_fired": 0,
+      "proof": 1,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "48 边+节点+自化标记",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "计算"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T073",
+      "name": "杂曜补遗（天伤/天使/年解/天巫）",
+      "school": "通用",
+      "status": "implemented",
+      "module": "chart.build_chart",
+      "source": "宫职定位+年支/生月诀",
+      "track_id": "T073",
+      "test_ref": "test_workbench_06.py::test_registered_path_receipt",
+      "calls": 10,
+      "evaluated": 10,
+      "not_applicable": 0,
+      "fired": 10,
+      "not_fired": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "宫职定位+年支/生月诀",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "targeted_receipt": {
+        "calls": 1,
+        "evaluated": 1,
+        "fired": 1,
+        "not_fired": 0,
+        "not_applicable": 0,
+        "proof": 0,
+        "composite": 0,
+        "temporal": 0,
+        "narrative": 0,
+        "background": 0,
+        "query_only": 0,
+        "scopes": [
+          "杂曜"
+        ],
+        "batch": 0
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "杂曜"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T074",
+      "name": "大限流曜（禄羊陀马魁钺昌曲+博士十二神）",
+      "school": "通用",
+      "status": "implemented",
+      "module": "pipeline.Pipeline._decadal_stars",
+      "source": "博士十二神起法",
+      "track_id": "T074",
+      "test_ref": "test_layers.py::test_layer_stars_present",
+      "calls": 56,
+      "evaluated": 56,
+      "not_applicable": 0,
+      "fired": 56,
+      "not_fired": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "博士十二神起法",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "大限流曜"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T075",
+      "name": "小限×大限互涉",
+      "school": "engine",
+      "status": "implemented",
+      "module": "pipeline.Pipeline._minor_limit",
+      "source": "小限宫/大限宫职/关系",
+      "track_id": "T075",
+      "test_ref": "test_layers.py::test_minor_limit_mutagen",
+      "calls": 29401,
+      "evaluated": 29401,
+      "not_applicable": 0,
+      "fired": 29401,
+      "not_fired": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "小限宫/大限宫职/关系",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "小限"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T076",
+      "name": "统一规则执行引擎（条件/破格/证明路径/测试映射）",
+      "school": "engine",
+      "status": "implemented",
+      "module": "rule_engine.RuleEngine",
+      "source": "任务书第六阶段",
+      "track_id": "T076",
+      "test_ref": "test_xiang.py::test_rule_engine",
+      "calls": 78,
+      "evaluated": 78,
+      "not_applicable": 0,
+      "fired": 78,
+      "not_fired": 0,
+      "proof": 78,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "任务书第六阶段",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "大限",
+        "本命"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T077",
+      "name": "80年快速预计算（农历月表+日干支算术+O(1)日索引）",
+      "school": "engine",
+      "status": "implemented",
+      "module": "fastscan.FastScan",
+      "source": "实测 0.22s/80年",
+      "track_id": "T077",
+      "test_ref": "test_workbench_06.py::test_registered_path_receipt",
+      "calls": 0,
+      "evaluated": 0,
+      "not_applicable": 0,
+      "fired": 0,
+      "not_fired": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "实测 0.22s/80年",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "targeted_receipt": {
+        "calls": 1,
+        "evaluated": 1,
+        "fired": 1,
+        "not_fired": 0,
+        "not_applicable": 0,
+        "proof": 0,
+        "composite": 0,
+        "temporal": 0,
+        "narrative": 0,
+        "background": 0,
+        "query_only": 0,
+        "scopes": [
+          "索引"
+        ],
+        "batch": 0
+      },
+      "integrated_subrules": [],
+      "layers_observed": [],
+      "role": "registered",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T078",
+      "name": "本地 Web 工作台（命盘/飞化/时间轴/证据/规则）",
+      "school": "engine",
+      "status": "implemented",
+      "module": "api.dispatch",
+      "source": "web/index.html 离线单页",
+      "track_id": "T078",
+      "test_ref": "test_workbench_06.py::test_registered_path_receipt",
+      "calls": 1,
+      "evaluated": 1,
+      "not_applicable": 0,
+      "fired": 1,
+      "not_fired": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "web/index.html 离线单页",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "targeted_receipt": {
+        "calls": 1,
+        "evaluated": 1,
+        "fired": 1,
+        "not_fired": 0,
+        "not_applicable": 0,
+        "proof": 0,
+        "composite": 0,
+        "temporal": 0,
+        "narrative": 0,
+        "background": 0,
+        "query_only": 1,
+        "scopes": [
+          "工作台命盘与飞化图"
+        ],
+        "batch": 0
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "工作台命盘与飞化图"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T079",
+      "name": "388 盘差分测试（闰月/年界/早晚子时/十干十二时覆盖）",
+      "school": "engine",
+      "status": "implemented",
+      "module": "tools/xcheck.py",
+      "source": "与 iztro 逐字段 0 不一致",
+      "track_id": "T079",
+      "test_ref": "test_workbench_06.py::test_registered_path_receipt",
+      "calls": 0,
+      "evaluated": 0,
+      "not_applicable": 0,
+      "fired": 0,
+      "not_fired": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "与 iztro 逐字段 0 不一致",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "targeted_receipt": {
+        "external_cases": 388,
+        "mismatches": 0
+      },
+      "integrated_subrules": [],
+      "layers_observed": [],
+      "role": "registered",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T080",
+      "name": "流月三种定位",
+      "school": "通用",
+      "status": "implemented",
+      "module": "pipeline.Pipeline.layer_facts",
+      "source": "流月三法：斗君/流年支正月/梁氏寅方定正月（hot_117577）",
+      "track_id": "T080",
+      "test_ref": "test_workbench_06.py::test_registered_path_receipt",
+      "calls": 29401,
+      "evaluated": 29401,
+      "not_applicable": 0,
+      "fired": 29401,
+      "not_fired": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "流月三法：斗君/流年支正月/梁氏寅方定正月（hot_117577）",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "targeted_receipt": {
+        "calls": 3,
+        "evaluated": 3,
+        "fired": 3,
+        "not_fired": 0,
+        "not_applicable": 0,
+        "proof": 0,
+        "composite": 0,
+        "temporal": 0,
+        "narrative": 0,
+        "background": 0,
+        "query_only": 0,
+        "scopes": [
+          "流月定位/doujun",
+          "流月定位/liang",
+          "流月定位/zhixing"
+        ],
+        "batch": 0
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "流月定位/doujun",
+        "流月定位/liang",
+        "流月定位/zhixing"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T081",
+      "name": "流月/流日/流时流曜 + 小限四化",
+      "school": "通用",
+      "status": "implemented",
+      "module": "pipeline.Pipeline._short_stars",
+      "source": "各层干起禄羊陀马魁钺昌曲；小限宫干四化",
+      "track_id": "T081",
+      "test_ref": "test_layers.py::test_layer_stars_present",
+      "calls": 806,
+      "evaluated": 806,
+      "not_applicable": 0,
+      "fired": 806,
+      "not_fired": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "各层干起禄羊陀马魁钺昌曲；小限宫干四化",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "流曜"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T082",
+      "name": "每日规则 D01 引动生年四化",
+      "school": "engine",
+      "status": "implemented",
+      "module": "daily.Static.evaluate",
+      "source": "daily.py D01；强度按 04 §1 分级，附证明路径",
+      "track_id": "D01",
+      "test_ref": "test_fullscan.py::test_rules_have_proof_and_conditions",
+      "calls": 30685,
+      "evaluated": 30684,
+      "not_applicable": 1,
+      "fired": 26613,
+      "not_fired": 4071,
+      "proof": 26613,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 26613,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "daily.py D01；强度按 04 §1 分级，附证明路径",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "日",
+        "日时"
+      ],
+      "role": "integrated_rule",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T083",
+      "name": "每日规则 D02 同位忌",
+      "school": "engine",
+      "status": "implemented",
+      "module": "daily.Static.evaluate",
+      "source": "daily.py D02；强度按 04 §1 分级，附证明路径",
+      "track_id": "D02",
+      "test_ref": "test_reference_rules.py::test_reference_d02_same_position_ji",
+      "calls": 30685,
+      "evaluated": 30684,
+      "not_applicable": 1,
+      "fired": 6225,
+      "not_fired": 24459,
+      "proof": 6225,
+      "composite": 6207,
+      "temporal": 0,
+      "narrative": 6225,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "daily.py D02；强度按 04 §1 分级，附证明路径",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "日",
+        "日时"
+      ],
+      "role": "integrated_rule",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T084",
+      "name": "每日规则 D03 多层同星共振",
+      "school": "engine",
+      "status": "implemented",
+      "module": "daily.Static.evaluate",
+      "source": "daily.py D03；强度按 04 §1 分级，附证明路径",
+      "track_id": "D03",
+      "test_ref": "test_fullscan.py::test_rules_have_proof_and_conditions",
+      "calls": 30685,
+      "evaluated": 30685,
+      "not_applicable": 0,
+      "fired": 20919,
+      "not_fired": 9766,
+      "proof": 20919,
+      "composite": 2686,
+      "temporal": 0,
+      "narrative": 20919,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "daily.py D03；强度按 04 §1 分级，附证明路径",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "日",
+        "日时"
+      ],
+      "role": "integrated_rule",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T085",
+      "name": "每日规则 D04 忌入交会忌宫",
+      "school": "engine",
+      "status": "implemented",
+      "module": "daily.Static.evaluate",
+      "source": "daily.py D04；强度按 04 §1 分级，附证明路径",
+      "track_id": "D04",
+      "test_ref": "test_fullscan.py::test_rules_have_proof_and_conditions",
+      "calls": 30685,
+      "evaluated": 30684,
+      "not_applicable": 1,
+      "fired": 11395,
+      "not_fired": 19289,
+      "proof": 11395,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 11395,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "daily.py D04；强度按 04 §1 分级，附证明路径",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "日",
+        "日时"
+      ],
+      "role": "integrated_rule",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T086",
+      "name": "每日规则 D05 忌冲生年忌坐宫",
+      "school": "engine",
+      "status": "implemented",
+      "module": "daily.Static.evaluate",
+      "source": "daily.py D05；强度按 04 §1 分级，附证明路径",
+      "track_id": "D05",
+      "test_ref": "test_reference_rules.py::test_reference_level_l4_chong_birth_ji",
+      "calls": 30685,
+      "evaluated": 30684,
+      "not_applicable": 1,
+      "fired": 8457,
+      "not_fired": 22227,
+      "proof": 8457,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 8457,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "daily.py D05；强度按 04 §1 分级，附证明路径",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "activation_layers": [
+        "流年",
+        "流月",
+        "流日",
+        "流时"
+      ],
+      "hourly_applicable": true,
+      "integrated_subrules": [],
+      "layers_observed": [
+        "层",
+        "日时"
+      ],
+      "role": "integrated_rule",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T087",
+      "name": "每日规则 D06 飞化位应期",
+      "school": "engine",
+      "status": "implemented",
+      "module": "daily.Static.evaluate",
+      "source": "daily.py D06；强度按 04 §1 分级，附证明路径",
+      "track_id": "D06",
+      "test_ref": "test_reference_rules.py::test_reference_d06_yingqi_position",
+      "calls": 30685,
+      "evaluated": 28984,
+      "not_applicable": 1701,
+      "fired": 19719,
+      "not_fired": 9265,
+      "proof": 19719,
+      "composite": 22857,
+      "temporal": 13,
+      "narrative": 19719,
+      "verification": {
+        "level": "研习规则卡和独立手算",
+        "source": "https://github.com/Kico-Tachagemofet/ziwei-feixing-skills/tree/7a1b3093267747142e0583f7a6b7f95da3a9d176/source-cards/timing/deep",
+        "limit": "以实测宫职和同一飞化链逐级缩小范围，各流派口径仍待独立对拍。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "年",
+        "日时",
+        "跨期"
+      ],
+      "role": "integrated_rule",
+      "test_categories": {
+        "positive": "test_reference_rules.py::test_reference_d06_yingqi_position",
+        "boundary": "test_advanced_pass.py::test_timing_identity_retains_source_star_and_decade",
+        "exception": "test_advanced_pass.py::test_decade_absence_both_edges"
+      },
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T088",
+      "name": "每日规则 D07 流羊陀会流日忌",
+      "school": "engine",
+      "status": "implemented",
+      "module": "daily.Static.evaluate",
+      "source": "daily.py D07；强度按 04 §1 分级，附证明路径",
+      "track_id": "D07",
+      "test_ref": "test_fullscan.py::test_rules_have_proof_and_conditions",
+      "calls": 30685,
+      "evaluated": 30684,
+      "not_applicable": 1,
+      "fired": 5753,
+      "not_fired": 24931,
+      "proof": 5753,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 5753,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "daily.py D07；强度按 04 §1 分级，附证明路径",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "日",
+        "日时"
+      ],
+      "role": "integrated_rule",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T089",
+      "name": "每日规则 D08 交易象逢自化象(日层)",
+      "school": "engine",
+      "status": "implemented",
+      "module": "daily.Static.evaluate",
+      "source": "daily.py D08；强度按 04 §1 分级，附证明路径",
+      "track_id": "D08",
+      "test_ref": "test_fullscan.py::test_rules_have_proof_and_conditions",
+      "calls": 30685,
+      "evaluated": 30684,
+      "not_applicable": 1,
+      "fired": 30684,
+      "not_fired": 0,
+      "proof": 30684,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 30684,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "daily.py D08；强度按 04 §1 分级，附证明路径",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "activation_layers": [
+        "流日",
+        "流时"
+      ],
+      "hourly_applicable": true,
+      "integrated_subrules": [],
+      "layers_observed": [
+        "日时"
+      ],
+      "role": "integrated_rule",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T090",
+      "name": "每日规则 D09 交易象逢伏象(日层)",
+      "school": "engine",
+      "status": "implemented",
+      "module": "daily.Static.evaluate",
+      "source": "daily.py D09；强度按 04 §1 分级，附证明路径",
+      "track_id": "D09",
+      "test_ref": "test_fullscan.py::test_rules_have_proof_and_conditions",
+      "calls": 30685,
+      "evaluated": 30684,
+      "not_applicable": 1,
+      "fired": 30684,
+      "not_fired": 0,
+      "proof": 30684,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 30684,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "daily.py D09；强度按 04 §1 分级，附证明路径",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "activation_layers": [
+        "流日",
+        "流时"
+      ],
+      "hourly_applicable": true,
+      "integrated_subrules": [],
+      "layers_observed": [
+        "日时"
+      ],
+      "role": "integrated_rule",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T091",
+      "name": "每日规则 D10 各层忌冲本命命宫",
+      "school": "engine",
+      "status": "implemented",
+      "module": "daily.Static.evaluate",
+      "source": "daily.py D10；强度按 04 §1 分级，附证明路径",
+      "track_id": "D10",
+      "test_ref": "test_fullscan.py::test_rules_have_proof_and_conditions",
+      "calls": 30685,
+      "evaluated": 30684,
+      "not_applicable": 1,
+      "fired": 360,
+      "not_fired": 30324,
+      "proof": 360,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 360,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "daily.py D10；强度按 04 §1 分级，附证明路径",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "activation_layers": [
+        "流年",
+        "流月",
+        "流日"
+      ],
+      "hourly_applicable": false,
+      "integrated_subrules": [],
+      "layers_observed": [
+        "层",
+        "日时"
+      ],
+      "role": "integrated_rule",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T092",
+      "name": "每日规则 D11 大限同名宫冲本命(常驻)",
+      "school": "engine",
+      "status": "implemented",
+      "module": "daily.Static.evaluate",
+      "source": "daily.py D11；强度按 04 §1 分级，附证明路径",
+      "track_id": "D11",
+      "test_ref": "test_fullscan.py::test_rules_have_proof_and_conditions",
+      "calls": 30685,
+      "evaluated": 28984,
+      "not_applicable": 1701,
+      "fired": 18340,
+      "not_fired": 10644,
+      "proof": 18340,
+      "composite": 1477,
+      "temporal": 0,
+      "narrative": 18340,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "daily.py D11；强度按 04 §1 分级，附证明路径",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "大限",
+        "日时"
+      ],
+      "role": "integrated_rule",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T093",
+      "name": "每日规则 D12 应期漏斗·月日同指",
+      "school": "engine",
+      "status": "implemented",
+      "module": "daily.Static.evaluate",
+      "source": "daily.py D12；强度按 04 §1 分级，附证明路径",
+      "track_id": "D12",
+      "test_ref": "test_fullscan.py::test_diff_fastscan_echo_equals_fullscan_formed",
+      "calls": 30685,
+      "evaluated": 30685,
+      "not_applicable": 0,
+      "fired": 8884,
+      "not_fired": 21801,
+      "proof": 8884,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 8884,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "daily.py D12；强度按 04 §1 分级，附证明路径",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "日",
+        "日时"
+      ],
+      "role": "integrated_rule",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T094",
+      "name": "每日规则 D13 日命冲核心宫",
+      "school": "engine",
+      "status": "implemented",
+      "module": "daily.Static.evaluate",
+      "source": "daily.py D13；强度按 04 §1 分级，附证明路径",
+      "track_id": "D13",
+      "test_ref": "test_fullscan.py::test_rules_have_proof_and_conditions",
+      "calls": 30685,
+      "evaluated": 30685,
+      "not_applicable": 0,
+      "fired": 15259,
+      "not_fired": 15426,
+      "proof": 15259,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 15259,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "daily.py D13；强度按 04 §1 分级，附证明路径",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "日",
+        "日时"
+      ],
+      "role": "integrated_rule",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T095",
+      "name": "全量时间域推演（80年逐日+流式逐时辰）",
+      "school": "engine",
+      "status": "implemented",
+      "module": "horizon.Horizon.compute",
+      "source": "每日执行全部规则+事件链+可回溯查询",
+      "track_id": "T095",
+      "test_ref": "test_workbench_06.py::test_registered_path_receipt",
+      "calls": 2,
+      "evaluated": 2,
+      "not_applicable": 0,
+      "fired": 1,
+      "not_fired": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "每日执行全部规则+事件链+可回溯查询",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "targeted_receipt": {
+        "calls": 2,
+        "evaluated": 2,
+        "fired": 1,
+        "not_fired": 0,
+        "not_applicable": 0,
+        "proof": 0,
+        "composite": 0,
+        "temporal": 0,
+        "narrative": 0,
+        "background": 0,
+        "query_only": 0,
+        "scopes": [
+          "SQLite日时域"
+        ],
+        "batch": 0
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "SQLite日时域"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T096",
+      "name": "全时间域反查（规则/星/宫位）与前后关联",
+      "school": "engine",
+      "status": "implemented",
+      "module": "horizon.Horizon.search",
+      "source": "SQLite 位掩码索引；同一 D06 边的期间继承和重现",
+      "track_id": "T096",
+      "test_ref": "test_workbench_06.py::test_registered_path_receipt",
+      "calls": 1,
+      "evaluated": 1,
+      "not_applicable": 0,
+      "fired": 1,
+      "not_fired": 0,
+      "proof": 1,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "SQLite 位掩码索引；同一 D06 边的期间继承和重现",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "targeted_receipt": {
+        "calls": 1,
+        "evaluated": 1,
+        "fired": 1,
+        "not_fired": 0,
+        "not_applicable": 0,
+        "proof": 1,
+        "composite": 0,
+        "temporal": 0,
+        "narrative": 0,
+        "background": 0,
+        "query_only": 1,
+        "scopes": [
+          "SQLite时间域索引"
+        ],
+        "batch": 0
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "SQLite时间域索引"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T097",
+      "name": "王亭之三盘重排（以身宫/福德宫为命宫从头安星）",
+      "school": "zhongzhou",
+      "status": "implemented",
+      "module": "chart.rebase_chart",
+      "source": "五行局按新命宫纳音重算→紫微重定位→主星重安",
+      "track_id": "T097",
+      "test_ref": "test_workbench_06.py::test_registered_path_receipt",
+      "calls": 0,
+      "evaluated": 0,
+      "not_applicable": 0,
+      "fired": 0,
+      "not_fired": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "五行局按新命宫纳音重算→紫微重定位→主星重安",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "targeted_receipt": {
+        "calls": 1,
+        "evaluated": 1,
+        "fired": 1,
+        "not_fired": 0,
+        "not_applicable": 0,
+        "proof": 0,
+        "composite": 0,
+        "temporal": 0,
+        "narrative": 0,
+        "background": 0,
+        "query_only": 1,
+        "scopes": [
+          "重排查询"
+        ],
+        "batch": 0
+      },
+      "integrated_subrules": [],
+      "layers_observed": [],
+      "role": "registered",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T098",
+      "name": "四化表自定义覆盖（登记未定之争，如中州庚科）",
+      "school": "engine",
+      "status": "implemented",
+      "module": "constants.sihua_table",
+      "source": "两源冲突并列，缓存键隔离",
+      "track_id": "T098",
+      "test_ref": "test_workbench_06.py::test_registered_path_receipt",
+      "calls": 0,
+      "evaluated": 0,
+      "not_applicable": 0,
+      "fired": 0,
+      "not_fired": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "两源冲突并列，缓存键隔离",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "targeted_receipt": {
+        "calls": 1,
+        "evaluated": 1,
+        "fired": 1,
+        "not_fired": 0,
+        "not_applicable": 0,
+        "proof": 0,
+        "composite": 0,
+        "temporal": 0,
+        "narrative": 0,
+        "background": 0,
+        "query_only": 0,
+        "scopes": [
+          "四化表"
+        ],
+        "batch": 0
+      },
+      "integrated_subrules": [],
+      "layers_observed": [],
+      "role": "registered",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T099",
+      "name": "高阶组合推理（类型化证据与依赖）",
+      "school": "engine",
+      "status": "implemented",
+      "module": "compose.evaluate",
+      "source": "第四轮新增",
+      "track_id": "T099",
+      "test_ref": "test_workbench_regression.py::test_compositions_require_structured_premises",
+      "calls": 30685,
+      "evaluated": 30685,
+      "not_applicable": 0,
+      "fired": 30684,
+      "not_fired": 1,
+      "proof": 30684,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "第四轮新增",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "组合"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T100",
+      "name": "十段式纯算法叙述",
+      "school": "engine",
+      "status": "implemented",
+      "module": "narrative.build",
+      "source": "第四轮新增",
+      "track_id": "T100",
+      "test_ref": "test_narrative.py::test_narrative_ten_sections",
+      "calls": 30685,
+      "evaluated": 30685,
+      "not_applicable": 0,
+      "fired": 30685,
+      "not_fired": 0,
+      "proof": 30685,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "第四轮新增",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "解释"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T101",
+      "name": "全书/中州星曜结构格局（独立流派层）",
+      "school": "engine",
+      "status": "implemented",
+      "module": "patterns_quanshu.evaluate",
+      "source": "第四轮新增",
+      "track_id": "T101",
+      "test_ref": "test_workbench_06.py::test_registered_path_receipt",
+      "calls": 0,
+      "evaluated": 0,
+      "not_applicable": 0,
+      "fired": 0,
+      "not_fired": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "第四轮新增",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "targeted_receipt": {
+        "calls": 1,
+        "evaluated": 1,
+        "fired": 1,
+        "not_fired": 0,
+        "not_applicable": 0,
+        "proof": 1,
+        "composite": 0,
+        "temporal": 0,
+        "narrative": 0,
+        "background": 0,
+        "query_only": 0,
+        "scopes": [
+          "本命"
+        ],
+        "batch": 0
+      },
+      "integrated_subrules": [],
+      "layers_observed": [],
+      "role": "registered",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T102",
+      "name": "每日规则 D14 流日忌追链",
+      "school": "engine",
+      "status": "implemented",
+      "module": "daily.Static.evaluate",
+      "source": "第四轮集成追化/交会到批量推演",
+      "track_id": "D14",
+      "test_ref": "test_fullscan.py::test_rules_have_proof_and_conditions",
+      "calls": 30685,
+      "evaluated": 30685,
+      "not_applicable": 0,
+      "fired": 30685,
+      "not_fired": 0,
+      "proof": 30685,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 30685,
+      "verification": {
+        "level": "作者公开教材与分层校勘",
+        "source": "https://www.transtar-csft-liang.url.tw/hot_cg14919.html",
+        "limit": "日、时为独立投影；可异星的明确来源，不自动选择论事相关宫。"
+      },
+      "activation_layers": [
+        "流日",
+        "流时"
+      ],
+      "hourly_applicable": true,
+      "integrated_subrules": [],
+      "layers_observed": [
+        "日时"
+      ],
+      "role": "integrated_rule",
+      "test_categories": {
+        "positive": "test_workbench_06.py::test_independent_hourly_chain_activation",
+        "negative": "test_workbench_06.py::test_transfer_premises"
+      },
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T103",
+      "name": "每日规则 D15 禄忌交会",
+      "school": "engine",
+      "status": "implemented",
+      "module": "daily.Static.evaluate",
+      "source": "第四轮集成追化/交会到批量推演",
+      "track_id": "D15",
+      "test_ref": "test_fullscan.py::test_rules_have_proof_and_conditions",
+      "calls": 30685,
+      "evaluated": 30684,
+      "not_applicable": 1,
+      "fired": 30684,
+      "not_fired": 0,
+      "proof": 30684,
+      "composite": 30684,
+      "temporal": 0,
+      "narrative": 30684,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "第四轮集成追化/交会到批量推演",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "activation_layers": [
+        "流月",
+        "流日",
+        "流时"
+      ],
+      "hourly_applicable": true,
+      "integrated_subrules": [],
+      "layers_observed": [
+        "日时",
+        "月日时"
+      ],
+      "role": "integrated_rule",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T104",
+      "name": "每日规则 D16 流日禄转忌",
+      "school": "engine",
+      "status": "implemented",
+      "module": "daily.Static.evaluate",
+      "source": "第五轮集成进统一执行链",
+      "track_id": "D16",
+      "test_ref": "test_fullscan.py::test_rules_have_proof_and_conditions",
+      "calls": 30685,
+      "evaluated": 30685,
+      "not_applicable": 0,
+      "fired": 30685,
+      "not_fired": 0,
+      "proof": 30685,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 30685,
+      "verification": {
+        "level": "作者公开教材与分层校勘",
+        "source": "https://www.transtar-csft-liang.url.tw/hot_118673.html",
+        "limit": "逐步证据；日、时各自产生化象。同星会合只采用可明确核对的来源。"
+      },
+      "activation_layers": [
+        "流日",
+        "流时"
+      ],
+      "hourly_applicable": true,
+      "integrated_subrules": [],
+      "layers_observed": [
+        "日时"
+      ],
+      "role": "integrated_rule",
+      "test_categories": {
+        "positive": "test_workbench_06.py::test_independent_hourly_chain_activation",
+        "negative": "test_workbench_06.py::test_transfer_premises"
+      },
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T105",
+      "name": "每日规则 D17 流日追禄（同星口径可配置）",
+      "school": "engine",
+      "status": "implemented",
+      "module": "daily.Static.evaluate",
+      "source": "第五轮集成进统一执行链",
+      "track_id": "D17",
+      "test_ref": "test_fullscan.py::test_rules_have_proof_and_conditions",
+      "calls": 30685,
+      "evaluated": 30685,
+      "not_applicable": 0,
+      "fired": 3091,
+      "not_fired": 27594,
+      "proof": 3091,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 3091,
+      "verification": {
+        "level": "作者公开教材与分层校勘",
+        "source": "https://www.transtar-csft-liang.url.tw/hot_118673.html",
+        "limit": "逐步证据；日、时各自产生化象。同星会合只采用可明确核对的来源。"
+      },
+      "activation_layers": [
+        "流日",
+        "流时"
+      ],
+      "hourly_applicable": true,
+      "integrated_subrules": [],
+      "layers_observed": [
+        "日时"
+      ],
+      "role": "integrated_rule",
+      "test_categories": {
+        "positive": "test_workbench_06.py::test_independent_hourly_chain_activation",
+        "negative": "test_workbench_06.py::test_transfer_premises"
+      },
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T106",
+      "name": "每日规则 D18 向心自化（流日落宫）",
+      "school": "engine",
+      "status": "implemented",
+      "module": "daily.Static.evaluate",
+      "source": "第五轮集成进统一执行链",
+      "track_id": "D18",
+      "test_ref": "test_fullscan.py::test_rules_have_proof_and_conditions",
+      "calls": 30685,
+      "evaluated": 30684,
+      "not_applicable": 1,
+      "fired": 27748,
+      "not_fired": 2936,
+      "proof": 27748,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 27748,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "第五轮集成进统一执行链",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "activation_layers": [
+        "流日",
+        "流时"
+      ],
+      "hourly_applicable": true,
+      "integrated_subrules": [],
+      "layers_observed": [
+        "日时"
+      ],
+      "role": "integrated_rule",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T107",
+      "name": "每日规则 D19 同宫双象结构（流日层）",
+      "school": "engine",
+      "status": "implemented",
+      "module": "daily.Static.evaluate",
+      "source": "第五轮集成进统一执行链",
+      "track_id": "D19",
+      "test_ref": "test_fullscan.py::test_rules_have_proof_and_conditions",
+      "calls": 30685,
+      "evaluated": 30684,
+      "not_applicable": 1,
+      "fired": 30684,
+      "not_fired": 0,
+      "proof": 30684,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 30684,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "第五轮集成进统一执行链",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "activation_layers": [
+        "流日"
+      ],
+      "hourly_applicable": false,
+      "integrated_subrules": [],
+      "layers_observed": [
+        "日",
+        "日时"
+      ],
+      "role": "integrated_rule",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T108",
+      "name": "主题透镜：选题立太极、中太极与体用宫归类",
+      "school": "engine",
+      "status": "implemented",
+      "module": "topics.resolve_topic",
+      "source": "qintian 02-taiji；verified-supplements §四；梁 hot_195757",
+      "track_id": "TOPIC",
+      "test_ref": "test_topic_lens.py::test_resolve_wealth_taiji_and_body_use",
+      "calls": 15,
+      "evaluated": 0,
+      "not_applicable": 0,
+      "fired": 0,
+      "not_fired": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "qintian 02-taiji；verified-supplements §四；梁 hot_195757",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "主题选题"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T109",
+      "name": "主题约束多路径推理：独立来源/去重/对宫/反向聚合/续转终止",
+      "school": "liang",
+      "status": "implemented",
+      "module": "topic_reason.TopicReasoner",
+      "source": "梁若瑜 hot_195757（十二字訣/串连四型/忌出/停止条件）",
+      "track_id": "TOPIC_PATH",
+      "test_ref": "test_topic_reason.py::test_relevant_hops_dedup_and_in_domain",
+      "calls": 14,
+      "evaluated": 0,
+      "not_applicable": 0,
+      "fired": 0,
+      "not_fired": 0,
+      "proof": 14,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "梁若瑜 hot_195757（十二字訣/串连四型/忌出/停止条件）",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "主题:career",
+        "主题:children",
+        "主题:elders",
+        "主题:friends",
+        "主题:health",
+        "主题:home",
+        "主题:marriage",
+        "主题:self",
+        "主题:siblings",
+        "主题:spirit",
+        "主题:travel",
+        "主题:wealth"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T110",
+      "name": "符号核：类型化证据超边、兼容组合、反证与正反证明",
+      "school": "engine",
+      "status": "implemented",
+      "module": "kernel.KernelBuilder",
+      "source": "梁 hot_195757；qintian 09-dual-symbol；流派隔离 config.permits",
+      "track_id": "KERNEL",
+      "test_ref": "test_kernel.py::test_positive_proofs_carry_premises_paths_sources",
+      "calls": 14,
+      "evaluated": 0,
+      "not_applicable": 0,
+      "fired": 0,
+      "not_fired": 0,
+      "proof": 14,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "梁 hot_195757；qintian 09-dual-symbol；流派隔离 config.permits",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "主题:career",
+        "主题:children",
+        "主题:elders",
+        "主题:friends",
+        "主题:health",
+        "主题:home",
+        "主题:marriage",
+        "主题:self",
+        "主题:siblings",
+        "主题:spirit",
+        "主题:travel",
+        "主题:wealth"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T111",
+      "name": "时序家族分类与主题定向时间线（前向/后向）",
+      "school": "engine",
+      "status": "implemented",
+      "module": "temporal/horizon.topic_timeline",
+      "source": "既有 D06/D12 教材；本任务家族分类（不新增未证因果）",
+      "track_id": "TOPIC_TIME",
+      "test_ref": "test_topic_temporal.py::test_topic_timeline_forward_and_backward",
+      "calls": 2,
+      "evaluated": 0,
+      "not_applicable": 0,
+      "fired": 0,
+      "not_fired": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "既有 D06/D12 教材；本任务家族分类（不新增未证因果）",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "主题区间查询"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T112",
+      "name": "主题引擎：本命不变量缓存与时序事实增量激活",
+      "school": "engine",
+      "status": "implemented",
+      "module": "topic_engine.TopicEngine",
+      "source": "本命透镜/多路径/符号核按主题缓存；当期信号只做主题域激活匹配，不重算本命图",
+      "track_id": "TOPIC_ENGINE",
+      "test_ref": "test_workbench_09.py::test_topic_record_activation_and_persistent_conditions",
+      "calls": 1,
+      "evaluated": 0,
+      "not_applicable": 0,
+      "fired": 0,
+      "not_fired": 0,
+      "proof": 1,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "本命透镜/多路径/符号核按主题缓存；当期信号只做主题域激活匹配，不重算本命图",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "主题:wealth"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T113",
+      "name": "主题区间查询：分页、时辰锚点与精确区间约束",
+      "school": "engine",
+      "status": "implemented",
+      "module": "horizon.Horizon.topic_query",
+      "source": "SQLite 位掩码索引；offset/limit 分页；索引命中标注为主题激活，不等同完整时序推断",
+      "track_id": "TOPIC_QUERY",
+      "test_ref": "test_workbench_09.py::test_topic_query_pagination_and_range_constraints",
+      "calls": 2,
+      "evaluated": 0,
+      "not_applicable": 0,
+      "fired": 0,
+      "not_fired": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "SQLite 位掩码索引；offset/limit 分页；索引命中标注为主题激活，不等同完整时序推断",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "主题分页/时辰锚点查询"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "T114",
+      "name": "主题能力接入 API / CLI / Web 入口",
+      "school": "engine",
+      "status": "implemented",
+      "module": "api.Workbench.handle / cli / web/app.js",
+      "source": "/workbench/topics、/workbench/topic、/workbench/topic_query；CLI topics/topic；Web 主题面板",
+      "track_id": "TOPIC_ENTRY",
+      "test_ref": "test_workbench_09.py::test_workbench_api_topic_routes",
+      "calls": 1,
+      "evaluated": 1,
+      "not_applicable": 0,
+      "fired": 1,
+      "not_fired": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "/workbench/topics、/workbench/topic、/workbench/topic_query；CLI topics/topic；Web 主题面板",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "工作台主题清单"
+      ],
+      "role": "observed_operator",
+      "test_categories": {},
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "C01",
+      "name": "同位双忌",
+      "status": "implemented",
+      "module": "compose.evaluate",
+      "source": "04 §1 同位忌",
+      "requires": [
+        "D02"
+      ],
+      "track_id": "C01",
+      "calls": 30685,
+      "evaluated": 6225,
+      "not_applicable": 24460,
+      "fired": 6207,
+      "not_fired": 18,
+      "proof": 6207,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "04 §1 同位忌",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "activation_layers": [
+        "流日",
+        "流时"
+      ],
+      "hourly_applicable": true,
+      "integrated_subrules": [],
+      "layers_observed": [
+        "组合"
+      ],
+      "role": "integrated_rule",
+      "test_categories": {},
+      "test_collected": false,
+      "test_in_release": false
+    },
+    {
+      "id": "C02",
+      "name": "同星禄忌交会",
+      "status": "implemented",
+      "module": "compose.evaluate",
+      "source": "07 §8；D15",
+      "requires": [
+        "D15"
+      ],
+      "track_id": "C02",
+      "calls": 30685,
+      "evaluated": 30684,
+      "not_applicable": 1,
+      "fired": 30684,
+      "not_fired": 0,
+      "proof": 30684,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "07 §8；D15",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "activation_layers": [
+        "流月",
+        "流日",
+        "流时"
+      ],
+      "hourly_applicable": true,
+      "integrated_subrules": [],
+      "layers_observed": [
+        "组合"
+      ],
+      "role": "integrated_rule",
+      "test_categories": {},
+      "test_collected": false,
+      "test_in_release": false
+    },
+    {
+      "id": "C03",
+      "name": "反弓时位",
+      "status": "implemented",
+      "module": "compose.evaluate",
+      "source": "理则四；09 §5",
+      "requires": [
+        "D11",
+        "D06"
+      ],
+      "track_id": "C03",
+      "calls": 30685,
+      "evaluated": 12525,
+      "not_applicable": 18160,
+      "fired": 1477,
+      "not_fired": 11048,
+      "proof": 1477,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "理则四；09 §5",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "activation_layers": [
+        "流年"
+      ],
+      "hourly_applicable": false,
+      "integrated_subrules": [],
+      "layers_observed": [
+        "组合"
+      ],
+      "role": "integrated_rule",
+      "test_categories": {},
+      "test_collected": false,
+      "test_in_release": false
+    },
+    {
+      "id": "C04",
+      "name": "应期收窄链",
+      "status": "implemented",
+      "module": "compose.evaluate",
+      "source": "09 §5 第 5 条",
+      "requires": [
+        "D06"
+      ],
+      "track_id": "C04",
+      "calls": 30685,
+      "evaluated": 19719,
+      "not_applicable": 10966,
+      "fired": 1530,
+      "not_fired": 18189,
+      "proof": 1530,
+      "composite": 131,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "09 §5 第 5 条",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "activation_layers": [
+        "流月"
+      ],
+      "hourly_applicable": false,
+      "integrated_subrules": [],
+      "layers_observed": [
+        "组合"
+      ],
+      "role": "integrated_rule",
+      "test_categories": {},
+      "test_collected": false,
+      "test_in_release": false
+    },
+    {
+      "id": "C05",
+      "name": "回归太极",
+      "status": "implemented",
+      "module": "compose.evaluate",
+      "source": "梁若瑜 hot_161865",
+      "requires": [
+        "D06"
+      ],
+      "track_id": "C05",
+      "calls": 30685,
+      "evaluated": 19719,
+      "not_applicable": 10966,
+      "fired": 19719,
+      "not_fired": 0,
+      "proof": 19719,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "梁若瑜 hot_161865",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "activation_layers": [
+        "流年"
+      ],
+      "hourly_applicable": false,
+      "integrated_subrules": [],
+      "layers_observed": [
+        "组合"
+      ],
+      "role": "integrated_rule",
+      "test_categories": {},
+      "test_collected": false,
+      "test_in_release": false
+    },
+    {
+      "id": "C06",
+      "name": "冲忌与生年禄科",
+      "status": "blocked",
+      "module": "compose.evaluate",
+      "source": "06 棋谱救应条；结构部分",
+      "requires": [
+        "D05"
+      ],
+      "track_id": "C06",
+      "calls": 30685,
+      "evaluated": 0,
+      "not_applicable": 30685,
+      "fired": 0,
+      "not_fired": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "06 棋谱救应条；结构部分",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "activation_layers": [],
+      "hourly_applicable": false,
+      "integrated_subrules": [],
+      "layers_observed": [
+        "组合"
+      ],
+      "role": "integrated_rule",
+      "test_categories": {},
+      "test_collected": false,
+      "test_in_release": false
+    },
+    {
+      "id": "C07",
+      "name": "三层同星引动",
+      "status": "implemented",
+      "module": "compose.evaluate",
+      "source": "01 §4 三层同星共振",
+      "requires": [
+        "D03"
+      ],
+      "track_id": "C07",
+      "calls": 30685,
+      "evaluated": 20919,
+      "not_applicable": 9766,
+      "fired": 2686,
+      "not_fired": 18233,
+      "proof": 2686,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "01 §4 三层同星共振",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "activation_layers": [
+        "生年",
+        "大限",
+        "流年",
+        "流月",
+        "流日",
+        "流时"
+      ],
+      "hourly_applicable": true,
+      "integrated_subrules": [],
+      "layers_observed": [
+        "组合"
+      ],
+      "role": "integrated_rule",
+      "test_categories": {},
+      "test_collected": false,
+      "test_in_release": false
+    },
+    {
+      "id": "C08",
+      "name": "背景忌与流日同宫",
+      "status": "implemented",
+      "module": "compose.evaluate",
+      "source": "04 §1 背景与当日引动",
+      "requires": [
+        "D02",
+        "D04"
+      ],
+      "track_id": "C08",
+      "calls": 30685,
+      "evaluated": 1307,
+      "not_applicable": 29378,
+      "fired": 0,
+      "not_fired": 1307,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "04 §1 背景与当日引动",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "activation_layers": [
+        "流日"
+      ],
+      "hourly_applicable": false,
+      "integrated_subrules": [],
+      "layers_observed": [
+        "组合"
+      ],
+      "role": "integrated_rule",
+      "test_categories": {},
+      "test_collected": false,
+      "test_in_release": false
+    },
+    {
+      "id": "C09",
+      "name": "应期三段俱备",
+      "status": "implemented",
+      "module": "compose.evaluate",
+      "source": "09 §5 第 5 条",
+      "requires": [
+        "D06",
+        "C04"
+      ],
+      "track_id": "C09",
+      "calls": 30685,
+      "evaluated": 1530,
+      "not_applicable": 29155,
+      "fired": 131,
+      "not_fired": 1399,
+      "proof": 131,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "verification": {
+        "level": "原登记引用；本轮未逐式独立校勘",
+        "source": "09 §5 第 5 条",
+        "limit": "只有显示的测试与运行证据计入本轮验收。"
+      },
+      "activation_layers": [
+        "流日"
+      ],
+      "hourly_applicable": false,
+      "integrated_subrules": [],
+      "layers_observed": [
+        "组合"
+      ],
+      "role": "integrated_rule",
+      "test_categories": {},
+      "test_collected": false,
+      "test_in_release": false
+    },
+    {
+      "id": "D20",
+      "name": "共宗双宫参照",
+      "status": "implemented",
+      "module": "advanced.add_verified",
+      "source": "梁若瑜公开原文",
+      "test_ref": "test_advanced_pass.py::test_source_pairings_require_liang_setting",
+      "track_id": "D20",
+      "calls": 1,
+      "evaluated": 1,
+      "not_applicable": 0,
+      "fired": 1,
+      "not_fired": 0,
+      "proof": 1,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 1,
+      "verification": {
+        "level": "梁若瑜公开原文",
+        "source": "https://www.transtar-csft-liang.url.tw/hot_155392-cn.html",
+        "limit": "从落宫提示另一宫的解释角度，不增加一次化象。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "日时"
+      ],
+      "role": "integrated_rule",
+      "test_categories": {
+        "positive": "test_advanced_pass.py::test_source_pairings_require_liang_setting",
+        "negative": "test_advanced_pass.py::test_source_pairings_require_liang_setting"
+      },
+      "test_collected": true,
+      "test_in_release": true
+    },
+    {
+      "id": "D21",
+      "name": "生年科与来因宫双条件",
+      "status": "implemented",
+      "module": "advanced.recognition_premises",
+      "source": "许铨仁公开讲课整理",
+      "test_ref": "test_advanced_pass.py::test_both_recognition_conditions",
+      "track_id": "D21",
+      "calls": 30685,
+      "evaluated": 1,
+      "not_applicable": 30684,
+      "fired": 1,
+      "not_fired": 0,
+      "proof": 1,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 1,
+      "verification": {
+        "level": "许铨仁讲课公开整理",
+        "source": "https://www.ziweicn.com/yiyuxinshu/baijiazatan/4152.html",
+        "limit": "原书双条件在本命检验；同宫日时触发只是索引，不推算应期。"
+      },
+      "integrated_subrules": [],
+      "layers_observed": [
+        "本命／日时"
+      ],
+      "role": "integrated_rule",
+      "test_categories": {
+        "positive": "test_advanced_pass.py::test_both_recognition_conditions",
+        "negative": "test_advanced_pass.py::test_both_recognition_conditions"
+      },
+      "test_collected": true,
+      "test_in_release": true
+    }
+  ],
+  "raw_counters": {
+    "T001": {
+      "calls": 10,
+      "evaluated": 10,
+      "fired": 10,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "本命"
+      ],
+      "batch": 10
+    },
+    "T002": {
+      "calls": 10,
+      "evaluated": 10,
+      "fired": 10,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "本命"
+      ],
+      "batch": 10
+    },
+    "T003": {
+      "calls": 10,
+      "evaluated": 10,
+      "fired": 10,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "本命"
+      ],
+      "batch": 10
+    },
+    "T004": {
+      "calls": 10,
+      "evaluated": 10,
+      "fired": 10,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "本命"
+      ],
+      "batch": 10
+    },
+    "T009": {
+      "calls": 10,
+      "evaluated": 10,
+      "fired": 10,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "本命"
+      ],
+      "batch": 10
+    },
+    "T005": {
+      "calls": 10,
+      "evaluated": 10,
+      "fired": 10,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "本命"
+      ],
+      "batch": 10
+    },
+    "T008": {
+      "calls": 10,
+      "evaluated": 10,
+      "fired": 10,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "亮度表"
+      ],
+      "batch": 10
+    },
+    "T006": {
+      "calls": 10,
+      "evaluated": 10,
+      "fired": 10,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "本命"
+      ],
+      "batch": 10
+    },
+    "T007": {
+      "calls": 10,
+      "evaluated": 10,
+      "fired": 10,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "本命"
+      ],
+      "batch": 10
+    },
+    "T073": {
+      "calls": 10,
+      "evaluated": 10,
+      "fired": 10,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "杂曜"
+      ],
+      "batch": 10
+    },
+    "T010": {
+      "calls": 10,
+      "evaluated": 10,
+      "fired": 10,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "本命"
+      ],
+      "batch": 10
+    },
+    "T011": {
+      "calls": 10,
+      "evaluated": 10,
+      "fired": 10,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "本命"
+      ],
+      "batch": 10
+    },
+    "T049": {
+      "calls": 10,
+      "evaluated": 10,
+      "fired": 10,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "本命"
+      ],
+      "batch": 10
+    },
+    "T018": {
+      "calls": 23,
+      "evaluated": 23,
+      "fired": 23,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "本命"
+      ],
+      "batch": 23
+    },
+    "T025": {
+      "calls": 1219,
+      "evaluated": 1219,
+      "fired": 1219,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 1219,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "计算"
+      ],
+      "batch": 1219
+    },
+    "T019": {
+      "calls": 8772,
+      "evaluated": 8772,
+      "fired": 8772,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 8772,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "计算"
+      ],
+      "batch": 8772
+    },
+    "T020": {
+      "calls": 3072,
+      "evaluated": 3072,
+      "fired": 3072,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 3072,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "计算"
+      ],
+      "batch": 3072
+    },
+    "T029": {
+      "calls": 22,
+      "evaluated": 22,
+      "fired": 22,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 22,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "计算"
+      ],
+      "batch": 22
+    },
+    "T017": {
+      "calls": 549,
+      "evaluated": 549,
+      "fired": 549,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 549,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "计算"
+      ],
+      "batch": 549
+    },
+    "T026": {
+      "calls": 22,
+      "evaluated": 22,
+      "fired": 22,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 22,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "计算"
+      ],
+      "batch": 22
+    },
+    "T021": {
+      "calls": 264,
+      "evaluated": 264,
+      "fired": 264,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 264,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "计算"
+      ],
+      "batch": 264
+    },
+    "T027": {
+      "calls": 22,
+      "evaluated": 22,
+      "fired": 22,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 22,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "计算"
+      ],
+      "batch": 22
+    },
+    "T076": {
+      "calls": 78,
+      "evaluated": 78,
+      "fired": 78,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 78,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "大限",
+        "本命"
+      ],
+      "batch": 78
+    },
+    "T037": {
+      "calls": 78,
+      "evaluated": 78,
+      "fired": 3,
+      "not_fired": 75,
+      "not_applicable": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "大限"
+      ],
+      "batch": 78
+    },
+    "T038": {
+      "calls": 78,
+      "evaluated": 78,
+      "fired": 78,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "大限"
+      ],
+      "batch": 78
+    },
+    "T039": {
+      "calls": 78,
+      "evaluated": 78,
+      "fired": 0,
+      "not_fired": 78,
+      "not_applicable": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "大限"
+      ],
+      "batch": 78
+    },
+    "T040": {
+      "calls": 78,
+      "evaluated": 56,
+      "fired": 3,
+      "not_fired": 53,
+      "not_applicable": 22,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "大限"
+      ],
+      "batch": 78
+    },
+    "T051": {
+      "calls": 167,
+      "evaluated": 167,
+      "fired": 0,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "六亲宫分类"
+      ],
+      "batch": 167
+    },
+    "T041": {
+      "calls": 78,
+      "evaluated": 78,
+      "fired": 62,
+      "not_fired": 16,
+      "not_applicable": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "大限"
+      ],
+      "batch": 78
+    },
+    "T042": {
+      "calls": 78,
+      "evaluated": 78,
+      "fired": 78,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "大限"
+      ],
+      "batch": 78
+    },
+    "T043": {
+      "calls": 78,
+      "evaluated": 78,
+      "fired": 0,
+      "not_fired": 78,
+      "not_applicable": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "大限"
+      ],
+      "batch": 78
+    },
+    "T044": {
+      "calls": 78,
+      "evaluated": 78,
+      "fired": 0,
+      "not_fired": 78,
+      "not_applicable": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "大限"
+      ],
+      "batch": 78
+    },
+    "T045": {
+      "calls": 78,
+      "evaluated": 78,
+      "fired": 3,
+      "not_fired": 75,
+      "not_applicable": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "大限"
+      ],
+      "batch": 78
+    },
+    "T046": {
+      "calls": 156,
+      "evaluated": 156,
+      "fired": 62,
+      "not_fired": 94,
+      "not_applicable": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "大限"
+      ],
+      "batch": 156
+    },
+    "T047": {
+      "calls": 78,
+      "evaluated": 56,
+      "fired": 0,
+      "not_fired": 56,
+      "not_applicable": 22,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "大限"
+      ],
+      "batch": 78
+    },
+    "T048": {
+      "calls": 78,
+      "evaluated": 56,
+      "fired": 55,
+      "not_fired": 1,
+      "not_applicable": 22,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "大限"
+      ],
+      "batch": 78
+    },
+    "T030": {
+      "calls": 78,
+      "evaluated": 78,
+      "fired": 78,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 78,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "计算"
+      ],
+      "batch": 78
+    },
+    "T031": {
+      "calls": 78,
+      "evaluated": 78,
+      "fired": 62,
+      "not_fired": 16,
+      "not_applicable": 0,
+      "proof": 62,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "本命十一宫"
+      ],
+      "batch": 78
+    },
+    "T028": {
+      "calls": 78,
+      "evaluated": 78,
+      "fired": 78,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 78,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "计算"
+      ],
+      "batch": 78
+    },
+    "T054": {
+      "calls": 78,
+      "evaluated": 78,
+      "fired": 78,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 78,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "计算"
+      ],
+      "batch": 78
+    },
+    "T059": {
+      "calls": 803,
+      "evaluated": 803,
+      "fired": 803,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 803,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "计算"
+      ],
+      "batch": 803
+    },
+    "T052": {
+      "calls": 78,
+      "evaluated": 78,
+      "fired": 78,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 78,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "计算"
+      ],
+      "batch": 78
+    },
+    "T058": {
+      "calls": 30707,
+      "evaluated": 30707,
+      "fired": 30707,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 30707,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "本命"
+      ],
+      "batch": 30707
+    },
+    "T022": {
+      "calls": 47,
+      "evaluated": 47,
+      "fired": 47,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 47,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "飞化图遍历"
+      ],
+      "batch": 47
+    },
+    "T023": {
+      "calls": 47,
+      "evaluated": 47,
+      "fired": 47,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 47,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "飞化图遍历"
+      ],
+      "batch": 47
+    },
+    "T024": {
+      "calls": 47,
+      "evaluated": 47,
+      "fired": 47,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 47,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "飞化图遍历"
+      ],
+      "batch": 47
+    },
+    "T015": {
+      "calls": 124,
+      "evaluated": 124,
+      "fired": 124,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "流曜"
+      ],
+      "batch": 124
+    },
+    "T016": {
+      "calls": 124,
+      "evaluated": 124,
+      "fired": 124,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "流曜"
+      ],
+      "batch": 124
+    },
+    "T012": {
+      "calls": 29401,
+      "evaluated": 29401,
+      "fired": 29401,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "流月"
+      ],
+      "batch": 29401
+    },
+    "T080": {
+      "calls": 29401,
+      "evaluated": 29401,
+      "fired": 29401,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "流月定位/doujun",
+        "流月定位/liang",
+        "流月定位/zhixing"
+      ],
+      "batch": 29401
+    },
+    "T013": {
+      "calls": 29401,
+      "evaluated": 29401,
+      "fired": 29401,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "流层四化"
+      ],
+      "batch": 29401
+    },
+    "T081": {
+      "calls": 806,
+      "evaluated": 806,
+      "fired": 806,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "流曜"
+      ],
+      "batch": 806
+    },
+    "T014": {
+      "calls": 29401,
+      "evaluated": 29401,
+      "fired": 29401,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "流日"
+      ],
+      "batch": 29401
+    },
+    "T075": {
+      "calls": 29401,
+      "evaluated": 29401,
+      "fired": 29401,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "小限"
+      ],
+      "batch": 29401
+    },
+    "D01": {
+      "calls": 30685,
+      "evaluated": 30684,
+      "fired": 26613,
+      "not_fired": 4071,
+      "not_applicable": 1,
+      "proof": 26613,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 26613,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "日",
+        "日时"
+      ],
+      "batch": 30685
+    },
+    "T036": {
+      "calls": 30684,
+      "evaluated": 30684,
+      "fired": 30684,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 30684,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "日时"
+      ],
+      "batch": 30684
+    },
+    "D08": {
+      "calls": 30685,
+      "evaluated": 30684,
+      "fired": 30684,
+      "not_fired": 0,
+      "not_applicable": 1,
+      "proof": 30684,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 30684,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "日时"
+      ],
+      "batch": 30685
+    },
+    "T035": {
+      "calls": 30684,
+      "evaluated": 30684,
+      "fired": 30684,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 30684,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "日时"
+      ],
+      "batch": 30684
+    },
+    "D09": {
+      "calls": 30685,
+      "evaluated": 30684,
+      "fired": 30684,
+      "not_fired": 0,
+      "not_applicable": 1,
+      "proof": 30684,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 30684,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "日时"
+      ],
+      "batch": 30685
+    },
+    "T033": {
+      "calls": 30684,
+      "evaluated": 30684,
+      "fired": 360,
+      "not_fired": 30324,
+      "not_applicable": 0,
+      "proof": 360,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "动态元太极"
+      ],
+      "batch": 30684
+    },
+    "D12": {
+      "calls": 30685,
+      "evaluated": 30685,
+      "fired": 8884,
+      "not_fired": 21801,
+      "not_applicable": 0,
+      "proof": 8884,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 8884,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "日",
+        "日时"
+      ],
+      "batch": 30685
+    },
+    "D13": {
+      "calls": 30685,
+      "evaluated": 30685,
+      "fired": 15259,
+      "not_fired": 15426,
+      "not_applicable": 0,
+      "proof": 15259,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 15259,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "日",
+        "日时"
+      ],
+      "batch": 30685
+    },
+    "D14": {
+      "calls": 30685,
+      "evaluated": 30685,
+      "fired": 30685,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 30685,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 30685,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "日时"
+      ],
+      "batch": 30685
+    },
+    "T062": {
+      "calls": 30686,
+      "evaluated": 30686,
+      "fired": 3091,
+      "not_fired": 27595,
+      "not_applicable": 0,
+      "proof": 3091,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "有条件二度转忌",
+        "禄会同星权"
+      ],
+      "batch": 30686
+    },
+    "D16": {
+      "calls": 30685,
+      "evaluated": 30685,
+      "fired": 30685,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 30685,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 30685,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "日时"
+      ],
+      "batch": 30685
+    },
+    "D15": {
+      "calls": 30685,
+      "evaluated": 30684,
+      "fired": 30684,
+      "not_fired": 0,
+      "not_applicable": 1,
+      "proof": 30684,
+      "composite": 30684,
+      "temporal": 0,
+      "narrative": 30684,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "日时",
+        "月日时"
+      ],
+      "batch": 30685
+    },
+    "D18": {
+      "calls": 30685,
+      "evaluated": 30684,
+      "fired": 27748,
+      "not_fired": 2936,
+      "not_applicable": 1,
+      "proof": 27748,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 27748,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "日时"
+      ],
+      "batch": 30685
+    },
+    "D19": {
+      "calls": 30685,
+      "evaluated": 30684,
+      "fired": 30684,
+      "not_fired": 0,
+      "not_applicable": 1,
+      "proof": 30684,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 30684,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "日",
+        "日时"
+      ],
+      "batch": 30685
+    },
+    "D21": {
+      "calls": 30685,
+      "evaluated": 1,
+      "fired": 1,
+      "not_fired": 0,
+      "not_applicable": 30684,
+      "proof": 1,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 1,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "本命／日时"
+      ],
+      "batch": 30685
+    },
+    "D02": {
+      "calls": 30685,
+      "evaluated": 30684,
+      "fired": 6225,
+      "not_fired": 24459,
+      "not_applicable": 1,
+      "proof": 6225,
+      "composite": 6207,
+      "temporal": 0,
+      "narrative": 6225,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "日",
+        "日时"
+      ],
+      "batch": 30685
+    },
+    "D04": {
+      "calls": 30685,
+      "evaluated": 30684,
+      "fired": 11395,
+      "not_fired": 19289,
+      "not_applicable": 1,
+      "proof": 11395,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 11395,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "日",
+        "日时"
+      ],
+      "batch": 30685
+    },
+    "D05": {
+      "calls": 30685,
+      "evaluated": 30684,
+      "fired": 8457,
+      "not_fired": 22227,
+      "not_applicable": 1,
+      "proof": 8457,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 8457,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "层",
+        "日时"
+      ],
+      "batch": 30685
+    },
+    "D06": {
+      "calls": 30685,
+      "evaluated": 28984,
+      "fired": 19719,
+      "not_fired": 9265,
+      "not_applicable": 1701,
+      "proof": 19719,
+      "composite": 22857,
+      "temporal": 13,
+      "narrative": 19719,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "年",
+        "日时",
+        "跨期"
+      ],
+      "batch": 30685
+    },
+    "D07": {
+      "calls": 30685,
+      "evaluated": 30684,
+      "fired": 5753,
+      "not_fired": 24931,
+      "not_applicable": 1,
+      "proof": 5753,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 5753,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "日",
+        "日时"
+      ],
+      "batch": 30685
+    },
+    "D10": {
+      "calls": 30685,
+      "evaluated": 30684,
+      "fired": 360,
+      "not_fired": 30324,
+      "not_applicable": 1,
+      "proof": 360,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 360,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "层",
+        "日时"
+      ],
+      "batch": 30685
+    },
+    "D11": {
+      "calls": 30685,
+      "evaluated": 28984,
+      "fired": 18340,
+      "not_fired": 10644,
+      "not_applicable": 1701,
+      "proof": 18340,
+      "composite": 1477,
+      "temporal": 0,
+      "narrative": 18340,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "大限",
+        "日时"
+      ],
+      "batch": 30685
+    },
+    "D03": {
+      "calls": 30685,
+      "evaluated": 30685,
+      "fired": 20919,
+      "not_fired": 9766,
+      "not_applicable": 0,
+      "proof": 20919,
+      "composite": 2686,
+      "temporal": 0,
+      "narrative": 20919,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "日",
+        "日时"
+      ],
+      "batch": 30685
+    },
+    "D17": {
+      "calls": 30685,
+      "evaluated": 30685,
+      "fired": 3091,
+      "not_fired": 27594,
+      "not_applicable": 0,
+      "proof": 3091,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 3091,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "日时"
+      ],
+      "batch": 30685
+    },
+    "C01": {
+      "calls": 30685,
+      "evaluated": 6225,
+      "fired": 6207,
+      "not_fired": 18,
+      "not_applicable": 24460,
+      "proof": 6207,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "组合"
+      ],
+      "batch": 30685
+    },
+    "C02": {
+      "calls": 30685,
+      "evaluated": 30684,
+      "fired": 30684,
+      "not_fired": 0,
+      "not_applicable": 1,
+      "proof": 30684,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "组合"
+      ],
+      "batch": 30685
+    },
+    "C03": {
+      "calls": 30685,
+      "evaluated": 12525,
+      "fired": 1477,
+      "not_fired": 11048,
+      "not_applicable": 18160,
+      "proof": 1477,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "组合"
+      ],
+      "batch": 30685
+    },
+    "C04": {
+      "calls": 30685,
+      "evaluated": 19719,
+      "fired": 1530,
+      "not_fired": 18189,
+      "not_applicable": 10966,
+      "proof": 1530,
+      "composite": 131,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "组合"
+      ],
+      "batch": 30685
+    },
+    "C05": {
+      "calls": 30685,
+      "evaluated": 19719,
+      "fired": 19719,
+      "not_fired": 0,
+      "not_applicable": 10966,
+      "proof": 19719,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "组合"
+      ],
+      "batch": 30685
+    },
+    "C06": {
+      "calls": 30685,
+      "evaluated": 0,
+      "fired": 0,
+      "not_fired": 0,
+      "not_applicable": 30685,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "组合"
+      ],
+      "batch": 30685
+    },
+    "C07": {
+      "calls": 30685,
+      "evaluated": 20919,
+      "fired": 2686,
+      "not_fired": 18233,
+      "not_applicable": 9766,
+      "proof": 2686,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "组合"
+      ],
+      "batch": 30685
+    },
+    "C08": {
+      "calls": 30685,
+      "evaluated": 1307,
+      "fired": 0,
+      "not_fired": 1307,
+      "not_applicable": 29378,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "组合"
+      ],
+      "batch": 30685
+    },
+    "C09": {
+      "calls": 30685,
+      "evaluated": 1530,
+      "fired": 131,
+      "not_fired": 1399,
+      "not_applicable": 29155,
+      "proof": 131,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "组合"
+      ],
+      "batch": 30685
+    },
+    "T099": {
+      "calls": 30685,
+      "evaluated": 30685,
+      "fired": 30684,
+      "not_fired": 1,
+      "not_applicable": 0,
+      "proof": 30684,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "组合"
+      ],
+      "batch": 30685
+    },
+    "T034": {
+      "calls": 30685,
+      "evaluated": 30685,
+      "fired": 30685,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 30685,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "计算"
+      ],
+      "batch": 30685
+    },
+    "T064": {
+      "calls": 30685,
+      "evaluated": 30685,
+      "fired": 30685,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 30685,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "时序"
+      ],
+      "batch": 30685
+    },
+    "T053": {
+      "calls": 855,
+      "evaluated": 855,
+      "fired": 855,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 855,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "本命"
+      ],
+      "batch": 855
+    },
+    "T100": {
+      "calls": 30685,
+      "evaluated": 30685,
+      "fired": 30685,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 30685,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "解释"
+      ],
+      "batch": 30685
+    },
+    "T065": {
+      "calls": 30685,
+      "evaluated": 30685,
+      "fired": 30685,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 30685,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "解释"
+      ],
+      "batch": 30685
+    },
+    "T074": {
+      "calls": 56,
+      "evaluated": 56,
+      "fired": 56,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "大限流曜"
+      ],
+      "batch": 56
+    },
+    "T050": {
+      "calls": 56,
+      "evaluated": 56,
+      "fired": 56,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 56,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "计算"
+      ],
+      "batch": 56
+    },
+    "T032": {
+      "calls": 25,
+      "evaluated": 25,
+      "fired": 25,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 25,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "大限"
+      ],
+      "batch": 25
+    },
+    "T070": {
+      "calls": 5,
+      "evaluated": 5,
+      "fired": 5,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "zi23"
+      ],
+      "batch": 5
+    },
+    "T068": {
+      "calls": 5,
+      "evaluated": 5,
+      "fired": 0,
+      "not_fired": 5,
+      "not_applicable": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "本命闰月"
+      ],
+      "batch": 5
+    },
+    "T067": {
+      "calls": 1,
+      "evaluated": 1,
+      "fired": 1,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "中州本命"
+      ],
+      "batch": 1
+    },
+    "D20": {
+      "calls": 1,
+      "evaluated": 1,
+      "fired": 1,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 1,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 1,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "日时"
+      ],
+      "batch": 1
+    },
+    "TOPIC": {
+      "calls": 15,
+      "evaluated": 0,
+      "fired": 0,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 15,
+      "scopes": [
+        "主题选题"
+      ],
+      "batch": 0
+    },
+    "TOPIC_PATH": {
+      "calls": 14,
+      "evaluated": 0,
+      "fired": 0,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 14,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 14,
+      "scopes": [
+        "主题:career",
+        "主题:children",
+        "主题:elders",
+        "主题:friends",
+        "主题:health",
+        "主题:home",
+        "主题:marriage",
+        "主题:self",
+        "主题:siblings",
+        "主题:spirit",
+        "主题:travel",
+        "主题:wealth"
+      ],
+      "batch": 14
+    },
+    "KERNEL": {
+      "calls": 14,
+      "evaluated": 0,
+      "fired": 0,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 14,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 14,
+      "scopes": [
+        "主题:career",
+        "主题:children",
+        "主题:elders",
+        "主题:friends",
+        "主题:health",
+        "主题:home",
+        "主题:marriage",
+        "主题:self",
+        "主题:siblings",
+        "主题:spirit",
+        "主题:travel",
+        "主题:wealth"
+      ],
+      "batch": 14
+    },
+    "T078": {
+      "calls": 1,
+      "evaluated": 1,
+      "fired": 1,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 1,
+      "scopes": [
+        "工作台命盘与飞化图"
+      ],
+      "batch": 1
+    },
+    "T072": {
+      "calls": 1,
+      "evaluated": 1,
+      "fired": 1,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 1,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "计算"
+      ],
+      "batch": 1
+    },
+    "T095": {
+      "calls": 2,
+      "evaluated": 2,
+      "fired": 1,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "SQLite日时域"
+      ],
+      "batch": 2
+    },
+    "T056": {
+      "calls": 1,
+      "evaluated": 1,
+      "fired": 0,
+      "not_fired": 1,
+      "not_applicable": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "六七二象P050"
+      ],
+      "batch": 1
+    },
+    "T096": {
+      "calls": 1,
+      "evaluated": 1,
+      "fired": 1,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 1,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 1,
+      "scopes": [
+        "SQLite时间域索引"
+      ],
+      "batch": 1
+    },
+    "TOPIC_TIME": {
+      "calls": 2,
+      "evaluated": 0,
+      "fired": 0,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 2,
+      "scopes": [
+        "主题区间查询"
+      ],
+      "batch": 0
+    },
+    "TOPIC_QUERY": {
+      "calls": 2,
+      "evaluated": 0,
+      "fired": 0,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 2,
+      "scopes": [
+        "主题分页/时辰锚点查询"
+      ],
+      "batch": 0
+    },
+    "TOPIC_ENGINE": {
+      "calls": 1,
+      "evaluated": 0,
+      "fired": 0,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 1,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 1,
+      "scopes": [
+        "主题:wealth"
+      ],
+      "batch": 1
+    },
+    "TOPIC_ENTRY": {
+      "calls": 1,
+      "evaluated": 1,
+      "fired": 1,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 1,
+      "scopes": [
+        "工作台主题清单"
+      ],
+      "batch": 1
+    }
+  },
+  "legacy_targeted_receipts": {
+    "T008": {
+      "calls": 1,
+      "evaluated": 1,
+      "fired": 1,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "亮度表"
+      ],
+      "batch": 0
+    },
+    "T031": {
+      "calls": 1,
+      "evaluated": 1,
+      "fired": 0,
+      "not_fired": 1,
+      "not_applicable": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "本命十一宫"
+      ],
+      "batch": 0
+    },
+    "T033": {
+      "calls": 10,
+      "evaluated": 10,
+      "fired": 1,
+      "not_fired": 9,
+      "not_applicable": 0,
+      "proof": 1,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "动态元太极"
+      ],
+      "batch": 0
+    },
+    "T051": {
+      "calls": 4,
+      "evaluated": 4,
+      "fired": 0,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "六亲宫分类"
+      ],
+      "batch": 0
+    },
+    "T063": {
+      "calls": 1,
+      "evaluated": 1,
+      "fired": 1,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "批量"
+      ],
+      "batch": 0
+    },
+    "T066": {
+      "calls": 1,
+      "evaluated": 1,
+      "fired": 1,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 1,
+      "scopes": [
+        "版本差异"
+      ],
+      "batch": 0
+    },
+    "T067": {
+      "calls": 1,
+      "evaluated": 1,
+      "fired": 1,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "中州本命"
+      ],
+      "batch": 0
+    },
+    "T068": {
+      "calls": 2,
+      "evaluated": 2,
+      "fired": 1,
+      "not_fired": 1,
+      "not_applicable": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "本命闰月"
+      ],
+      "batch": 0
+    },
+    "T069": {
+      "calls": 1,
+      "evaluated": 1,
+      "fired": 1,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "真太阳时"
+      ],
+      "batch": 0
+    },
+    "T070": {
+      "calls": 2,
+      "evaluated": 2,
+      "fired": 1,
+      "not_fired": 1,
+      "not_applicable": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "zi00",
+        "zi23"
+      ],
+      "batch": 0
+    },
+    "T071": {
+      "calls": 1,
+      "evaluated": 1,
+      "fired": 1,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "API"
+      ],
+      "batch": 0
+    },
+    "T073": {
+      "calls": 1,
+      "evaluated": 1,
+      "fired": 1,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "杂曜"
+      ],
+      "batch": 0
+    },
+    "T077": {
+      "calls": 1,
+      "evaluated": 1,
+      "fired": 1,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "索引"
+      ],
+      "batch": 0
+    },
+    "T078": {
+      "calls": 1,
+      "evaluated": 1,
+      "fired": 1,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 1,
+      "scopes": [
+        "工作台命盘与飞化图"
+      ],
+      "batch": 0
+    },
+    "T079": {
+      "external_cases": 388,
+      "mismatches": 0
+    },
+    "T080": {
+      "calls": 3,
+      "evaluated": 3,
+      "fired": 3,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "流月定位/doujun",
+        "流月定位/liang",
+        "流月定位/zhixing"
+      ],
+      "batch": 0
+    },
+    "T095": {
+      "calls": 2,
+      "evaluated": 2,
+      "fired": 1,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "SQLite日时域"
+      ],
+      "batch": 0
+    },
+    "T096": {
+      "calls": 1,
+      "evaluated": 1,
+      "fired": 1,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 1,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 1,
+      "scopes": [
+        "SQLite时间域索引"
+      ],
+      "batch": 0
+    },
+    "T097": {
+      "calls": 1,
+      "evaluated": 1,
+      "fired": 1,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 1,
+      "scopes": [
+        "重排查询"
+      ],
+      "batch": 0
+    },
+    "T098": {
+      "calls": 1,
+      "evaluated": 1,
+      "fired": 1,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 0,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "四化表"
+      ],
+      "batch": 0
+    },
+    "T101": {
+      "calls": 1,
+      "evaluated": 1,
+      "fired": 1,
+      "not_fired": 0,
+      "not_applicable": 0,
+      "proof": 1,
+      "composite": 0,
+      "temporal": 0,
+      "narrative": 0,
+      "background": 0,
+      "query_only": 0,
+      "scopes": [
+        "本命"
+      ],
+      "batch": 0
+    }
+  }
+}

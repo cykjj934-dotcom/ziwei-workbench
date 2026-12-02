@@ -1,0 +1,272 @@
+{
+  "profile": "synthetic",
+  "daily": {
+    "date": "2027-01-01",
+    "slot": "日",
+    "layers": [
+      "大限",
+      "流年",
+      "流月",
+      "流日"
+    ],
+    "rules": [
+      {
+        "id": "D14",
+        "name": "限时追忌",
+        "school": "liang",
+        "scope": "日时",
+        "conditions": [
+          "流日或流时忌落宫续飞一忌，忌可异星"
+        ],
+        "evidence": [
+          "流日忌天同→卯→文曲戌"
+        ],
+        "proof": [
+          {
+            "layer": "流日",
+            "hua": "忌",
+            "star": "天同",
+            "to": "卯",
+            "chain": [
+              {
+                "source": "卯",
+                "stem": "己",
+                "hua": "忌",
+                "star": "文曲",
+                "target": "戌",
+                "self": false,
+                "vis_self": false
+              }
+            ],
+            "termination_code": "first_turn_end",
+            "truncated": false
+          }
+        ],
+        "source": "https://www.transtar-csft-liang.url.tw/hot_cg14919.html"
+      },
+      {
+        "id": "D16",
+        "name": "限时禄转忌",
+        "school": "liang",
+        "scope": "日时",
+        "conditions": [
+          "流日或流时禄落宫，以该宫干转忌"
+        ],
+        "evidence": [
+          "流日禄太阳→巳→文昌辰"
+        ],
+        "proof": [
+          {
+            "layer": "流日",
+            "hua": "禄",
+            "star": "太阳",
+            "to": "巳",
+            "chain": [
+              {
+                "source": "巳",
+                "stem": "辛",
+                "hua": "忌",
+                "star": "文昌",
+                "target": "辰",
+                "self": false,
+                "vis_self": false
+              }
+            ],
+            "termination_code": "first_turn_end",
+            "truncated": false
+          }
+        ],
+        "source": "https://www.transtar-csft-liang.url.tw/hot_118673.html"
+      }
+    ]
+  },
+  "hourly": {
+    "date": "2027-01-01",
+    "slot": "酉",
+    "layers": [
+      "大限",
+      "流年",
+      "流月",
+      "流日",
+      "流时"
+    ],
+    "rules": [
+      {
+        "id": "D14",
+        "name": "限时追忌",
+        "school": "liang",
+        "scope": "日时",
+        "conditions": [
+          "流日或流时忌落宫续飞一忌，忌可异星"
+        ],
+        "evidence": [
+          "流日忌天同→卯→文曲戌",
+          "流时忌太阴→酉→太阴酉"
+        ],
+        "proof": [
+          {
+            "layer": "流日",
+            "hua": "忌",
+            "star": "天同",
+            "to": "卯",
+            "chain": [
+              {
+                "source": "卯",
+                "stem": "己",
+                "hua": "忌",
+                "star": "文曲",
+                "target": "戌",
+                "self": false,
+                "vis_self": false
+              }
+            ],
+            "termination_code": "first_turn_end",
+            "truncated": false
+          },
+          {
+            "layer": "流时",
+            "hua": "忌",
+            "star": "太阴",
+            "to": "酉",
+            "chain": [
+              {
+                "source": "酉",
+                "stem": "乙",
+                "hua": "忌",
+                "star": "太阴",
+                "target": "酉",
+                "self": true,
+                "vis_self": false
+              }
+            ],
+            "termination_code": "self",
+            "truncated": false
+          }
+        ],
+        "source": "https://www.transtar-csft-liang.url.tw/hot_cg14919.html"
+      },
+      {
+        "id": "D16",
+        "name": "限时禄转忌",
+        "school": "liang",
+        "scope": "日时",
+        "conditions": [
+          "流日或流时禄落宫，以该宫干转忌"
+        ],
+        "evidence": [
+          "流日禄太阳→巳→文昌辰",
+          "流时禄天机→未→贪狼戌→廉贞子"
+        ],
+        "proof": [
+          {
+            "layer": "流日",
+            "hua": "禄",
+            "star": "太阳",
+            "to": "巳",
+            "chain": [
+              {
+                "source": "巳",
+                "stem": "辛",
+                "hua": "忌",
+                "star": "文昌",
+                "target": "辰",
+                "self": false,
+                "vis_self": false
+              }
+            ],
+            "termination_code": "first_turn_end",
+            "truncated": false
+          },
+          {
+            "layer": "流时",
+            "hua": "禄",
+            "star": "天机",
+            "to": "未",
+            "chain": [
+              {
+                "source": "未",
+                "stem": "癸",
+                "hua": "忌",
+                "star": "贪狼",
+                "target": "戌",
+                "self": false,
+                "vis_self": false
+              },
+              {
+                "source": "戌",
+                "stem": "丙",
+                "hua": "忌",
+                "star": "廉贞",
+                "target": "子",
+                "self": false,
+                "vis_self": false
+              }
+            ],
+            "termination_code": "second_turn_end",
+            "truncated": false,
+            "second_turn_premises": [
+              {
+                "kind": "命宫直飞",
+                "source": "子",
+                "stem": "戊",
+                "hua": "禄",
+                "star": "贪狼",
+                "target": "戌",
+                "self": false,
+                "vis_self": false
+              }
+            ],
+            "second_turn_source": "https://www.transtar-csft-liang.url.tw/hot_118554.html"
+          }
+        ],
+        "source": "https://www.transtar-csft-liang.url.tw/hot_118673.html"
+      },
+      {
+        "id": "D17",
+        "name": "限时同星追禄",
+        "school": "liang",
+        "scope": "日时",
+        "conditions": [
+          "禄转忌落点有独立来源的同星禄会合"
+        ],
+        "evidence": [
+          "流时禄天机→未→贪狼戌"
+        ],
+        "proof": [
+          {
+            "layer": "流时",
+            "hua": "禄",
+            "star": "天机",
+            "to": "未",
+            "chain": [
+              {
+                "source": "未",
+                "stem": "癸",
+                "hua": "忌",
+                "star": "贪狼",
+                "target": "戌",
+                "self": false,
+                "vis_self": false
+              }
+            ],
+            "co_arrivals": [
+              {
+                "kind": "命宫直飞",
+                "source": "子",
+                "stem": "戊",
+                "hua": "禄",
+                "star": "贪狼",
+                "target": "戌",
+                "self": false,
+                "vis_self": false
+              }
+            ],
+            "truncated": false,
+            "termination_code": "same_star_co_arrival"
+          }
+        ],
+        "source": "https://www.transtar-csft-liang.url.tw/hot_118673.html"
+      }
+    ]
+  }
+}

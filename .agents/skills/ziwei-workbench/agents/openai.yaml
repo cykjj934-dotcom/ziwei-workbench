@@ -1,0 +1,6 @@
+interface:
+  display_name: "紫微飞星工作台 (梁派确定性引擎)"
+  short_description: "调用本地梁派飞星紫微斗数确定性符号引擎执行排盘、飞化串连与六层运限直断"
+  default_prompt: "请调用 ziwei-workbench 的 analyze 工具排盘并按梁派飞星原典直断。"
+policy:
+  allow_implicit_invocation: true

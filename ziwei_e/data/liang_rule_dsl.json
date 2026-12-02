@@ -1,0 +1,5892 @@
+{
+  "dsl_version": "1.0.0",
+  "ruleset_version": "2026.12.02.2",
+  "school_authority": "liang_flying_star",
+  "validation": {
+    "ok": true,
+    "total_rules": 86,
+    "max_stratum": 7,
+    "strata": {
+      "LR-001": 0,
+      "LR-002": 1,
+      "LR-003": 1,
+      "LR-004": 1,
+      "LR-005": 2,
+      "LR-006": 3,
+      "LR-007": 2,
+      "LR-008": 2,
+      "LR-009": 0,
+      "LR-010": 0,
+      "LR-011": 2,
+      "LR-012": 2,
+      "LR-013": 3,
+      "LR-014": 2,
+      "LR-015": 3,
+      "LR-016": 4,
+      "LR-017": 5,
+      "LR-018": 5,
+      "LR-019": 3,
+      "LR-020": 2,
+      "LR-021": 2,
+      "LR-022": 4,
+      "LR-023": 3,
+      "LR-024": 4,
+      "LR-025": 2,
+      "LR-026": 3,
+      "LR-027": 3,
+      "LR-028": 4,
+      "LR-029": 3,
+      "LR-030": 5,
+      "LR-031": 3,
+      "LR-032": 3,
+      "LR-033": 6,
+      "LR-034": 3,
+      "LR-035": 6,
+      "LR-036": 2,
+      "LR-037": 2,
+      "LR-038": 2,
+      "LR-039": 2,
+      "LR-040": 2,
+      "LR-041": 2,
+      "LR-042": 2,
+      "LR-043": 2,
+      "LR-044": 4,
+      "LR-045": 6,
+      "LR-046": 2,
+      "LR-047": 7,
+      "LR-048": 0,
+      "LR-049": 2,
+      "LR-050": 2,
+      "LR-051": 2,
+      "LR-052": 0,
+      "LR-053": 0,
+      "LR-054": 0,
+      "LR-055": 0,
+      "LR-056": 1,
+      "LR-057": 2,
+      "LR-058": 3,
+      "LR-059": 0,
+      "LR-060": 0,
+      "LR-061": 0,
+      "LR-062": 0,
+      "LR-063": 0,
+      "LR-064": 0,
+      "LR-065": 2,
+      "LR-066": 4,
+      "LR-067": 5,
+      "LR-068": 4,
+      "LR-069": 4,
+      "LR-070": 7,
+      "LR-071": 4,
+      "LR-072": 7,
+      "LR-073": 7,
+      "LR-074": 7,
+      "LR-075": 7,
+      "LR-076": 3,
+      "LR-077": 7,
+      "LR-078": 7,
+      "LR-079": 3,
+      "LR-080": 3,
+      "LR-081": 3,
+      "LR-082": 1,
+      "LR-083": 3,
+      "LR-084": 4,
+      "LR-085": 4,
+      "LR-086": 7
+    },
+    "by_status": {
+      "DEPRECATED": 0,
+      "DISPUTED": 1,
+      "PARTIALLY_VERIFIED": 3,
+      "UNSUPPORTED": 5,
+      "VERIFIED": 77
+    }
+  },
+  "rules": [
+    {
+      "rule_id": "LR-001",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-H117577",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_117577-cn.html · 十干四化口诀 & P128纳甲证明",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "fact_equals",
+          "field": "sihua_table_geng_ji",
+          "value": "天同"
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "fact_equals",
+          "field": "sihua_table_geng_ji",
+          "value": "天同"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "CANONICAL_LIANG_STEM_TABLE",
+          "polarity": "structural"
+        }
+      ],
+      "interpretation_template": "采用梁氏纳甲十干四化正表（庚阳武阴同、壬梁紫左武；于梁氏纳甲正表下紫微、破军、天梁永不化忌，天府、天相、七杀不入四化，区别于《全书》卷二壬干天府化科异文）。",
+      "validation_cases": [
+        "LIANG-JI-CHAIN-01",
+        "LIANG-JI-CHAIN-02",
+        "P124"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "十天干四化纳甲正表",
+      "category": "four_transformations",
+      "question_links": [],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-002",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-H117787",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_117787-cn.html · 四化质性与生年定数",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "fact_count_eq",
+          "fact": "birth_sihua",
+          "count": 4
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "fact_count_eq",
+          "fact": "birth_sihua",
+          "count": 4
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-001"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "NATAL_BIRTH_SIHUA_ANCHORED",
+          "polarity": "structural"
+        }
+      ],
+      "interpretation_template": "生年禄权科忌为先天禀生福债之体象（生年禄落何宫皆为我福，生年忌落何宫为先天执著付出之处）。",
+      "validation_cases": [
+        "P59",
+        "P116",
+        "P143"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "生年四化先天体象",
+      "category": "four_transformations",
+      "question_links": [],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-003",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-H117577",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_117577-cn.html · 命宫四化与生年等同牵系一生",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "fact_count_eq",
+          "fact": "ming_flights",
+          "count": 4
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "fact_count_eq",
+          "fact": "ming_flights",
+          "count": 4
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-001"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "MING_SIHUA_ANCHORED",
+          "polarity": "structural"
+        }
+      ],
+      "interpretation_template": "命宫天干飞出之禄权科忌主后天思维与一生行运导向，与生年四化同为全盘核心枢机。",
+      "validation_cases": [
+        "LIANG-JI-CHAIN-01",
+        "P59"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "命宫四化后天导运",
+      "category": "four_transformations",
+      "question_links": [],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-004",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-H117577",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_117577-cn.html · 宫干四化飞入与飞出",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "fact_count_eq",
+          "fact": "palace_flights",
+          "count": 48
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "fact_count_eq",
+          "fact": "palace_flights",
+          "count": 48
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-001"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "DIRECTED_48_FLIGHTS_BUILT",
+          "polarity": "structural"
+        }
+      ],
+      "interpretation_template": "十二宫干各飞禄权科忌共48条有向边（区分四化入宫与化出宫方向，空宫依宫干照常飞化）。",
+      "validation_cases": [
+        "LIANG-JI-CHAIN-01",
+        "LIANG-LU-QUAN-248001"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "十二宫干飞化有向图",
+      "category": "four_transformations",
+      "question_links": [],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-005",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-H212500",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_212500-cn.html · 文集P99 本宫自化出",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "fact_exists",
+          "fact": "self_transformation"
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "fact_exists",
+          "fact": "self_transformation"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-004"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "SELF_TRANSFORMATION_OUT",
+          "polarity": "conditional"
+        }
+      ],
+      "interpretation_template": "{palace}本宫自化{hua}出（{star}）：主出而不藏、不经意流露、变动较快、少执性而易自我消散。",
+      "validation_cases": [
+        "P59",
+        "P96"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "本宫自化出（禄出/权出/科出/忌出）",
+      "category": "four_transformations",
+      "question_links": [
+        "Q07"
+      ],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-006",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-CORPUS-RSS",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hots-cn.xml · 文集P10/P126 多自化破格",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "self_hua_count_gte",
+          "hua_set": [
+            "禄",
+            "忌"
+          ],
+          "min_palaces": 5
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "self_hua_count_gte",
+          "hua_set": [
+            "禄",
+            "忌"
+          ],
+          "min_palaces": 5
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-005"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "EXCESSIVE_SELF_LU_JI_DISPERSION",
+          "polarity": "opposing"
+        }
+      ],
+      "interpretation_template": "全盘见{count}宫自化禄/忌（达5宫以上门槛），属梁氏所称「消因散果」结构，主一生起伏变化大、聚散较快，宜重守成定力。",
+      "validation_cases": [
+        "SYNTH-SELF-5PAL"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "全盘自化禄忌五至六宫消因散果破格",
+      "category": "four_transformations",
+      "question_links": [],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-007",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-H212500",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_212500-cn.html · 文集P99 直接出辨析",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "fact_exists",
+          "fact": "opposite_direct_out"
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "fact_exists",
+          "fact": "opposite_direct_out"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-004"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "OPPOSITE_DIRECT_OUT",
+          "polarity": "structural"
+        }
+      ],
+      "interpretation_template": "{source}化{hua}（{star}）直入对宫{target}：属梁氏「一泻千里、直接了当之出而不藏」，仍具执性（严格区别于钦天门向心自化）。",
+      "validation_cases": [
+        "LIANG-JI-CHAIN-03",
+        "LIANG-JI-CHAIN-04"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "四化入对宫之直接出（直接禄出/直接忌出）",
+      "category": "four_transformations",
+      "question_links": [],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-008",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-H117575",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_117575-cn.html · 斗数一得3 & hot_119411 二",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "fact_exists",
+          "fact": "social_expression_out"
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "fact_exists",
+          "fact": "social_expression_out"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-004"
+      ],
+      "continuation_conditions": [
+        "进入迁移或父母表象宫仅记外显之象，绝不终止后续转忌与追禄/追忌"
+      ],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "SOCIAL_EXPRESSION_OUT_NON_TERMINAL",
+          "polarity": "structural"
+        }
+      ],
+      "interpretation_template": "{source}化{hua}（{star}）入{target}（表象宫之出）：内在状态显露于外在人际与社会舞台；在串连上不作终点、照常转忌。",
+      "validation_cases": [
+        "LIANG-JI-CHAIN-03",
+        "LIANG-JI-CHAIN-04",
+        "LIANG-LU-QUAN-248001"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "四化入迁移与父母表象宫之出（不终止串连）",
+      "category": "four_transformations",
+      "question_links": [
+        "Q03",
+        "R01"
+      ],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-009",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-CORPUS-RSS",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_207209-cn.html · 文集P96 因果不可倒转",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "fact_equals",
+          "field": "allow_ji_to_lu",
+          "value": false
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "fact_equals",
+          "field": "allow_ji_to_lu",
+          "value": false
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "NO_JI_TO_LU_CAUSALITY_INVARIANT",
+          "polarity": "structural"
+        }
+      ],
+      "interpretation_template": "禄为因、忌为果，飞化推导只许禄转忌与忌转忌，严禁倒转因果做「忌转禄」。",
+      "validation_cases": [
+        "P59",
+        "LIANG-JI-CHAIN-01"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "严禁逆转因果之忌转禄",
+      "category": "four_transformations",
+      "question_links": [],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-010",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2C-QINTIAN-SIHUA",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_212500-cn.html · 文集P99 自化出与直接出辨析（本地归档237篇梁氏语料核验）",
+      "source_evidence_type": "CROSS_SCHOOL_BOUNDARY",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "unsupported_branch_notice",
+          "branch": "centrifugal_centripetal_self_hua"
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "unsupported_branch_notice",
+          "branch": "centrifugal_centripetal_self_hua"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "CENTRIFUGAL_CENTRIPETAL_EXCLUDED_IN_LIANG",
+          "polarity": "unsupported"
+        }
+      ],
+      "interpretation_template": "「离心自化／向心自化」属钦天四化（徐氏/蔡氏）术语，在本地已归档核验之梁氏237篇公开文献中未见采用；梁派主推理链统一按「本宫自化出」与「化入对宫直接出」判定（工作台钦天对照模块独立分层展示，不混入梁派主链）。",
+      "validation_cases": [
+        "SYNTH-CANON-01"
+      ],
+      "implementation_status": "UNSUPPORTED",
+      "title": "钦天/北派「离心自化／向心自化」跨派隔离边界",
+      "category": "four_transformations",
+      "question_links": [],
+      "limitations": [
+        "跨派术语，仅在切换至 xu/beipai 门派配置时开放参照，梁派引擎明确隔离。"
+      ]
+    },
+    {
+      "rule_id": "LR-011",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-H118673",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_118673-cn.html · 一、生年禄必然转忌",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "chain_exists",
+          "chain_kind": "lu",
+          "origin_kind": "birth"
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "chain_exists",
+          "chain_kind": "lu",
+          "origin_kind": "birth"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-002",
+        "LR-004"
+      ],
+      "continuation_conditions": [
+        "生年禄落宫天干必然化忌转入下一宫"
+      ],
+      "termination_conditions": [
+        "NO_SAME_STAR_LU",
+        "CYCLE_REPEAT",
+        "SELF_JI_OUT"
+      ],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "BIRTH_LU_TRANSFERS_JI",
+          "polarity": "supporting"
+        }
+      ],
+      "interpretation_template": "生年{star}禄坐{landing}，依梁氏法则必以{landing}宫干转{turn_star}忌入{turn_target}以观福泽流向。",
+      "validation_cases": [
+        "P59",
+        "P116",
+        "P143"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "生年禄必然转忌",
+      "category": "auspicious_chains",
+      "question_links": [],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-012",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-H118673",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_118673-cn.html · 二、命禄必然转忌",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "chain_exists",
+          "chain_kind": "lu",
+          "origin_kind": "ming"
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "chain_exists",
+          "chain_kind": "lu",
+          "origin_kind": "ming"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-003",
+        "LR-004"
+      ],
+      "continuation_conditions": [
+        "命禄落宫天干必然转忌入下一宫"
+      ],
+      "termination_conditions": [
+        "NO_SAME_STAR_LU",
+        "CYCLE_REPEAT",
+        "SELF_JI_OUT"
+      ],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "MING_LU_TRANSFERS_JI",
+          "polarity": "supporting"
+        }
+      ],
+      "interpretation_template": "命宫飞{star}禄入{landing}，必转{turn_star}忌入{turn_target}，展现一生成就心念之落点。",
+      "validation_cases": [
+        "P59",
+        "P60"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "命宫化禄必然转忌",
+      "category": "auspicious_chains",
+      "question_links": [],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-013",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-H118673",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_118673-cn.html · 三、自化禄必然转忌",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "chain_exists",
+          "chain_kind": "lu",
+          "origin_kind": "self_lu"
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "chain_exists",
+          "chain_kind": "lu",
+          "origin_kind": "self_lu"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-005"
+      ],
+      "continuation_conditions": [
+        "自化禄所在宫天干必然转忌入下一宫"
+      ],
+      "termination_conditions": [
+        "NO_SAME_STAR_LU",
+        "CYCLE_REPEAT",
+        "SELF_JI_OUT"
+      ],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "SELF_LU_TRANSFERS_JI",
+          "polarity": "supporting"
+        }
+      ],
+      "interpretation_template": "{palace}自化{star}禄出，转{turn_star}忌入{turn_target}以观此番生发机缘之事理去向。",
+      "validation_cases": [
+        "P59"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "本宫自化禄必然转忌",
+      "category": "auspicious_chains",
+      "question_links": [],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-014",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-H118673",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_118673-cn.html · 四、宫干化禄必然转忌 & hot_225415",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "chain_exists",
+          "chain_kind": "lu",
+          "origin_kind": "palace"
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "chain_exists",
+          "chain_kind": "lu",
+          "origin_kind": "palace"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-004"
+      ],
+      "continuation_conditions": [
+        "任意论事宫干化禄入B宫后，必以B宫干转忌至C宫；转忌仅作运输延长线，不计入凶忌数"
+      ],
+      "termination_conditions": [
+        "NO_SAME_STAR_LU",
+        "CYCLE_REPEAT",
+        "SELF_JI_OUT"
+      ],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "PALACE_LU_TRANSFERS_JI_TRANSPORT",
+          "polarity": "supporting"
+        }
+      ],
+      "interpretation_template": "{origin}飞{star}禄入{landing}，转{turn_star}忌入{turn_target}（转忌为禄力延伸之运输工具，不作凶忌计，兼显吉中小疵特色）。",
+      "validation_cases": [
+        "LIANG-LU-QUAN-248001",
+        "P116"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "宫干化禄必然转忌与转忌不作凶忌论",
+      "category": "auspicious_chains",
+      "question_links": [],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-015",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-H118673",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_118673-cn.html · 五、七 & hot_118554 甲",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "chain_exists",
+          "chain_kind": "lu",
+          "min_chases": 1
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": true,
+        "carrier_hua": [
+          "禄"
+        ]
+      },
+      "positive_conditions": [
+        {
+          "op": "chain_exists",
+          "chain_kind": "lu",
+          "min_chases": 1
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-011",
+        "LR-012",
+        "LR-014"
+      ],
+      "continuation_conditions": [
+        "转忌落C宫后，逢同星曜生年禄/命禄/本宫自化禄（视同追禄），或相关宫/搭桥宫飞同星曜化禄入C宫，方可再度转忌至下一宫"
+      ],
+      "termination_conditions": [
+        "NO_SAME_STAR_LU",
+        "CYCLE_REPEAT",
+        "SELF_JI_OUT"
+      ],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "SAME_STAR_CHASE_LU_CHAIN",
+          "polarity": "supporting"
+        }
+      ],
+      "interpretation_template": "禄转忌落宫逢同星曜追禄（共串联{lu_count}禄），因缘汇集一气并再度转忌延伸。",
+      "validation_cases": [
+        "LIANG-LU-QUAN-248001",
+        "P59",
+        "P116"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "同星曜追禄串连与再度转忌",
+      "category": "auspicious_chains",
+      "question_links": [],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-016",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-H118673",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_118673-cn.html · 六、追权 & hot_248001",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "same_star_lu_quan"
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": true,
+        "carrier_hua": [
+          "禄"
+        ]
+      },
+      "positive_conditions": [
+        {
+          "op": "same_star_lu_quan"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [
+        {
+          "rule_ref": "LR-017",
+          "desc": "体用宫化权逢非体用宫同星化禄来会时，该体用宫化权无效"
+        }
+      ],
+      "dependencies": [
+        "LR-015"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "SAME_STAR_LU_QUAN_ARCH",
+          "polarity": "supporting"
+        }
+      ],
+      "interpretation_template": "同星曜禄权交拱于{palace}（{star}：禄自{lu_sources}、权自{quan_sources}），禄得权助而力量壮盛，由禄带领继续转忌。",
+      "validation_cases": [
+        "LIANG-LU-QUAN-248001",
+        "P114"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "同星曜追权与禄权交拱",
+      "category": "auspicious_chains",
+      "question_links": [
+        "Q05",
+        "Q11"
+      ],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-017",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-LIANG-09",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_283148-cn.html · 二、同星曜禄权交拱限制",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "quan_invalidated_by_outer_lu"
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": true,
+        "carrier_hua": [
+          "禄",
+          "权"
+        ]
+      },
+      "positive_conditions": [
+        {
+          "op": "quan_invalidated_by_outer_lu"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-016"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "TI_YONG_QUAN_INVALIDATED_BY_OUTER_LU",
+          "polarity": "conditional"
+        }
+      ],
+      "interpretation_template": "体用宫（{quan_source}）飞{star}权入{palace}，逢非体用宫（{lu_source}）同星化禄来会，依「用不离体」法则此化权不计入本主题有效权拱。",
+      "validation_cases": [
+        "SYNTH-OUTER-LU-QUAN"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "体用宫化权逢非体用宫同星化禄无效例外",
+      "category": "auspicious_chains",
+      "question_links": [
+        "Q11"
+      ],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-018",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-LIANG-13",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_248001-cn.html · 第8节 棋逢敌手",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "rival_quan_from_friends"
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": true,
+        "carrier_hua": [
+          "禄",
+          "权"
+        ]
+      },
+      "positive_conditions": [
+        {
+          "op": "rival_quan_from_friends"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-016"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "RIVAL_QUAN_QI_FENG_DI_SHOU",
+          "polarity": "conditional"
+        }
+      ],
+      "interpretation_template": "我宫禄权交拱于{palace}（{star}），同时逢交友宫飞同星{star}权汇入，成「棋逢敌手」之象，主外部同侪竞争激烈、激发潜能而难独占鳌头。",
+      "validation_cases": [
+        "LIANG-LU-QUAN-248001"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "交友宫同星化权插脚之「棋逢敌手」",
+      "category": "auspicious_chains",
+      "question_links": [],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-019",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-H118673",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_118673-cn.html & 文集P50 禄转忌照对宫",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "chain_exists",
+          "chain_kind": "lu",
+          "has_zhao": true
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "chain_exists",
+          "chain_kind": "lu",
+          "has_zhao": true
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-014"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "LU_ZHUAN_JI_SHINES_OPPOSITE",
+          "polarity": "supporting"
+        }
+      ],
+      "interpretation_template": "化禄转忌落{turn_target}，其禄力映照对宫{zhao_palace}（禄转忌为吉力延伸，论照不论冲）。",
+      "validation_cases": [
+        "P59",
+        "LIANG-LU-QUAN-248001"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "禄转忌照对宫（禄照）",
+      "category": "auspicious_chains",
+      "question_links": [],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-020",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-H117791",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_117791-cn.html & hot_118540 · 禄科交会",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "same_palace_hua_pair",
+          "hua_a": "禄",
+          "hua_b": "科"
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "same_palace_hua_pair",
+          "hua_a": "禄",
+          "hua_b": "科"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-004"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "LU_KE_CONJUNCTION",
+          "polarity": "supporting"
+        }
+      ],
+      "interpretation_template": "{palace}见禄科交会：科借禄力而行，主行事精致细腻、循序渐进、人缘温和。",
+      "validation_cases": [
+        "P59"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "同宫禄科交会",
+      "category": "auspicious_chains",
+      "question_links": [
+        "C2"
+      ],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-021",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-H117791",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_117791-cn.html & hot_118540 · 权科交会",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "same_palace_hua_pair",
+          "hua_a": "权",
+          "hua_b": "科"
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "same_palace_hua_pair",
+          "hua_a": "权",
+          "hua_b": "科"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-004"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "QUAN_KE_CONJUNCTION",
+          "polarity": "supporting"
+        }
+      ],
+      "interpretation_template": "{palace}见权科交会：强而不锐，兼备开创应变与条理分寸。",
+      "validation_cases": [
+        "P59"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "同宫权科交会",
+      "category": "auspicious_chains",
+      "question_links": [
+        "C2"
+      ],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-022",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-H180773",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_180773-cn.html · 文集P60/P117/P146 多禄汇吉",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "fact_count_gte",
+          "fact": "converged_lu_sources",
+          "min_count": 2
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "fact_count_gte",
+          "fact": "converged_lu_sources",
+          "min_count": 2
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [
+        {
+          "condition": "personality_palaces_without_quan",
+          "desc": "命、疾、福性格三宫多禄而无权拱时，反易安逸懒散、欠缺积极企图"
+        }
+      ],
+      "dependencies": [
+        "LR-015"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "MULTI_LU_CONVERGENCE",
+          "polarity": "supporting"
+        }
+      ],
+      "interpretation_template": "{palace}汇聚{lu_count}道独立禄源（{sources}），构成多禄汇吉（若落性格宫而无权拱则留意流于安逸）。",
+      "validation_cases": [
+        "P60",
+        "P116",
+        "LIANG-LU-QUAN-248001"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "多禄汇吉（双禄、三禄、四禄及以上）",
+      "category": "auspicious_chains",
+      "question_links": [],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-023",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-LIANG-10",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_117574-cn.html · 斗数一得2 & 文集P74",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "trine_group_sit_shine",
+          "mode": "auspicious_storage_check"
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "trine_group_sit_shine",
+          "mode": "auspicious_storage_check"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [
+        {
+          "condition": "friends_trine_lu_turns_ji_into_inner_trine",
+          "desc": "禄权坐交友三方本属吉化不入库（虚花过手财），但若转忌入命三方或田宅三方我宫，则仍垂象归我不作虚妄"
+        }
+      ],
+      "dependencies": [
+        "LR-014"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "AUSPICIOUS_STORAGE_CLASSIFICATION",
+          "polarity": "supporting"
+        }
+      ],
+      "interpretation_template": "禄权落田宅三方（田、兄、疾）为「吉化入库」得实利；落交友三方（友、父、子）为「吉化不入库」（除非转忌归入我宫）。",
+      "validation_cases": [
+        "P59",
+        "P60"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "吉化入库与吉化不入库（转忌入我宫救应例外）",
+      "category": "auspicious_chains",
+      "question_links": [],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-024",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-H118673",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_118673-cn.html · 九、停止条件 a/b/c",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "chain_exists",
+          "chain_kind": "lu",
+          "verified_termination": true
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "chain_exists",
+          "chain_kind": "lu",
+          "verified_termination": true
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-015"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [
+        "NO_SAME_STAR_LU: 落宫无同星曜追禄时停止（辛文昌忌、己文曲忌因无天干化禄而按本条自然停止，非昌曲特殊截断）",
+        "CYCLE_REPEAT: 路径回到已访问宫位重复时停止",
+        "SELF_JI_OUT: 落宫逢本宫自化忌出时，完成当宫同星追禄后必须停止"
+      ],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "LU_CHAIN_EXACT_TERMINATION",
+          "polarity": "structural"
+        }
+      ],
+      "interpretation_template": "吉化链严格依梁氏三条件终止（{termination}），不设坊间无依据之昌曲截断或二次同星截断。",
+      "validation_cases": [
+        "LIANG-LU-QUAN-248001",
+        "P59"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "吉化串连三项精确停止条件（无昌曲或二次同星特殊截断）",
+      "category": "auspicious_chains",
+      "question_links": [],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-025",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-H119411",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_119411-cn.html · 一至三 & hot_234680",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "chain_exists",
+          "chain_kind": "ji",
+          "min_transfers": 1
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "chain_exists",
+          "chain_kind": "ji",
+          "min_transfers": 1
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-002",
+        "LR-003",
+        "LR-004"
+      ],
+      "continuation_conditions": [
+        "合格首忌落入非自化忌宫B后，必以B宫干执行一度转忌至C宫；转忌仅作运输工具，不多算一忌"
+      ],
+      "termination_conditions": [
+        "SELF_JI_OUT",
+        "NO_QUALIFIED_SECOND_TURN",
+        "CYCLE_REPEAT"
+      ],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "FIRST_DEGREE_ZHUAN_JI",
+          "polarity": "opposing"
+        }
+      ],
+      "interpretation_template": "{origin}飞{star}忌入{landing}，首段必转{turn_star}忌入{turn_target}（转忌不另增忌数）。",
+      "validation_cases": [
+        "LIANG-JI-CHAIN-01",
+        "LIANG-JI-CHAIN-02"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "生年忌、命忌、宫干化忌首段必转（一度转忌）",
+      "category": "inauspicious_chains",
+      "question_links": [
+        "R01"
+      ],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-026",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-H118554",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_118554-cn.html · 乙 & xinyi.hk 第一章第七节",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "chain_exists",
+          "chain_kind": "ji",
+          "min_transfers": 2
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "chain_exists",
+          "chain_kind": "ji",
+          "min_transfers": 2
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-025"
+      ],
+      "continuation_conditions": [
+        "转忌落C宫后，唯有C宫坐生年忌/命忌、或获论事体用宫D飞忌追入C宫、或C宫坐忌逢化忌入对宫，方可再度转忌（二度/三度转忌）"
+      ],
+      "termination_conditions": [
+        "NO_QUALIFIED_SECOND_TURN",
+        "SELF_JI_OUT",
+        "CYCLE_REPEAT"
+      ],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "MULTI_DEGREE_ZHUAN_JI",
+          "polarity": "opposing"
+        }
+      ],
+      "interpretation_template": "忌链于落宫获得独立忌源汇入而成立再度转忌（达{degree}度转忌），严禁无前提单线无限转忌。",
+      "validation_cases": [
+        "LIANG-JI-CHAIN-01",
+        "LIANG-JI-CHAIN-02",
+        "LIANG-JI-CHAIN-04"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "二度转忌与三度转忌（再度转忌充要前提）",
+      "category": "inauspicious_chains",
+      "question_links": [
+        "Q04"
+      ],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-027",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-H119411",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_119411-cn.html · 四、追忌 & hot_234680 #5",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "same_palace_ji_convergence",
+          "min_sources": 2
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": false,
+        "carrier_hua": [
+          "忌"
+        ]
+      },
+      "positive_conditions": [
+        {
+          "op": "same_palace_ji_convergence",
+          "min_sources": 2
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-025"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "CROSS_STAR_CHASE_JI",
+          "polarity": "opposing"
+        }
+      ],
+      "interpretation_template": "论事体用相关宫位飞忌追入{palace}（追忌不要求同星曜），因缘聚合而继续转忌。",
+      "validation_cases": [
+        "LIANG-JI-CHAIN-02",
+        "LIANG-JI-CHAIN-04"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "追忌汇集因缘（不必同星曜，限论事相关宫位）",
+      "category": "inauspicious_chains",
+      "question_links": [
+        "Q04"
+      ],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-028",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-LIANG-05",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_234680-cn.html · 四、1 同宫相迫",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "same_palace_ji_convergence",
+          "min_sources": 2
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "same_palace_ji_convergence",
+          "min_sources": 2
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-025",
+        "LR-027"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "TONG_GONG_XIANG_PO",
+          "polarity": "opposing"
+        }
+      ],
+      "interpretation_template": "{palace}形成「同宫相迫」串连，汇集{ji_count}道独立肇因忌（{sources}）。",
+      "validation_cases": [
+        "LIANG-JI-CHAIN-02",
+        "LIANG-JI-CHAIN-03",
+        "LIANG-JI-CHAIN-06"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "同宫相迫串连",
+      "category": "inauspicious_chains",
+      "question_links": [
+        "Q06"
+      ],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-029",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-LIANG-05",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_234680-cn.html · 四、2 & 七、2 & 技巧#8-9",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "axis_two_ends_ji",
+          "min_sources": 2
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "axis_two_ends_ji",
+          "min_sources": 2
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [
+        {
+          "condition": "direct_opposite_ji_without_sitting_ji",
+          "desc": "某宫本身未坐任何来忌而单向直接化忌入对宫（直接忌出），仅计对宫1忌，不构成两头见忌"
+        }
+      ],
+      "dependencies": [
+        "LR-007",
+        "LR-025"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "LIANG_TOU_JIAN_JI_AXIS",
+          "polarity": "opposing"
+        }
+      ],
+      "interpretation_template": "{axis_name}两端皆坐忌互相冲激，构成「两头见忌」线的串连，合并呈{ji_count}忌（含已坐忌宫化忌入对宫之忌出累加）。",
+      "validation_cases": [
+        "LIANG-JI-CHAIN-01",
+        "LIANG-JI-CHAIN-02",
+        "LIANG-JI-CHAIN-03",
+        "LIANG-JI-CHAIN-04",
+        "LIANG-JI-CHAIN-05",
+        "LIANG-JI-CHAIN-06"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "两头见忌线的串连与坐忌逢对宫忌出累加",
+      "category": "inauspicious_chains",
+      "question_links": [
+        "Q06",
+        "R04"
+      ],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-030",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-H196405",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_196405-cn.html & hot_195757 #4 & hot_234680 技巧#6-7",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "fact_count_gte",
+          "fact": "connected_ji_component",
+          "min_count": 2
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "fact_count_gte",
+          "fact": "connected_ji_component",
+          "min_count": 2
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-028",
+        "LR-029"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "CONNECTED_TUBE_JI_COMPONENT",
+          "polarity": "opposing"
+        }
+      ],
+      "interpretation_template": "连通管回溯成立：串联组件按唯一肇因天干去重共{ji_count}忌（上限13忌，重叠路径零双计），参与宫位同受牵动。",
+      "validation_cases": [
+        "LIANG-JI-CHAIN-02",
+        "LIANG-JI-CHAIN-03"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "连通管回溯与路径重叠去重不变量（上限13忌）",
+      "category": "inauspicious_chains",
+      "question_links": [],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-031",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-H117575",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_117575-cn.html & hot_234680 #8 & hot_172549 P59",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "fact_exists",
+          "fact": "ji_chain_self_ji_out"
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "fact_exists",
+          "fact": "ji_chain_self_ji_out"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-005",
+        "LR-025"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [
+        "SELF_JI_OUT: 收录当宫已坐忌与追忌后，本宫自化忌出+0忌并立即终止后续转忌"
+      ],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "SELF_JI_OUT_TERMINATES_AND_DAMPENS_OPPOSITION",
+          "polarity": "conditional"
+        }
+      ],
+      "interpretation_template": "{palace}逢本宫自化忌出：保留已汇入之{ji_count}忌，自化忌本身不多算一忌且到此停止转忌；单忌自化消散不冲对宫，双忌以上自化削减冲对宫之力。",
+      "validation_cases": [
+        "P59"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "本宫自化忌出终止与冲力削减",
+      "category": "inauspicious_chains",
+      "question_links": [
+        "Q07"
+      ],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-032",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-H117787",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_117787-cn.html · 注3 单忌落宫分组",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "fact_count_eq",
+          "fact": "palace_ji_sources",
+          "count": 1
+        }
+      ],
+      "temporal_scope": [
+        "natal",
+        "decadal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "fact_count_eq",
+          "fact": "palace_ji_sources",
+          "count": 1
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-025"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "SINGLE_JI_TRINE_GROUP_LABEL",
+          "polarity": "conditional"
+        }
+      ],
+      "interpretation_template": "{palace}见单忌（1忌为住/执）：落命三方或田宅三方属尽责守成不作失论；落福德三方或交友三方约可言失或为他付出。",
+      "validation_cases": [
+        "P59",
+        "P143"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "单忌落宫四组三方判准",
+      "category": "inauspicious_chains",
+      "question_links": [
+        "Q15",
+        "R06"
+      ],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-033",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-H117787",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_117787-cn.html · 四化质性注1-3",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "fact_count_gte",
+          "fact": "component_ji_sources",
+          "min_count": 2
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "fact_count_gte",
+          "fact": "component_ji_sources",
+          "min_count": 2
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-028",
+        "LR-029",
+        "LR-030"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "MULTI_JI_TRADITIONAL_SEVERITY_BAND",
+          "polarity": "opposing"
+        }
+      ],
+      "interpretation_template": "串连达{ji_count}忌（传统分级：2忌为病、3忌为破、4忌以上为败/大耗），不论落何三方均提示该领域阻力与损耗显著。",
+      "validation_cases": [
+        "LIANG-JI-CHAIN-01",
+        "LIANG-JI-CHAIN-02",
+        "LIANG-JI-CHAIN-03",
+        "P124"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "双忌为病、三忌为破、四忌以上为败（成住坏空量级）",
+      "category": "inauspicious_chains",
+      "question_links": [],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-034",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-H117575",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_117575-cn.html & 斗数一得1 hot_117573",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "fact_exists",
+          "fact": "ji_sit_vs_opposition"
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "fact_exists",
+          "fact": "ji_sit_vs_opposition"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-025"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "JI_SITTING_VS_OPPOSITION_MODE",
+          "polarity": "structural"
+        }
+      ],
+      "interpretation_template": "坐忌主长期执著牵绊；对宫忌冲主突发冲击消散（阳宫命三方坐忌胜于忌冲，阴宫田宅三方尤忌多忌冲库）。",
+      "validation_cases": [
+        "P59",
+        "P143"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "坐忌久磨与忌冲散破之别",
+      "category": "inauspicious_chains",
+      "question_links": [],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-035",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-LIANG-12",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_225415-cn.html · 吉凶合参 & hot_119161 #10",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "fact_exists",
+          "fact": "lu_ji_co_reference"
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "fact_exists",
+          "fact": "lu_ji_co_reference"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-015",
+        "LR-030"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "LU_JI_CO_REFERENCE_SYNTHESIS",
+          "polarity": "conditional"
+        }
+      ],
+      "interpretation_template": "依「禄归禄，忌归忌，禄忌合参」：吉链与凶链分别成立后并列权衡；福德/迁移/子女若汇三四禄以上厚福可缓和凶链冲击，转忌兼显吉中小疵或凶中长处。",
+      "validation_cases": [
+        "P60",
+        "P124",
+        "LIANG-LU-QUAN-248001"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "禄忌合参真诀（禄归禄、忌归忌、厚福救应与悔吝小疵）",
+      "category": "mixed_transformations",
+      "question_links": [],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-036",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-H117577",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_117577-cn.html #32 & hot_117787",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "same_star_lu_ji",
+          "submode": "double_lu"
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": true,
+        "carrier_hua": [
+          "禄",
+          "忌"
+        ]
+      },
+      "positive_conditions": [
+        {
+          "op": "same_star_lu_ji",
+          "submode": "double_lu"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-004"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "SAME_STAR_LU_JI_DOUBLE_LU",
+          "polarity": "supporting"
+        }
+      ],
+      "interpretation_template": "{palace}同星曜（{star}）禄忌交会：他宫/生年之禄逢我宫（{ji_source}）飞忌敛入（或我宫禄转忌逢同星自化禄），禄随忌走归我，传统论作「双禄（加倍之得）」。",
+      "validation_cases": [
+        "P59"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "同星曜禄忌交会成「双禄」（加倍之得）",
+      "category": "mixed_transformations",
+      "question_links": [],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-037",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-H252006",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_252006-cn.html · P096 & hot_117577 #32",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "same_star_lu_ji",
+          "submode": "double_ji"
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": true,
+        "carrier_hua": [
+          "禄",
+          "忌"
+        ]
+      },
+      "positive_conditions": [
+        {
+          "op": "same_star_lu_ji",
+          "submode": "double_ji"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-004"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "SAME_STAR_LU_JI_DOUBLE_JI",
+          "polarity": "opposing"
+        }
+      ],
+      "interpretation_template": "{palace}同星曜（{star}）禄忌交会：我宫之禄/自化禄逢他宫（{ji_source}）同星化忌夺入（或我宫飞禄入他宫忌），禄随忌走外流，传统论作「双忌（加倍之失/露白遭损）」。",
+      "validation_cases": [
+        "P96",
+        "P59"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "同星曜禄忌交会成「双忌」（露白遭劫/加倍之失）",
+      "category": "mixed_transformations",
+      "question_links": [],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-038",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-LIANG-09",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_283148-cn.html #3 & hot_119162",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "same_star_lu_ji",
+          "submode": "repetition_or_phase"
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": true,
+        "carrier_hua": [
+          "禄",
+          "忌"
+        ]
+      },
+      "positive_conditions": [
+        {
+          "op": "same_star_lu_ji",
+          "submode": "repetition_or_phase"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-004"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "SAME_STAR_LU_JI_REPETITION_PHASE",
+          "polarity": "conditional"
+        }
+      ],
+      "interpretation_template": "{palace}见同星曜（{star}）禄忌相会：在命疾福性格宫主偏好或现象反复出现；若生年禄逢命忌则主随年龄由热转敛之阶段变化。",
+      "validation_cases": [
+        "P59"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "性格三宫同星禄忌重复其事与先后演变",
+      "category": "mixed_transformations",
+      "question_links": [],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-039",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-LIANG-12",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_225415-cn.html & hot_224855 P114",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "diff_star_lu_ji"
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": false,
+        "carrier_hua": [
+          "禄",
+          "忌"
+        ]
+      },
+      "positive_conditions": [
+        {
+          "op": "diff_star_lu_ji"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-004"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "DIFF_STAR_LU_JI_COEXIST_SEPARATE",
+          "polarity": "conditional"
+        }
+      ],
+      "interpretation_template": "{palace}同见异星之禄（{lu_star}）与忌（{ji_star}）：因非同一星曜，绝不合并为双禄或双忌，须按「禄归禄、忌归忌」两象并存分别推演。",
+      "validation_cases": [
+        "P114"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "异星同宫禄忌并存不合并原则",
+      "category": "mixed_transformations",
+      "question_links": [],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-040",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-H165380",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_165380-cn.html · P106 同星权忌",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "same_palace_hua_pair",
+          "hua_a": "权",
+          "hua_b": "忌",
+          "same_star": true
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": true,
+        "carrier_hua": [
+          "权",
+          "忌"
+        ]
+      },
+      "positive_conditions": [
+        {
+          "op": "same_palace_hua_pair",
+          "hua_a": "权",
+          "hua_b": "忌",
+          "same_star": true
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-004"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "SAME_STAR_QUAN_JI_CONFLICT",
+          "polarity": "opposing"
+        }
+      ],
+      "interpretation_template": "{palace}见同星曜（{star}）权忌相会：主权忌争战、强势操劳或刚烈磨擦；忌负责续链传递，权不单独续链。",
+      "validation_cases": [
+        "P59"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "同星权忌争战合参",
+      "category": "mixed_transformations",
+      "question_links": [
+        "Q05"
+      ],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-041",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-H165380",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_165380-cn.html · P41/P106 异星权忌",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "same_palace_hua_pair",
+          "hua_a": "权",
+          "hua_b": "忌",
+          "same_star": false
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": false,
+        "carrier_hua": [
+          "权",
+          "忌"
+        ]
+      },
+      "positive_conditions": [
+        {
+          "op": "same_palace_hua_pair",
+          "hua_a": "权",
+          "hua_b": "忌",
+          "same_star": false
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-004"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "DIFF_STAR_QUAN_JI_LABEL_ONLY",
+          "polarity": "conditional"
+        }
+      ],
+      "interpretation_template": "{palace}同见异星之权（{quan_star}）与忌（{ji_star}）：仅作异星权忌合参标签（加倍劳碌忙碌），不新增忌源亦不延长忌链。",
+      "validation_cases": [
+        "P59"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "异星同宫权忌合参（仅作标签不增忌源）",
+      "category": "mixed_transformations",
+      "question_links": [
+        "R03"
+      ],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-042",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-H117791",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_117791-cn.html & hot_118540 & P144",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "ke_carrier_check"
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": "UNKNOWN",
+        "carrier_hua": [
+          "禄",
+          "忌"
+        ]
+      },
+      "positive_conditions": [
+        {
+          "op": "ke_carrier_check"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-004"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "KE_CARRIER_GATE_AND_ENTANGLEMENT",
+          "polarity": "conditional"
+        }
+      ],
+      "interpretation_template": "{palace}见化科（{star}）：科不得单独转忌，须借同宫之禄或忌带领（见忌成科忌纠缠，主拖拉反复但能缓厄）；跨宫带引与独立二跳细则原文未载明，保持 UNKNOWN。",
+      "validation_cases": [
+        "P143"
+      ],
+      "implementation_status": "PARTIALLY_VERIFIED",
+      "title": "化科载体闸门与科忌纠缠",
+      "category": "mixed_transformations",
+      "question_links": [
+        "Q01",
+        "Q02",
+        "R02",
+        "A1",
+        "A2"
+      ],
+      "limitations": [
+        "化科被带领后的跨宫匹配及专属二跳停止条件无梁氏原文判定式，仅输出载体闸门与同宫组合释义。"
+      ]
+    },
+    {
+      "rule_id": "LR-043",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-LIANG-08",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_222027-cn.html · 文集P107 什么叫体用",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "temporal_layer_defined",
+          "layer": "decadal"
+        }
+      ],
+      "temporal_scope": [
+        "natal",
+        "decadal",
+        "annual",
+        "monthly"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "temporal_layer_defined",
+          "layer": "decadal"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-004"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "TEMPORAL_TI_YONG_RETURN_TO_NATAL",
+          "polarity": "structural"
+        }
+      ],
+      "interpretation_template": "静盘十二宫永远为「体」，大限、流年、流月等动盘皆为「用」；动盘各宫以所叠原命盘宫干飞化，落点回归原命盘宫职释义（归回太极）。",
+      "validation_cases": [
+        "P59",
+        "P116"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "时间盘体用与归回太极",
+      "category": "ti_yong_structure",
+      "question_links": [],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-044",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-LIANG-09",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_283148-cn.html · 一、吉化用不离体",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "ti_yong_relation",
+          "polarity": "auspicious"
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "ti_yong_relation",
+          "polarity": "auspicious"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-014",
+        "LR-015"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "AUSPICIOUS_YONG_BU_LI_TI",
+          "polarity": "supporting"
+        }
+      ],
+      "interpretation_template": "主题「{topic}」吉化符合「用不离体」（{submode}：用宫吉化归入体宫，或体用同化交会第三宫）。",
+      "validation_cases": [
+        "P59",
+        "P60",
+        "LIANG-LU-QUAN-248001"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "吉化「用不离体」二式（用归于体、体用合一）",
+      "category": "ti_yong_structure",
+      "question_links": [
+        "Q10",
+        "Q12"
+      ],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-045",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-LIANG-09",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_283148-cn.html & hot_234680 · 凶化用不离体",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "ti_yong_relation",
+          "polarity": "inauspicious"
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "ti_yong_relation",
+          "polarity": "inauspicious"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [
+        {
+          "condition": "yong_detached_from_ti",
+          "desc": "未归体、未合一、亦未冲体之用宫化忌，严格排除于本主题串连忌数之外"
+        },
+        {
+          "condition": "birth_ji_only_opposing_ti",
+          "desc": "仅生年忌坐体宫对宫而无用宫参与时，单标「生年忌冲体」，不冒称用冲破体"
+        }
+      ],
+      "dependencies": [
+        "LR-028",
+        "LR-029",
+        "LR-030"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "INAUSPICIOUS_YONG_BU_LI_TI",
+          "polarity": "opposing"
+        }
+      ],
+      "interpretation_template": "主题「{topic}」凶化成立「用不离体」（{submode}：凶化用归于体／体用合一／用冲破体），汇集{ji_count}忌。",
+      "validation_cases": [
+        "LIANG-JI-CHAIN-01",
+        "LIANG-JI-CHAIN-02",
+        "LIANG-JI-CHAIN-04",
+        "LIANG-JI-CHAIN-06"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "凶化「用不离体」三式与用离体排除",
+      "category": "ti_yong_structure",
+      "question_links": [
+        "Q12",
+        "Q13",
+        "R04",
+        "R05"
+      ],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-046",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-LIANG-09",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_283148-cn.html · 异化交会边界",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "ti_yong_relation",
+          "polarity": "mixed_candidate"
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "ti_yong_relation",
+          "polarity": "mixed_candidate"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-004"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "MIXED_TI_YONG_MEETING_CANDIDATE",
+          "polarity": "conditional"
+        }
+      ],
+      "interpretation_template": "《体用合一》(hot_283148) 分别于「吉化串连」与「凶化串连」单章内定义体用合一（同化吉聚或同星禄权交拱已归入吉化体用合一）；体用若呈一吉一凶异质或异星异化交会第三宫，原文无自动合并定式，保持待参候选（UNKNOWN）。",
+      "validation_cases": [
+        "SYNTH-CANON-01"
+      ],
+      "implementation_status": "PARTIALLY_VERIFIED",
+      "title": "吉凶异质或异星异化体用交会候选（保持 UNKNOWN 不自动合链）",
+      "category": "ti_yong_structure",
+      "question_links": [
+        "Q10",
+        "R04"
+      ],
+      "limitations": [
+        "同化吉聚与同星禄权交拱已归入 LR-044 吉化体用合一；一吉一凶异质或异星异化交会保持 UNKNOWN。"
+      ]
+    },
+    {
+      "rule_id": "LR-047",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-LIANG-11",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_119161-cn.html · 独门心法10 论格局七节",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "fact_exists",
+          "fact": "seven_major_topic_specs"
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "family",
+        "wealth",
+        "career",
+        "health",
+        "education",
+        "longevity",
+        "talent"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "fact_exists",
+          "fact": "seven_major_topic_specs"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-044",
+        "LR-045"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "SEVEN_MAJOR_TOPICS_TI_YONG_BRIDGES",
+          "polarity": "structural"
+        }
+      ],
+      "interpretation_template": "严格按《独门心法10》配置七大格局之体宫、用宫（决定格局成败）与追禄搭桥辅助宫（仅助追禄不主成败，同名宫按 source_id 去重）。",
+      "validation_cases": [
+        "LIANG-JI-CHAIN-01",
+        "LIANG-LU-QUAN-248001",
+        "P59"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "七大格局标准体宫、用宫与追禄搭桥辅助宫位",
+      "category": "ti_yong_structure",
+      "question_links": [
+        "Q34",
+        "R23",
+        "R24",
+        "D2"
+      ],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-048",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-H191051",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_191051-cn.html & hot_203818 & hot_222027",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "fact_exists",
+          "fact": "question_selection_guides"
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "marriage",
+        "property",
+        "career",
+        "wealth",
+        "environment",
+        "interpersonal"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "fact_exists",
+          "fact": "question_selection_guides"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "QUESTION_PALACE_SELECTION_GUIDE",
+          "polarity": "structural"
+        }
+      ],
+      "interpretation_template": "按文集P66/P67/P70/P93/P107提供置产、结婚、离婚、婚姻相处、官非（P67）、官运贵格（P70）、现金周转（P107）、迁徙等逐题必要相关宫位选宫指引。",
+      "validation_cases": [
+        "P59",
+        "P116"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "逐题必要相关宫位选宫指引（P66/P67/P70/P107）",
+      "category": "ti_yong_structure",
+      "question_links": [
+        "Q33",
+        "Q35",
+        "R21",
+        "R22",
+        "D1",
+        "D3"
+      ],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-049",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-LIANG-10",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_117574-cn.html & hot_165124 P40",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "trine_group_sit_shine",
+          "mode": "four_trines_audit"
+        }
+      ],
+      "temporal_scope": [
+        "natal",
+        "decadal",
+        "annual"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "trine_group_sit_shine",
+          "mode": "four_trines_audit"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-004"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "FOUR_TRINE_GROUPS_SIT_SHINE_OPPOSE",
+          "polarity": "structural"
+        }
+      ],
+      "interpretation_template": "命三方（阳·我）喜福德三方三吉来照胜于自坐、坐忌胜于忌冲；田宅三方（阴·收藏）喜四化坐入为实、照为吉不入室、忌冲则散库。",
+      "validation_cases": [
+        "P59",
+        "P60"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "四组三方阴阳定位与三吉坐照冲法则",
+      "category": "ti_yong_structure",
+      "question_links": [
+        "Q08",
+        "Q09",
+        "Q14"
+      ],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-050",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-LIANG-14",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_155392-cn.html · 文集P11-P12 一六共宗",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "gongzong_pair_active"
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "gongzong_pair_active"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-004"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "ONE_SIX_GONGZONG_CORRESPONDENCE",
+          "polarity": "structural"
+        }
+      ],
+      "interpretation_template": "一命六疾、一财六田、一官六兄互为表里共宗（田宅三方恒为命三方之共宗收藏位，观大格局以田宅三方为体、命三方为用）。",
+      "validation_cases": [
+        "P59"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "一六共宗衍生同参（命疾、财田、官兄）",
+      "category": "ti_yong_structure",
+      "question_links": [],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-051",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-H251925",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_251925-cn.html · P050 & P100(hot_212499) 借盘飞化归回原命盘论",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "fact_exists",
+          "fact": "derived_palace_matrix"
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "fact_exists",
+          "fact": "derived_palace_matrix"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-002"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "DERIVED_PALACE_TAIJI_PROJECTION",
+          "polarity": "structural"
+        }
+      ],
+      "interpretation_template": "支持十二宫立太极一次转宫（如兄弟为财之田、父母为疾之迁；生年禄坐命兼为夫妻之福德、交友之疾厄、父母之兄弟）；依P100「飞化需归回原命盘论」，借盘立极后飞化落点回归原盘合参，不做无据二次转宫。",
+      "validation_cases": [
+        "P116"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "立太极转宫法与生年禄坐命同参（P050）",
+      "category": "ti_yong_structure",
+      "question_links": [],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-052",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2B-WIKISOURCE-QUANSHU",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_196405-cn.html & 《紫微斗数全书》看对宫",
+      "source_evidence_type": "CLASSICAL_TEXT",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "fact_exists",
+          "fact": "empty_palace_check"
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "fact_exists",
+          "fact": "empty_palace_check"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "EMPTY_PALACE_STEM_FLIGHT_VALID",
+          "polarity": "structural"
+        }
+      ],
+      "interpretation_template": "盘中无十四主星之空宫仍具完整天干地支，宫干飞化100%照常参与串连；星性可参考对宫，不使用无原文依据之借星打折数值。",
+      "validation_cases": [
+        "LIANG-JI-CHAIN-03"
+      ],
+      "implementation_status": "PARTIALLY_VERIFIED",
+      "title": "空宫宫干照常飞化与借星边界",
+      "category": "ti_yong_structure",
+      "question_links": [
+        "Q16"
+      ],
+      "limitations": [
+        "梁氏重宫干飞化而不采用三合派空宫借星力量折半约定。"
+      ]
+    },
+    {
+      "rule_id": "LR-053",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-H117577",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_117577-cn.html · 天地人三盘 2",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "temporal_layer_defined",
+          "layer": "decadal"
+        }
+      ],
+      "temporal_scope": [
+        "decadal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "temporal_layer_defined",
+          "layer": "decadal"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "DECADAL_LIMIT_POSITIONED",
+          "polarity": "structural"
+        }
+      ],
+      "interpretation_template": "大限自本命命宫起，起运虚岁等于五行局数（水二至火六），阳男阴女顺行、阴男阳女逆行，每宫管十年并以原宫干飞化。",
+      "validation_cases": [
+        "P59",
+        "P143"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "五行局起大限与阳男阴女顺逆",
+      "category": "temporal_six_layers",
+      "question_links": [
+        "Q25",
+        "Q26",
+        "R15"
+      ],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-054",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-H189809",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_189809-cn.html · 文集P64 & P37",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "temporal_layer_defined",
+          "layer": "minor_decadal"
+        }
+      ],
+      "temporal_scope": [
+        "decadal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "temporal_layer_defined",
+          "layer": "minor_decadal"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "MINOR_DECADAL_SPOUSE_PALACE",
+          "polarity": "structural"
+        }
+      ],
+      "interpretation_template": "第二大限以前（虚岁 1 至 {exit_age_minus_1} 岁）统称少小限，寄于本命夫妻宫，论幼年境遇兼以父母宫立太极。",
+      "validation_cases": [
+        "P59"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "少小限寄夫妻宫归父母立太极",
+      "category": "temporal_six_layers",
+      "question_links": [
+        "Q25",
+        "R15"
+      ],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-055",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-H223981",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_223981-cn.html · 文集P113 流年不用太岁干",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "temporal_layer_defined",
+          "layer": "annual"
+        }
+      ],
+      "temporal_scope": [
+        "annual"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "temporal_layer_defined",
+          "layer": "annual"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "ANNUAL_NATAL_STEM_FLIGHT",
+          "polarity": "structural"
+        }
+      ],
+      "interpretation_template": "流年命宫落生年支顺数之当年太岁地支宫（不论小限）；流年飞化严格采用所踏原命盘宫干，绝不采用流年太岁天干。",
+      "validation_cases": [
+        "P59",
+        "P116"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "梁派流年定位与原命盘宫干飞化铁律（禁用太岁干）",
+      "category": "temporal_six_layers",
+      "question_links": [
+        "Q27",
+        "Q29",
+        "Q30",
+        "R16"
+      ],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-056",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-H239585",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_239585-cn.html · P129/P130 & hot_117577 & P116",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "temporal_layer_defined",
+          "layer": "monthly"
+        }
+      ],
+      "temporal_scope": [
+        "monthly"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "temporal_layer_defined",
+          "layer": "monthly"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-055"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "MONTHLY_YIN_ANCHOR_NATAL_STEM",
+          "polarity": "structural"
+        }
+      ],
+      "interpretation_template": "流月以本命寅宫之宫职转至流年盘同名宫职处定为正月，顺数十二月；流月宫职重标有原文实例支持，并以所踏原命盘宫干飞化。",
+      "validation_cases": [
+        "P59",
+        "P116"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "梁派流月寅方起正月与原宫干飞化",
+      "category": "temporal_six_layers",
+      "question_links": [
+        "Q24",
+        "Q28",
+        "R09",
+        "R14",
+        "R16"
+      ],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-057",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-H239585",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_239585-cn.html · 文集P130 流日排法",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "temporal_layer_defined",
+          "layer": "daily"
+        }
+      ],
+      "temporal_scope": [
+        "daily"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "temporal_layer_defined",
+          "layer": "daily"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-056"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "DAILY_NEXT_PALACE_POSITIONED",
+          "polarity": "structural"
+        }
+      ],
+      "interpretation_template": "「月为君日为臣，退一位为有义」：流日初一落于当月流月宫顺时针下一宫，逐日顺行并严格校验农历大小月（29/30日）。",
+      "validation_cases": [
+        "P59"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "梁派流日退一格起初一与大小月校验",
+      "category": "temporal_six_layers",
+      "question_links": [
+        "Q20",
+        "R10"
+      ],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-058",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-H224855",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_224855-cn.html · P114 & hot_117577 天地人三盘7",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "temporal_layer_defined",
+          "layer": "hourly"
+        }
+      ],
+      "temporal_scope": [
+        "hourly"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "temporal_layer_defined",
+          "layer": "hourly"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-057"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "HOURLY_FROM_DAILY_SOUL_AND_ZI23",
+          "polarity": "structural"
+        }
+      ],
+      "interpretation_template": "流时自当日流日所在宫起子时顺行十二时辰；依P114「过晚上11点算第二天子时」，zi23口径下23:00后先推进有效日期再重算各层。",
+      "validation_cases": [
+        "P114"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "梁派流时起子时与过23点晚子换日",
+      "category": "temporal_six_layers",
+      "question_links": [
+        "Q21",
+        "Q31",
+        "Q32",
+        "R13",
+        "B4"
+      ],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-059",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-H117787",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_117787-cn.html & hot_cg15066 · 624象",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "fact_equals",
+          "field": "symbol_space_size",
+          "value": 624
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "fact_equals",
+          "field": "symbol_space_size",
+          "value": 624
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "SYMBOL_624_AUDIT_DISCIPLINE",
+          "polarity": "structural"
+        }
+      ],
+      "interpretation_template": "全盘四化单象唯一空间为624象（原文12宫×12落宫×4化=576宫干飞化〔数学等价于48本宫自化+528异宫飞化〕，再加48生年四化=624象；672为早年书名算术笔误）；610项取原典正文，14项网页标题笔误以立太极公式补齐并显式标注。",
+      "validation_cases": [
+        "P50",
+        "P96"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "624象唯一编码与条件式释义核验纪律",
+      "category": "four_transformations",
+      "question_links": [
+        "Q36",
+        "Q37",
+        "Q38",
+        "R18",
+        "R19",
+        "R20",
+        "C1",
+        "C2",
+        "C3",
+        "C4"
+      ],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-060",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2E-HKO-CONVERSION",
+      "source_location": "https://www.hko.gov.hk/sc/gts/time/conversion.htm & hot_117577",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "disputed_convention_notice",
+          "convention": "year_month_boundary"
+        }
+      ],
+      "temporal_scope": [
+        "annual",
+        "monthly"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "disputed_convention_notice",
+          "convention": "year_month_boundary"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "YEAR_MONTH_BOUNDARY_CONFIGURABLE",
+          "polarity": "conditional"
+        }
+      ],
+      "interpretation_template": "流年换年默认采用农历正月初一（紫微通行口径），并提供立春换年（lichun）显式版本化开关；立春至春节间日期主动提示口径差异。",
+      "validation_cases": [
+        "SYNTH-CANON-01"
+      ],
+      "implementation_status": "DISPUTED",
+      "title": "流年/流月历法交界跨派分歧披露（正月初一 vs 立春）",
+      "category": "temporal_six_layers",
+      "question_links": [
+        "Q17",
+        "Q18",
+        "Q30",
+        "R07"
+      ],
+      "limitations": [
+        "梁氏公开文献默认按农历年/月叙述，未见专门裁断立春与正月初一动盘优劣之专文，故保留显式双配置并披露。"
+      ]
+    },
+    {
+      "rule_id": "LR-061",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-H487191",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_487191-cn.html · 学理小教室：论闰月",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "unsupported_branch_notice",
+          "branch": "leap_month_dynamic_board"
+        }
+      ],
+      "temporal_scope": [
+        "monthly",
+        "daily",
+        "hourly"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "unsupported_branch_notice",
+          "branch": "leap_month_dynamic_board"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "LEAP_MONTH_DYNAMIC_PALACE_UNKNOWN",
+          "polarity": "unsupported"
+        }
+      ],
+      "interpretation_template": "查询日期处于农历闰月时：梁氏《论闰月》(hot_487191) 区分「常规排盘（1-15日作当月、16-30日作下月）」与「梁师个人实务经验（上旬1-10日当月、下旬21-30日下月、中旬11-20日须双盘验事定盘）」，且仅规范本命安星而未定流月动盘换盘法；默认严格模式下显式标为 UNKNOWN。",
+      "validation_cases": [
+        "SYNTH-CANON-01"
+      ],
+      "implementation_status": "UNSUPPORTED",
+      "title": "闰月流月动盘换盘未决分支隔离",
+      "category": "temporal_six_layers",
+      "question_links": [
+        "Q19",
+        "R08",
+        "B1"
+      ],
+      "limitations": [
+        "不将本命闰月安星规则静默外推为流月动盘定论；闰月查询显式返回双候选与 UNKNOWN 状态。"
+      ]
+    },
+    {
+      "rule_id": "LR-062",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-H239585",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_239585-cn.html · 文集P130 流日飞化",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "unsupported_branch_notice",
+          "branch": "daily_stem_sihua_judgment"
+        }
+      ],
+      "temporal_scope": [
+        "daily"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "unsupported_branch_notice",
+          "branch": "daily_stem_sihua_judgment"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "DAILY_STEM_SIHUA_UNKNOWN",
+          "polarity": "unsupported"
+        }
+      ],
+      "interpretation_template": "文集P130(hot_239585) 认可「以流日之干〈用〉飞化归入流月〈体〉作断语」：本引擎运限层默认实现 `liang_p130_return`（取流日所踏原命盘宫干飞化归回流月体盘）；唯八字四柱历法流日天干飞化无梁氏原典依据，严格隔离标为 UNSUPPORTED。",
+      "validation_cases": [
+        "SYNTH-CANON-01"
+      ],
+      "implementation_status": "UNSUPPORTED",
+      "title": "历法四柱流日干飞化隔离与P130原盘宫干归流月体边界",
+      "category": "temporal_six_layers",
+      "question_links": [
+        "Q22",
+        "R11",
+        "B2"
+      ],
+      "limitations": [
+        "原盘宫干归流月体已在 temporal 引擎默认支持（liang_p130_return）；历法四柱日干飞化在梁派模式下保持隔离。"
+      ]
+    },
+    {
+      "rule_id": "LR-063",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-H117577",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_117577-cn.html · 天地人三盘 7",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "unsupported_branch_notice",
+          "branch": "hourly_stem_sihua_judgment"
+        }
+      ],
+      "temporal_scope": [
+        "daily",
+        "hourly"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "unsupported_branch_notice",
+          "branch": "hourly_stem_sihua_judgment"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "HOURLY_STEM_SIHUA_UNKNOWN",
+          "polarity": "unsupported"
+        }
+      ],
+      "interpretation_template": "梁氏公开文献仅给出流时宫位起法（流日所在宫起子时），未给出流时干飞化断语实例；流时仅提供走位定位，不伪造时辰级事件断言。",
+      "validation_cases": [
+        "SYNTH-CANON-01"
+      ],
+      "implementation_status": "UNSUPPORTED",
+      "title": "流时干四化与日时层宫职重标未决分支隔离",
+      "category": "temporal_six_layers",
+      "question_links": [
+        "Q23",
+        "Q24",
+        "R12",
+        "B3",
+        "B5"
+      ],
+      "limitations": [
+        "流日/流时重标十二宫职属工程外推，流时飞化断语无梁氏一手例证，严格隔离为 UNSUPPORTED。"
+      ]
+    },
+    {
+      "rule_id": "LR-064",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-LIANG-16",
+      "source_location": "https://www.xinyi.hk/goods-2769.html & product_cg215560-cn.html",
+      "source_evidence_type": "BOOK_TOC_ONLY",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "unsupported_branch_notice",
+          "branch": "copyrighted_book_exclusive_chapters"
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "unsupported_branch_notice",
+          "branch": "copyrighted_book_exclusive_chapters"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "COPYRIGHTED_BOOK_CHAPTERS_UNSUPPORTED",
+          "polarity": "unsupported"
+        }
+      ],
+      "interpretation_template": "仅在出版书目目录可见而官网237篇公开文献未披露具体条件之纸本专章，严格遵守版权与证据纪律，标记为 UNSUPPORTED 绝不凭目录臆造规则。",
+      "validation_cases": [
+        "SYNTH-CANON-01"
+      ],
+      "implementation_status": "UNSUPPORTED",
+      "title": "《道藏飞秘》《十二宫六七二象》未公开纸本专章隔离边界",
+      "category": "four_transformations",
+      "question_links": [
+        "Q39",
+        "Q40"
+      ],
+      "limitations": [
+        "书籍目录不构成规则实现依据；未合法取得公开授权全文之章节保持显式隔离。"
+      ]
+    },
+    {
+      "rule_id": "LR-065",
+      "school_id": "liang",
+      "rule_version": "1.1.0",
+      "source_id": "SRC-2A-H251932",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_251932-cn.html · P150 & P49",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "fact_in",
+          "target": "sun_moon_brightness",
+          "values": [
+            "庙",
+            "旺",
+            "陷",
+            "不"
+          ]
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "fact_in",
+          "target": "sun_moon_brightness",
+          "values": [
+            "庙",
+            "旺",
+            "陷",
+            "不"
+          ]
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-001",
+        "LR-003"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_FULL_237",
+      "conclusions": [
+        {
+          "code": "SUN_MOON_BRIGHTNESS_CALIBRATION",
+          "polarity": "structural"
+        }
+      ],
+      "interpretation_template": "梁派诸星皆不用三合庙旺利陷，唯独【太阳、太阴】必审日月明暗得辉与落陷失辉（P150）：{detail}。",
+      "validation_cases": [
+        "LIANG-CASE-P121",
+        "LIANG-CASE-P131-P132"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "唯独太阳太阴审庙旺失辉（P150日月明暗校准律）",
+      "category": "star_calibration",
+      "question_links": [],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-066",
+      "school_id": "liang",
+      "rule_version": "1.1.0",
+      "source_id": "SRC-2A-H152165",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_152165-cn.html · P6 & P141",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "ti_yong_relation",
+          "subtype": "ming_vs_fude_ji"
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [
+        "命宫",
+        "福德"
+      ],
+      "use_palaces": [
+        "夫妻",
+        "迁移",
+        "父母"
+      ],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "ti_yong_relation",
+          "subtype": "ming_vs_fude_ji"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-004",
+        "LR-032"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_FULL_237",
+      "conclusions": [
+        {
+          "code": "MING_VS_FUDE_JI_TEMPERAMENT",
+          "polarity": "opposing"
+        }
+      ],
+      "interpretation_template": "{detail}",
+      "validation_cases": [
+        "LIANG-CASE-P141"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "命忌甘愿执情与福德忌偏执烈性之别",
+      "category": "mixed_and_personality",
+      "question_links": [],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-067",
+      "school_id": "liang",
+      "rule_version": "1.1.0",
+      "source_id": "SRC-2A-H155393",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_155393-cn.html · P15 & P70",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "trine_group_sit_shine",
+          "subtype": "great_wealth_from_heaven"
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [
+        "田宅",
+        "兄弟",
+        "疾厄"
+      ],
+      "use_palaces": [
+        "福德",
+        "夫妻",
+        "迁移"
+      ],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "trine_group_sit_shine",
+          "subtype": "great_wealth_from_heaven"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-015",
+        "LR-016",
+        "LR-049"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_FULL_237",
+      "conclusions": [
+        {
+          "code": "GREAT_WEALTH_FROM_HEAVEN",
+          "polarity": "supporting"
+        }
+      ],
+      "interpretation_template": "田宅三方与福德三方交会吉化，且汇聚偏财星（破军/贪狼/廉贞）禄权达 {count} 重：{detail}。",
+      "validation_cases": [
+        "LIANG-CASE-P59-MASTER",
+        "LIANG-CASE-P121"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "大富由天（田宅三方交会福德三方偏财三星禄权）",
+      "category": "wealth_and_career",
+      "question_links": [],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-068",
+      "school_id": "liang",
+      "rule_version": "1.1.0",
+      "source_id": "SRC-2A-H157097",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_157097-cn.html · P16",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "ti_yong_relation",
+          "subtype": "wealth_storage_direction"
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [
+        "田宅",
+        "兄弟"
+      ],
+      "use_palaces": [
+        "财帛"
+      ],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "ti_yong_relation",
+          "subtype": "wealth_storage_direction"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-032",
+        "LR-049"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_FULL_237",
+      "conclusions": [
+        {
+          "code": "WEALTH_STORAGE_DIRECTIONALITY",
+          "polarity": "conditional"
+        }
+      ],
+      "interpretation_template": "{detail}",
+      "validation_cases": [
+        "LIANG-CASE-P59-MASTER"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "财库顺聚积富与逆散退财律（财兄田方向性）",
+      "category": "wealth_and_career",
+      "question_links": [],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-069",
+      "school_id": "liang",
+      "rule_version": "1.1.0",
+      "source_id": "SRC-2A-H158942",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_158942-cn.html · P19",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "ti_yong_relation",
+          "subtype": "frugal_vs_stingy_wuqu"
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [
+        "福德",
+        "财帛"
+      ],
+      "use_palaces": [
+        "田宅",
+        "兄弟",
+        "疾厄",
+        "迁移",
+        "父母"
+      ],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "ti_yong_relation",
+          "subtype": "frugal_vs_stingy_wuqu"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-008",
+        "LR-032"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_FULL_237",
+      "conclusions": [
+        {
+          "code": "FRUGAL_VS_STINGY_WUQU",
+          "polarity": "conditional"
+        }
+      ],
+      "interpretation_template": "{detail}",
+      "validation_cases": [
+        "P59"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "节俭守成与福德武曲忌吝啬浪费辨",
+      "category": "wealth_and_career",
+      "question_links": [],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-070",
+      "school_id": "liang",
+      "rule_version": "1.1.0",
+      "source_id": "SRC-2A-H165380",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_165380-cn.html · P41",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "ti_yong_relation",
+          "subtype": "spouse_separation_distance"
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [
+        "夫妻",
+        "仆役"
+      ],
+      "use_palaces": [
+        "田宅",
+        "疾厄",
+        "迁移"
+      ],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "ti_yong_relation",
+          "subtype": "spouse_separation_distance"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-029",
+        "LR-045"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_FULL_237",
+      "conclusions": [
+        {
+          "code": "SPOUSE_SEPARATION_DISTANCE",
+          "polarity": "opposing"
+        }
+      ],
+      "interpretation_template": "{detail}",
+      "validation_cases": [
+        "P59"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "夫妻聚少离多（田宅疾厄冲破交友配偶疾厄位）",
+      "category": "marriage_and_relatives",
+      "question_links": [],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-071",
+      "school_id": "liang",
+      "rule_version": "1.1.0",
+      "source_id": "SRC-2A-H170712",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_170712-cn.html · P51",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "same_star_lu_ji",
+          "subtype": "remarriage_vs_dual_spouse"
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [
+        "夫妻"
+      ],
+      "use_palaces": [
+        "田宅",
+        "父母",
+        "命宫"
+      ],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "same_star_lu_ji",
+          "subtype": "remarriage_vs_dual_spouse"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-031",
+        "LR-037"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_FULL_237",
+      "conclusions": [
+        {
+          "code": "REMARRIAGE_VS_DUAL_SPOUSE",
+          "polarity": "opposing"
+        }
+      ],
+      "interpretation_template": "{detail}",
+      "validation_cases": [
+        "LIANG-CASE-P24"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "一屋双妻齐人福与分段离婚再婚命之严格区分",
+      "category": "marriage_and_relatives",
+      "question_links": [],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-072",
+      "school_id": "liang",
+      "rule_version": "1.1.0",
+      "source_id": "SRC-2A-H172548",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_172548-cn.html · P56 & P30",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "same_palace_ji_convergence",
+          "min_ji": 2,
+          "scope": "six_relatives"
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "same_palace_ji_convergence",
+          "min_ji": 2,
+          "scope": "six_relatives"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-028",
+        "LR-033",
+        "LR-050"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_FULL_237",
+      "conclusions": [
+        {
+          "code": "SIX_RELATIVES_DOUBLE_JI_FIVE_OMENS",
+          "polarity": "opposing"
+        }
+      ],
+      "interpretation_template": "六亲宫位见双忌以上坐或冲（共检出 {count} 处：{detail}），按梁氏P30/P56铁律主该亲易应五象之一：促寿伤亡、个性异于常人、思想行为扭曲、破相、或人生大起大落。",
+      "validation_cases": [
+        "LIANG-CASE-P30",
+        "LIANG-CASE-P56",
+        "LIANG-CASE-P71"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "六亲借宫逢双忌以上坐冲五凶应象律",
+      "category": "marriage_and_relatives",
+      "question_links": [],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-073",
+      "school_id": "liang",
+      "rule_version": "1.1.0",
+      "source_id": "SRC-2A-H117573",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_117573-cn.html · 斗数一得1",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "same_palace_ji_convergence",
+          "min_ji": 3,
+          "scope": "jie_vs_fumu"
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [
+        "疾厄",
+        "父母"
+      ],
+      "use_palaces": [
+        "福德",
+        "迁移",
+        "子女"
+      ],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "same_palace_ji_convergence",
+          "min_ji": 3,
+          "scope": "jie_vs_fumu"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-028",
+        "LR-033"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_FULL_237",
+      "conclusions": [
+        {
+          "code": "JIE_SIT_VS_FUMU_CLASH_ORGAN",
+          "polarity": "opposing"
+        }
+      ],
+      "interpretation_template": "{detail}",
+      "validation_cases": [
+        "P59"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "多忌坐疾厄久病卧床 vs 多忌聚父母冲疾厄急症或摘除器官辨",
+      "category": "health_and_longevity",
+      "question_links": [],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-074",
+      "school_id": "liang",
+      "rule_version": "1.1.0",
+      "source_id": "SRC-2A-H243370",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_243370-cn.html · P132",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "self_hua_count_gte",
+          "palace": "疾厄",
+          "hua": "忌",
+          "min_count": 1
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [
+        "疾厄"
+      ],
+      "use_palaces": [
+        "子女",
+        "福德",
+        "财帛"
+      ],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "self_hua_count_gte",
+          "palace": "疾厄",
+          "hua": "忌",
+          "min_count": 1
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-005",
+        "LR-031",
+        "LR-033"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_FULL_237",
+      "conclusions": [
+        {
+          "code": "JIE_SELF_JI_ORGAN_REMOVAL",
+          "polarity": "opposing"
+        }
+      ],
+      "interpretation_template": "{detail}",
+      "validation_cases": [
+        "LIANG-CASE-P131-P132"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "疾厄自化忌出逢多忌开刀摘除组织器官与速终律（P132太阳巨门廉贞）",
+      "category": "health_and_longevity",
+      "question_links": [],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-075",
+      "school_id": "liang",
+      "rule_version": "1.1.0",
+      "source_id": "SRC-2A-H205411",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_205411-cn.html · P78",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "ti_yong_relation",
+          "subtype": "self_harm_three_conditions"
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [
+        "命宫",
+        "疾厄",
+        "福德"
+      ],
+      "use_palaces": [
+        "迁移",
+        "子女"
+      ],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "ti_yong_relation",
+          "subtype": "self_harm_three_conditions"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-033",
+        "LR-035"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_FULL_237",
+      "conclusions": [
+        {
+          "code": "SELF_HARM_AND_THREE_LU_RESCUE",
+          "polarity": "opposing"
+        }
+      ],
+      "interpretation_template": "{detail}",
+      "validation_cases": [
+        "P59"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "轻生自残三要件与命疾福三禄救应不死律",
+      "category": "health_and_longevity",
+      "question_links": [],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-076",
+      "school_id": "liang",
+      "rule_version": "1.1.0",
+      "source_id": "SRC-2A-H121001",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_121001-cn.html · 眼疾反覆发作",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "same_star_lu_ji",
+          "subtype": "recurrent_eye_disease"
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [
+        "疾厄",
+        "命宫",
+        "父母"
+      ],
+      "use_palaces": [
+        "福德",
+        "迁移",
+        "兄弟"
+      ],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "same_star_lu_ji",
+          "subtype": "recurrent_eye_disease"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-037",
+        "LR-065"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_FULL_237",
+      "conclusions": [
+        {
+          "code": "RECURRENT_EYE_DISEASE",
+          "polarity": "opposing"
+        }
+      ],
+      "interpretation_template": "{detail}",
+      "validation_cases": [
+        "P59"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "眼疾反覆发作（健康六宫太阳太阴多忌逢同星禄）",
+      "category": "health_and_longevity",
+      "question_links": [],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-077",
+      "school_id": "liang",
+      "rule_version": "1.1.0",
+      "source_id": "SRC-2A-H118520",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_118520-cn.html · 命理小教室",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "ti_yong_relation",
+          "subtype": "hearing_and_speech_delay"
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [
+        "疾厄",
+        "迁移",
+        "父母"
+      ],
+      "use_palaces": [
+        "命宫",
+        "福德"
+      ],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "ti_yong_relation",
+          "subtype": "hearing_and_speech_delay"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-008",
+        "LR-033"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_FULL_237",
+      "conclusions": [
+        {
+          "code": "HEARING_LOSS_AND_SPEECH_DELAY",
+          "polarity": "opposing"
+        }
+      ],
+      "interpretation_template": "{detail}",
+      "validation_cases": [
+        "P59"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "重听耳聋（天同多忌忌出无禄）与幼年语迟木讷辨（巨门多忌）",
+      "category": "health_and_longevity",
+      "question_links": [],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-078",
+      "school_id": "liang",
+      "rule_version": "1.1.0",
+      "source_id": "SRC-2A-H137525",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_137525-cn.html · 孝子与失智症",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "ti_yong_relation",
+          "subtype": "dementia_and_filial_piety"
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [
+        "命宫",
+        "父母",
+        "疾厄"
+      ],
+      "use_palaces": [
+        "福德",
+        "迁移"
+      ],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "ti_yong_relation",
+          "subtype": "dementia_and_filial_piety"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-008",
+        "LR-032",
+        "LR-033"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_FULL_237",
+      "conclusions": [
+        {
+          "code": "DEMENTIA_AND_FILIAL_PIETY_TYPES",
+          "polarity": "conditional"
+        }
+      ],
+      "interpretation_template": "{detail}",
+      "validation_cases": [
+        "P59"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "老年失智症（机昌曲多忌忌出）与真孝/无奈孝/愚孝三分律",
+      "category": "health_and_longevity",
+      "question_links": [],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-079",
+      "school_id": "liang",
+      "rule_version": "1.1.0",
+      "source_id": "SRC-2A-H121665",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_121665-cn.html & hot_124445-cn.html",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "ti_yong_relation",
+          "subtype": "impulse_vs_chaste"
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [
+        "命宫",
+        "疾厄",
+        "福德"
+      ],
+      "use_palaces": [
+        "迁移",
+        "父母",
+        "子女"
+      ],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "ti_yong_relation",
+          "subtype": "impulse_vs_chaste"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-008",
+        "LR-040"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_FULL_237",
+      "conclusions": [
+        {
+          "code": "IMPULSE_PEACH_VS_LIUXIAHUI",
+          "polarity": "conditional"
+        }
+      ],
+      "interpretation_template": "{detail}",
+      "validation_cases": [
+        "P59"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "性格三宫桃花暗曜忌出加权失控 vs 柳下惠清敛格",
+      "category": "mixed_and_personality",
+      "question_links": [],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-080",
+      "school_id": "liang",
+      "rule_version": "1.1.0",
+      "source_id": "SRC-2A-H121775",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_121775-cn.html · 周玉蔻大炮性格",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "same_palace_hua_pair",
+          "subtype": "outspoken_cannon_fude"
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [
+        "福德"
+      ],
+      "use_palaces": [
+        "迁移",
+        "父母",
+        "仆役"
+      ],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "same_palace_hua_pair",
+          "subtype": "outspoken_cannon_fude"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-008",
+        "LR-041"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_FULL_237",
+      "conclusions": [
+        {
+          "code": "OUTSPOKEN_CANNON_TEMPERAMENT",
+          "polarity": "conditional"
+        }
+      ],
+      "interpretation_template": "{detail}",
+      "validation_cases": [
+        "P59"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "不平则鸣大炮性格（福德权忌入迁父逢交友同星禄喝彩）",
+      "category": "mixed_and_personality",
+      "question_links": [],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-081",
+      "school_id": "liang",
+      "rule_version": "1.1.0",
+      "source_id": "SRC-2A-H225798",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_225798-cn.html · 收藏嗜好",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "same_star_lu_ji",
+          "subtype": "tanlang_collector_hobby"
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [
+        "命宫",
+        "疾厄",
+        "福德"
+      ],
+      "use_palaces": [
+        "田宅"
+      ],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "same_star_lu_ji",
+          "subtype": "tanlang_collector_hobby"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-038"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_FULL_237",
+      "conclusions": [
+        {
+          "code": "TANLANG_COLLECTOR_HOBBY",
+          "polarity": "supporting"
+        }
+      ],
+      "interpretation_template": "{detail}",
+      "validation_cases": [
+        "P59"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "贪狼同星禄忌收藏嗜好格（古董字画雅玩成癖）",
+      "category": "mixed_and_personality",
+      "question_links": [],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-082",
+      "school_id": "liang",
+      "rule_version": "1.1.0",
+      "source_id": "SRC-2A-H233371",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_233371-cn.html · P123 星性杂谈",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "fact_exists",
+          "target": "soul_longevity_or_horse_stars"
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [
+        "命宫"
+      ],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "fact_exists",
+          "target": "soul_longevity_or_horse_stars"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-001"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_FULL_237",
+      "conclusions": [
+        {
+          "code": "LONGEVITY_LATE_BLOOM_AND_NIGHT_OWL",
+          "polarity": "structural"
+        }
+      ],
+      "interpretation_template": "{detail}",
+      "validation_cases": [
+        "LIANG-CASE-P71",
+        "LIANG-CASE-P141"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "五寿星坐命不发少年与六驿马坐命作息日夜颠倒律",
+      "category": "star_calibration",
+      "question_links": [],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-083",
+      "school_id": "liang",
+      "rule_version": "1.1.0",
+      "source_id": "SRC-2A-H212499",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_212499-cn.html · P82 & P100 & hot_117577",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "gongzong_pair_active",
+          "subtype": "six_relatives_full_borrowing"
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "gongzong_pair_active",
+          "subtype": "six_relatives_full_borrowing"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-050",
+        "LR-051"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_FULL_237",
+      "conclusions": [
+        {
+          "code": "SIX_RELATIVES_BORROWED_PALACE_SYSTEM",
+          "polarity": "structural"
+        }
+      ],
+      "interpretation_template": "六亲全序借宫（父=父母、母=兄弟、祖父=福德、祖母=命宫、诸兄顺数兄夫子、诸姐逆数父福田、诸子顺数子财疾、诸女逆数兄命父）已全盘立极推演，共定位 {count} 位亲属宫职并归回原盘定吉凶。",
+      "validation_cases": [
+        "LIANG-CASE-P56",
+        "LIANG-CASE-P71"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "六亲全序顺逆借盘立太极与飞化归回原盘律",
+      "category": "marriage_and_relatives",
+      "question_links": [],
+      "limitations": []
+    },
+    {
+      "rule_id": "LR-084",
+      "school_id": "liang",
+      "rule_version": "1.1.0",
+      "source_id": "SRC-2A-H495045",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_495045-cn.html · 双胞胎 & P3",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "gongzong_pair_active",
+          "subtype": "twins_borrowed_brother_palace"
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "gongzong_pair_active",
+          "subtype": "twins_borrowed_brother_palace"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-051",
+        "LR-083"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_FULL_237",
+      "conclusions": [
+        {
+          "code": "TWINS_BORROWED_PALACE_DOCTRINE",
+          "polarity": "structural"
+        }
+      ],
+      "interpretation_template": "双胞胎同盘不同命（hot_495045）：未传入双胞胎标记时为 NOT_APPLICABLE；启用时先验明本盘归属，另一胎按「双胞兄弟无兄借兄弟宫、有兄借夫妻宫；双胞姊妹无姐借父母宫、有姐借福德宫；龙凤胎先验盘定主」立太极重布十二宫，飞化归回原盘。",
+      "validation_cases": [
+        "P59"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "双胞胎四路分派借宫推命律（hot_495045）",
+      "category": "marriage_and_relatives",
+      "question_links": [],
+      "limitations": [
+        "普通单胎命盘默认返回 NOT_APPLICABLE，传入 twin_mode 参数时按性别与有无同性兄姐四路精确分派。"
+      ]
+    },
+    {
+      "rule_id": "LR-085",
+      "school_id": "liang",
+      "rule_version": "1.1.0",
+      "source_id": "SRC-2A-H228785",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_228785-cn.html · P48 & P118 & P121",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "trine_group_sit_shine",
+          "subtype": "ziwei_yangzhai_sectors"
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [
+        "田宅",
+        "命宫"
+      ],
+      "use_palaces": [
+        "福德",
+        "财帛"
+      ],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "trine_group_sit_shine",
+          "subtype": "ziwei_yangzhai_sectors"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-032",
+        "LR-049"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_FULL_237",
+      "conclusions": [
+        {
+          "code": "ZIWEI_YANGZHAI_12_SECTORS",
+          "polarity": "structural"
+        }
+      ],
+      "interpretation_template": "斗数阳宅方位（P48/P118定性动阳禄权立向、静阴单忌坐山，P121向生年忌致病破耗实例；多忌禁向阈值按「二忌为病」工程化映射）：动阳吉方【{yang_dirs}】，静阴坐山方【{yin_dirs}】，忌冲禁向方【{taboo_dirs}】。",
+      "validation_cases": [
+        "LIANG-CASE-P121"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "斗数阳宅十二方位动阳禄权纳气、静阴单忌坐山堪舆律",
+      "category": "environment_and_yangzhai",
+      "question_links": [],
+      "limitations": [
+        "P48/P118给出阴阳动静定性法则，P121给出向生年忌致凶实例；坐/冲>=2忌禁向系结合梁派「二忌为病」通则之工程化量化实现。"
+      ]
+    },
+    {
+      "rule_id": "LR-086",
+      "school_id": "liang",
+      "rule_version": "1.1.0",
+      "source_id": "SRC-2A-H206818",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_206818-cn.html · P66 & P67 & P93",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "ti_yong_relation",
+          "subtype": "complete_question_selection_matrix"
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "ti_yong_relation",
+          "subtype": "complete_question_selection_matrix"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-044",
+        "LR-045"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_FULL_237",
+      "conclusions": [
+        {
+          "code": "COMPLETE_QUESTION_SELECTION_MATRIX",
+          "polarity": "structural"
+        }
+      ],
+      "interpretation_template": "已完备建立梁派公开文集全部 {count} 项专项论事必要相关宫位矩阵（涵盖置产、婚离、官非、穷通、灾劫、福寿夭、考试、竞选、投机、宗亲、姻亲、修行、社会地位、升迁）。",
+      "validation_cases": [
+        "P59"
+      ],
+      "implementation_status": "VERIFIED",
+      "title": "二十四项专项问事必要宫位完备选宫矩阵（P66/P67/P70/P93/P107）",
+      "category": "ti_yong_and_selection",
+      "question_links": [],
+      "limitations": []
+    }
+  ],
+  "total_rules": 86
+}

@@ -1,0 +1,94 @@
+{
+  "generated_at": "2026-12-02T17:16:46+0800",
+  "engine_version": "1.0.0",
+  "ruleset_version": "2026.12.02.2",
+  "hardware": {
+    "os": "macOS-26.7.1-arm64-arm-64bit-Mach-O",
+    "arch": "arm64",
+    "cpu": "Apple M4",
+    "unified_memory": "16 GB",
+    "python_version": "3.13.14"
+  },
+  "cold_start_ms": 378.29,
+  "warm_start": {
+    "samples": 5,
+    "min_ms": 60.819,
+    "p50_ms": 62.09,
+    "p95_ms": 64.281,
+    "p99_ms": 64.281,
+    "max_ms": 64.281
+  },
+  "cached_palace_switch_http": {
+    "samples": 120,
+    "min_ms": 2.843,
+    "p50_ms": 2.973,
+    "p95_ms": 3.161,
+    "p99_ms": 3.963,
+    "max_ms": 4.236
+  },
+  "cached_interpretation_http": {
+    "samples": 60,
+    "min_ms": 0.45,
+    "p50_ms": 0.489,
+    "p95_ms": 0.533,
+    "p99_ms": 0.54,
+    "max_ms": 0.543
+  },
+  "uncached_full_bundle": {
+    "samples": 20,
+    "min_ms": 36.786,
+    "p50_ms": 42.18,
+    "p95_ms": 59.099,
+    "p99_ms": 331.628,
+    "max_ms": 331.628
+  },
+  "one_year_daily_scan": {
+    "samples": 5,
+    "min_ms": 3.421,
+    "p50_ms": 111.915,
+    "p95_ms": 173.629,
+    "p99_ms": 173.629,
+    "max_ms": 173.629
+  },
+  "one_year_hourly_scan_8760h": {
+    "samples": 5,
+    "min_ms": 5.352,
+    "p50_ms": 10.199,
+    "p95_ms": 10.665,
+    "p99_ms": 10.665,
+    "max_ms": 10.665
+  },
+  "memory_and_storage": {
+    "peak_rss_mb": 171.36,
+    "sqlite_db_bytes_after_21_bundles": 3981312,
+    "sqlite_db_kb": 3888.0,
+    "cache_stats": {
+      "db_path": "/var/folders/v0/3q44zkh57j19pst_nnx7bb1w0000gn/T/ziwei-bench-vyj5wwpk/bench.sqlite3",
+      "schema_version": 2,
+      "entries": 21,
+      "raw_bytes_total": 44393174,
+      "compressed_bytes_total": 6559970,
+      "session_hits": 11,
+      "session_misses": 21,
+      "hit_rate": 0.3438
+    }
+  },
+  "inference_and_mcp_efficiency": {
+    "local_ui_cli_llm_tokens": 0,
+    "evaluated_rule_count_per_chart": 86,
+    "avg_proof_and_evidence_nodes": 138,
+    "mcp_analyze_compact_chars": 4500,
+    "mcp_analyze_pretty_chars": 5681,
+    "mcp_analyze_estimated_tokens": 2556
+  },
+  "acceptance_gates": {
+    "cold_start_le_2000ms": true,
+    "cached_palace_switch_p95_le_100ms": true,
+    "cached_interpretation_p95_le_200ms": true,
+    "uncached_full_bundle_p95_le_1000ms": true,
+    "year_daily_scan_p95_le_1000ms": true,
+    "year_hourly_scan_p95_le_5000ms": true,
+    "mcp_analyze_within_1000_to_3000_tokens": true
+  },
+  "all_gates_passed": true
+}

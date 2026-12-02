@@ -1,0 +1,39 @@
+{
+  "sources": {
+    "fate-bench": {
+      "questions": 274,
+      "normalized_questions_with_options": 274
+    },
+    "MingLi-Bench": {
+      "questions": 160,
+      "normalized_questions_with_options": 160
+    },
+    "BaziQA": {
+      "questions": 555,
+      "normalized_questions_with_options": 554
+    }
+  },
+  "comparisons": [
+    {
+      "sources": [
+        "fate-bench",
+        "MingLi-Bench"
+      ],
+      "exact_signatures_in_common": 134,
+      "labels_share_answer_text": 134
+    },
+    {
+      "sources": [
+        "fate-bench",
+        "BaziQA"
+      ],
+      "exact_signatures_in_common": 0
+    }
+  ],
+  "policy": "题面及选项文字去标点后匹配；未命中及简繁差异留待人工，不自动计为独立命例或公式。无出生字段或题目原文进入本审计结果。",
+  "revisions": {
+    "MingLi-Bench": "b7433280fd86d7a7c27debbc47d0303c218f0bfd",
+    "BaziQA": "3bad3deaa5aa3a191c9c68b4d8b17f46decff45e"
+  },
+  "local_fate_sha256": "0b944ae3ddc92fbdf8ad1bf7d9a7a6c18a9b65302f552f611b38f935b8bd2d86"
+}

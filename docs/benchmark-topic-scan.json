@@ -1,0 +1,49 @@
+{
+  "format": "0.11.0/2026.11.29.2/3",
+  "component": "topic_engine + horizon.topic_query",
+  "platform": "macOS-26.7.1-arm64-arm-64bit-Mach-O",
+  "python": "3.13.14",
+  "chart": "synthetic 2000-06-15 12:00 \u5973",
+  "days": 29220,
+  "topics": 12,
+  "iterations": 20,
+  "sample_slots": 1812,
+  "natal_kernel_ms_per_chart": {
+    "p50": 0.000667001586407423,
+    "p95": 3.0087920022197068,
+    "max": 3.0087920022197068,
+    "mean": 0.15112290129764006
+  },
+  "persist_80yr_seconds": 25.196423000001232,
+  "slot_activation_ms": {
+    "p50": 1.8069795041810721,
+    "p95": 3.309374995296821,
+    "max": 9.711041988339275,
+    "mean": 1.8672065265246314
+  },
+  "activation_hits": 1770,
+  "range_query_ms": {
+    "p50": 14.186832995619625,
+    "p95": 23.49412499461323,
+    "max": 23.49412499461323,
+    "mean": 14.443961833118616
+  },
+  "range_query_totals": {
+    "self": 26082,
+    "wealth": 28590,
+    "career": 29216,
+    "marriage": 28413,
+    "children": 29170,
+    "home": 28532,
+    "friends": 28465,
+    "siblings": 27295,
+    "health": 29214,
+    "travel": 26082,
+    "spirit": 25306,
+    "elders": 29184
+  },
+  "query_note": "range_query \u4e3a SQLite \u7d22\u5f15\u5c42\u4e3b\u9898\u5bab\u4f4d\u5339\u914d\uff1b\u5b8c\u6574\u5355\u69fd\u7b26\u53f7\u6838\u89c1 slot_activation\u3002",
+  "llm_calls": 0,
+  "peak_rss_bytes": 48922624,
+  "database_bytes": 462573568
+}

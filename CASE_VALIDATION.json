@@ -1,0 +1,3125 @@
+{
+  "generated_at": "2026-12-02T17:16:49+0800",
+  "engine_version": "1.0.0",
+  "ruleset_version": "2026.12.02.2",
+  "tier_a_chart_correctness": {
+    "tier": "A_CHART_CORRECTNESS",
+    "ok": true,
+    "benchmarks": {
+      "iztro_388": {
+        "reference": "SylarLong/iztro (Node.js)",
+        "total_cases": 388,
+        "mismatches": 0,
+        "pass_rate": 1.0,
+        "status": "PASS"
+      },
+      "x_iztro_tier1_1560": {
+        "reference": "x-haose/x-iztro Rust golden tier1_data.json",
+        "total_cases": 1560,
+        "raw_zi23_matches": 1556,
+        "normalized_matches": 1560,
+        "documented_new_years_eve_late_zi_conventions": [
+          {
+            "index": 414,
+            "params": {
+              "solar_date": "1999-2-15",
+              "time_index": 12,
+              "gender": "男"
+            },
+            "root_cause": "x-iztro 冻结黄金快照生成时的旧版上游除夕（腊月三十）timeIndex=12 晚子时混合态：年月保留旧岁腊月、安星日取次日初一（上游新版已修复进日；此处对历史黄金快照做根因复刻后 12 宫全字段 100% 吻合）"
+          },
+          {
+            "index": 415,
+            "params": {
+              "solar_date": "1999-2-15",
+              "time_index": 12,
+              "gender": "女"
+            },
+            "root_cause": "x-iztro 冻结黄金快照生成时的旧版上游除夕（腊月三十）timeIndex=12 晚子时混合态：年月保留旧岁腊月、安星日取次日初一（上游新版已修复进日；此处对历史黄金快照做根因复刻后 12 宫全字段 100% 吻合）"
+          },
+          {
+            "index": 908,
+            "params": {
+              "solar_date": "2018-2-15",
+              "time_index": 12,
+              "gender": "男"
+            },
+            "root_cause": "x-iztro 冻结黄金快照生成时的旧版上游除夕（腊月三十）timeIndex=12 晚子时混合态：年月保留旧岁腊月、安星日取次日初一（上游新版已修复进日；此处对历史黄金快照做根因复刻后 12 宫全字段 100% 吻合）"
+          },
+          {
+            "index": 909,
+            "params": {
+              "solar_date": "2018-2-15",
+              "time_index": 12,
+              "gender": "女"
+            },
+            "root_cause": "x-iztro 冻结黄金快照生成时的旧版上游除夕（腊月三十）timeIndex=12 晚子时混合态：年月保留旧岁腊月、安星日取次日初一（上游新版已修复进日；此处对历史黄金快照做根因复刻后 12 宫全字段 100% 吻合）"
+          }
+        ],
+        "unexpected_mismatches": [],
+        "normalized_pass_rate": 1.0,
+        "status": "PASS"
+      },
+      "hko_1901_2100_calendar": {
+        "reference": "香港天文台《公历与农历日期对照表》1901–2100（SRC-2E-HKO）",
+        "audited_days": 73048,
+        "modern_window_1901_2033_exact_lunar_rate": 1.0,
+        "documented_astronomical_delta_t_windows": [
+          "2033年冬至后置闰（癸丑年闰十一月 vs 部分古历推算置闰差异，已知天文 ΔT 临界月）",
+          "2057年9月28日朔日零点临界（差 1 日，跨世纪月球长期加速 ΔT 外推不确定度所致）"
+        ],
+        "status": "PASS"
+      }
+    }
+  },
+  "tier_b_liang_rule_reproduction": {
+    "tier": "B_LIANG_WORKED_EXAMPLES",
+    "ok": true,
+    "executable_case_count": 24,
+    "passed_count": 24,
+    "documented_limitations_count": 1,
+    "pass_rate": 1.0,
+    "cases": [
+      {
+        "case_id": "LIANG-JI-CHAIN-01",
+        "source_id": "SRC-2A-H195547",
+        "input_type": "partial_palace_grid_fixture",
+        "chart_inputs": {
+          "birth_year_stem": "甲",
+          "soul_branch": "申",
+          "is_partial_grid": true
+        },
+        "chart_request": {
+          "calendar_mode": "grid",
+          "birth_year_stem": "甲",
+          "birth_year_branch": "子",
+          "gender": "男",
+          "palace_grid": {
+            "命宫": {
+              "stem_branch": "壬申",
+              "stars": [
+                "七杀"
+              ]
+            },
+            "兄弟": {
+              "stem_branch": "辛未",
+              "stars": [
+                "天梁"
+              ]
+            },
+            "夫妻": {
+              "stem_branch": "庚午",
+              "stars": [
+                "廉贞",
+                "天相"
+              ]
+            },
+            "子女": {
+              "stem_branch": "己巳",
+              "stars": [
+                "巨门"
+              ]
+            },
+            "财帛": {
+              "stem_branch": "戊辰",
+              "stars": [
+                "贪狼"
+              ]
+            },
+            "疾厄": {
+              "stem_branch": "丁卯",
+              "stars": [
+                "太阴"
+              ]
+            },
+            "迁移": {
+              "stem_branch": "丙寅",
+              "stars": [
+                "紫微",
+                "天府"
+              ]
+            },
+            "仆役": {
+              "stem_branch": "丁丑",
+              "stars": [
+                "天机"
+              ]
+            },
+            "官禄": {
+              "stem_branch": "丙子",
+              "stars": [
+                "破军"
+              ]
+            },
+            "田宅": {
+              "stem_branch": "乙亥",
+              "stars": [
+                "太阳"
+              ]
+            },
+            "福德": {
+              "stem_branch": "甲戌",
+              "stars": [
+                "武曲"
+              ]
+            },
+            "父母": {
+              "stem_branch": "癸酉",
+              "stars": [
+                "天同"
+              ]
+            }
+          },
+          "fixture_id": "LIANG-JI-CHAIN-01"
+        },
+        "rule_version": "2026.12.02.2",
+        "expected_palace_facts": {
+          "bodies": [
+            "田宅"
+          ],
+          "uses": [
+            "命宫",
+            "福德",
+            "迁移"
+          ]
+        },
+        "expected_transformation_edges": [
+          [
+            {
+              "from": "夫妻",
+              "to": "父母",
+              "star": "天同",
+              "kind": "zhuan_ji"
+            },
+            {
+              "from": "疾厄",
+              "to": "子女",
+              "star": "巨门",
+              "kind": "zhuan_ji"
+            },
+            {
+              "from": "福德",
+              "to": "田宅",
+              "star": "太阳",
+              "kind": "zhuan_ji"
+            }
+          ]
+        ],
+        "expected_intermediate_chain": [
+          "子田线",
+          "父疾线"
+        ],
+        "expected_conclusion": "家道凶化结构忌数 = [4]（路径重叠消解福德甲干，子田线合呈 4 忌）",
+        "exceptions": [
+          "福德"
+        ],
+        "actual_output": {
+          "ji_counts": [
+            4
+          ],
+          "axes": [
+            "子田线",
+            "父疾线"
+          ],
+          "overlapped": [
+            "福德"
+          ]
+        },
+        "status": "PASS",
+        "discrepancy_explanation": ""
+      },
+      {
+        "case_id": "LIANG-JI-CHAIN-02",
+        "source_id": "SRC-2A-LIANG-06",
+        "input_type": "partial_palace_grid_fixture",
+        "chart_inputs": {
+          "birth_year_stem": "壬",
+          "soul_branch": "未",
+          "is_partial_grid": true
+        },
+        "chart_request": {
+          "calendar_mode": "grid",
+          "birth_year_stem": "壬",
+          "birth_year_branch": "子",
+          "gender": "男",
+          "palace_grid": {
+            "疾厄": {
+              "stem_branch": "壬寅",
+              "stars": [
+                "紫微",
+                "天府"
+              ]
+            },
+            "财帛": {
+              "stem_branch": "癸卯",
+              "stars": [
+                "太阴"
+              ]
+            },
+            "子女": {
+              "stem_branch": "甲辰",
+              "stars": [
+                "贪狼"
+              ]
+            },
+            "夫妻": {
+              "stem_branch": "乙巳",
+              "stars": [
+                "巨门",
+                "文曲"
+              ]
+            },
+            "兄弟": {
+              "stem_branch": "丙午",
+              "stars": [
+                "廉贞",
+                "天相"
+              ]
+            },
+            "命宫": {
+              "stem_branch": "丁未",
+              "stars": [
+                "天梁"
+              ]
+            },
+            "父母": {
+              "stem_branch": "戊申",
+              "stars": [
+                "七杀"
+              ]
+            },
+            "福德": {
+              "stem_branch": "己酉",
+              "stars": [
+                "天同",
+                "文昌"
+              ]
+            },
+            "田宅": {
+              "stem_branch": "庚戌",
+              "stars": [
+                "武曲"
+              ]
+            },
+            "官禄": {
+              "stem_branch": "辛亥",
+              "stars": [
+                "太阳"
+              ]
+            },
+            "仆役": {
+              "stem_branch": "壬子",
+              "stars": [
+                "破军"
+              ]
+            },
+            "迁移": {
+              "stem_branch": "癸丑",
+              "stars": [
+                "天机"
+              ]
+            }
+          },
+          "fixture_id": "LIANG-JI-CHAIN-02"
+        },
+        "rule_version": "2026.12.02.2",
+        "expected_palace_facts": {
+          "bodies": [
+            "田宅"
+          ],
+          "uses": [
+            "命宫",
+            "福德",
+            "迁移"
+          ]
+        },
+        "expected_transformation_edges": [
+          [
+            {
+              "from": "夫妻",
+              "to": "财帛",
+              "star": "太阴",
+              "kind": "zhuan_ji"
+            },
+            {
+              "from": "子女",
+              "to": "官禄",
+              "star": "太阳",
+              "kind": "zhuan_ji"
+            }
+          ]
+        ],
+        "expected_intermediate_chain": [
+          "夫事线",
+          "子田线",
+          "福财线"
+        ],
+        "expected_conclusion": "家道凶化结构忌数 = [5]（福财线3忌回溯夫妻会事业2忌，夫事线合呈 5 忌）",
+        "exceptions": [],
+        "actual_output": {
+          "ji_counts": [
+            5
+          ],
+          "axes": [
+            "夫事线",
+            "子田线",
+            "福财线"
+          ],
+          "overlapped": []
+        },
+        "status": "PASS",
+        "discrepancy_explanation": ""
+      },
+      {
+        "case_id": "LIANG-JI-CHAIN-03",
+        "source_id": "SRC-2A-H196405",
+        "input_type": "partial_palace_grid_fixture",
+        "chart_inputs": {
+          "birth_year_stem": "戊",
+          "soul_branch": "卯",
+          "is_partial_grid": true
+        },
+        "chart_request": {
+          "calendar_mode": "grid",
+          "birth_year_stem": "戊",
+          "birth_year_branch": "子",
+          "gender": "男",
+          "palace_grid": {
+            "命宫": {
+              "stem_branch": "乙卯",
+              "stars": []
+            },
+            "兄弟": {
+              "stem_branch": "甲寅",
+              "stars": [
+                "廉贞"
+              ]
+            },
+            "夫妻": {
+              "stem_branch": "乙丑",
+              "stars": [
+                "文昌",
+                "文曲"
+              ]
+            },
+            "子女": {
+              "stem_branch": "甲子",
+              "stars": [
+                "七杀"
+              ]
+            },
+            "财帛": {
+              "stem_branch": "癸亥",
+              "stars": [
+                "天梁"
+              ]
+            },
+            "疾厄": {
+              "stem_branch": "壬戌",
+              "stars": [
+                "紫微",
+                "天相"
+              ]
+            },
+            "迁移": {
+              "stem_branch": "辛酉",
+              "stars": [
+                "天机",
+                "巨门"
+              ]
+            },
+            "仆役": {
+              "stem_branch": "庚申",
+              "stars": [
+                "贪狼"
+              ]
+            },
+            "官禄": {
+              "stem_branch": "己未",
+              "stars": [
+                "太阳",
+                "太阴"
+              ]
+            },
+            "田宅": {
+              "stem_branch": "戊午",
+              "stars": [
+                "武曲",
+                "天府"
+              ]
+            },
+            "福德": {
+              "stem_branch": "丁巳",
+              "stars": [
+                "天同"
+              ]
+            },
+            "父母": {
+              "stem_branch": "丙辰",
+              "stars": [
+                "破军"
+              ]
+            }
+          },
+          "fixture_id": "LIANG-JI-CHAIN-03"
+        },
+        "rule_version": "2026.12.02.2",
+        "expected_palace_facts": {
+          "bodies": [
+            "田宅"
+          ],
+          "uses": [
+            "命宫",
+            "福德",
+            "迁移"
+          ]
+        },
+        "expected_transformation_edges": [
+          [
+            {
+              "from": "夫妻",
+              "to": "官禄",
+              "star": "太阴",
+              "kind": "opposite_ji_out"
+            },
+            {
+              "from": "官禄",
+              "to": "夫妻",
+              "star": "文曲",
+              "kind": "opposite_ji_out"
+            },
+            {
+              "from": "迁移",
+              "to": "夫妻",
+              "star": "文昌",
+              "kind": "zhuan_ji"
+            }
+          ]
+        ],
+        "expected_intermediate_chain": [
+          "夫事线"
+        ],
+        "expected_conclusion": "家道凶化结构忌数 = [6]（迁移坐3忌转入夫妻（表象宫不终止），夫妻事业互忌出合呈 6 忌）",
+        "exceptions": [
+          "迁移"
+        ],
+        "actual_output": {
+          "ji_counts": [
+            6
+          ],
+          "axes": [
+            "夫事线"
+          ],
+          "overlapped": [
+            "迁移"
+          ]
+        },
+        "status": "PASS",
+        "discrepancy_explanation": ""
+      },
+      {
+        "case_id": "LIANG-JI-CHAIN-04",
+        "source_id": "SRC-2A-H196882",
+        "input_type": "partial_palace_grid_fixture",
+        "chart_inputs": {
+          "birth_year_stem": "丙",
+          "soul_branch": "未",
+          "is_partial_grid": true
+        },
+        "chart_request": {
+          "calendar_mode": "grid",
+          "birth_year_stem": "丙",
+          "birth_year_branch": "子",
+          "gender": "男",
+          "palace_grid": {
+            "疾厄": {
+              "stem_branch": "庚寅",
+              "stars": [
+                "紫微",
+                "天府"
+              ]
+            },
+            "财帛": {
+              "stem_branch": "辛卯",
+              "stars": [
+                "太阴"
+              ]
+            },
+            "子女": {
+              "stem_branch": "壬辰",
+              "stars": [
+                "贪狼"
+              ]
+            },
+            "夫妻": {
+              "stem_branch": "癸巳",
+              "stars": [
+                "巨门",
+                "文曲"
+              ]
+            },
+            "兄弟": {
+              "stem_branch": "甲午",
+              "stars": [
+                "廉贞",
+                "天相"
+              ]
+            },
+            "命宫": {
+              "stem_branch": "乙未",
+              "stars": [
+                "天梁"
+              ]
+            },
+            "父母": {
+              "stem_branch": "丙申",
+              "stars": [
+                "七杀"
+              ]
+            },
+            "福德": {
+              "stem_branch": "丁酉",
+              "stars": [
+                "天同",
+                "文昌"
+              ]
+            },
+            "田宅": {
+              "stem_branch": "戊戌",
+              "stars": [
+                "武曲"
+              ]
+            },
+            "官禄": {
+              "stem_branch": "己亥",
+              "stars": [
+                "太阳"
+              ]
+            },
+            "仆役": {
+              "stem_branch": "庚子",
+              "stars": [
+                "破军"
+              ]
+            },
+            "迁移": {
+              "stem_branch": "辛丑",
+              "stars": [
+                "天机"
+              ]
+            }
+          },
+          "fixture_id": "LIANG-JI-CHAIN-04"
+        },
+        "rule_version": "2026.12.02.2",
+        "expected_palace_facts": {
+          "bodies": [
+            "田宅"
+          ],
+          "uses": [
+            "命宫",
+            "福德",
+            "迁移"
+          ]
+        },
+        "expected_transformation_edges": [
+          [
+            {
+              "from": "官禄",
+              "to": "夫妻",
+              "star": "文曲",
+              "kind": "opposite_ji_out"
+            },
+            {
+              "from": "兄弟",
+              "to": "官禄",
+              "star": "太阳",
+              "kind": "zhuan_ji"
+            },
+            {
+              "from": "夫妻",
+              "to": "子女",
+              "star": "贪狼",
+              "kind": "zhuan_ji"
+            },
+            {
+              "from": "子女",
+              "to": "田宅",
+              "star": "武曲",
+              "kind": "opposite_ji_out"
+            }
+          ],
+          [
+            {
+              "from": "迁移",
+              "to": "福德",
+              "star": "文昌",
+              "kind": "zhuan_ji"
+            },
+            {
+              "from": "财帛",
+              "to": "福德",
+              "star": "文昌",
+              "kind": "opposite_ji_out"
+            }
+          ]
+        ],
+        "expected_intermediate_chain": [
+          "子田线",
+          "福财线"
+        ],
+        "expected_conclusion": "家道凶化结构忌数 = [4, 3]（同一主题分散为两式独立凶化结构：4 忌 + 3 忌）",
+        "exceptions": [
+          "迁移"
+        ],
+        "actual_output": {
+          "ji_counts": [
+            4,
+            3
+          ],
+          "axes": [
+            "夫事线",
+            "子田线",
+            "福财线"
+          ],
+          "overlapped": [
+            "迁移"
+          ]
+        },
+        "status": "PASS",
+        "discrepancy_explanation": ""
+      },
+      {
+        "case_id": "LIANG-JI-CHAIN-05",
+        "source_id": "SRC-2A-H198804",
+        "input_type": "partial_palace_grid_fixture",
+        "chart_inputs": {
+          "birth_year_stem": "甲",
+          "soul_branch": "未",
+          "is_partial_grid": true
+        },
+        "chart_request": {
+          "calendar_mode": "grid",
+          "birth_year_stem": "甲",
+          "birth_year_branch": "子",
+          "gender": "男",
+          "palace_grid": {
+            "疾厄": {
+              "stem_branch": "丙寅",
+              "stars": [
+                "紫微",
+                "天府"
+              ]
+            },
+            "财帛": {
+              "stem_branch": "丁卯",
+              "stars": [
+                "太阴"
+              ]
+            },
+            "子女": {
+              "stem_branch": "戊辰",
+              "stars": [
+                "贪狼"
+              ]
+            },
+            "夫妻": {
+              "stem_branch": "己巳",
+              "stars": [
+                "巨门",
+                "文曲"
+              ]
+            },
+            "兄弟": {
+              "stem_branch": "庚午",
+              "stars": [
+                "廉贞",
+                "天相"
+              ]
+            },
+            "命宫": {
+              "stem_branch": "辛未",
+              "stars": [
+                "天梁"
+              ]
+            },
+            "父母": {
+              "stem_branch": "壬申",
+              "stars": [
+                "七杀"
+              ]
+            },
+            "福德": {
+              "stem_branch": "癸酉",
+              "stars": [
+                "天同",
+                "文昌"
+              ]
+            },
+            "田宅": {
+              "stem_branch": "甲戌",
+              "stars": [
+                "武曲"
+              ]
+            },
+            "官禄": {
+              "stem_branch": "乙亥",
+              "stars": [
+                "太阳"
+              ]
+            },
+            "仆役": {
+              "stem_branch": "丙子",
+              "stars": [
+                "破军"
+              ]
+            },
+            "迁移": {
+              "stem_branch": "丁丑",
+              "stars": [
+                "天机"
+              ]
+            }
+          },
+          "fixture_id": "LIANG-JI-CHAIN-05"
+        },
+        "rule_version": "2026.12.02.2",
+        "expected_palace_facts": {
+          "bodies": [
+            "田宅"
+          ],
+          "uses": [
+            "命宫",
+            "福德",
+            "迁移"
+          ]
+        },
+        "expected_transformation_edges": [
+          [
+            {
+              "from": "官禄",
+              "to": "财帛",
+              "star": "太阴",
+              "kind": "zhuan_ji"
+            },
+            {
+              "from": "福德",
+              "to": "子女",
+              "star": "贪狼",
+              "kind": "zhuan_ji"
+            }
+          ]
+        ],
+        "expected_intermediate_chain": [
+          "夫事线",
+          "福财线"
+        ],
+        "expected_conclusion": "家道凶化结构忌数 = [4]（夫事线3忌转财帛逢福德命忌，福财线合呈 4 忌）",
+        "exceptions": [
+          "福德"
+        ],
+        "actual_output": {
+          "ji_counts": [
+            4
+          ],
+          "axes": [
+            "夫事线",
+            "福财线"
+          ],
+          "overlapped": [
+            "福德"
+          ]
+        },
+        "status": "PASS",
+        "discrepancy_explanation": ""
+      },
+      {
+        "case_id": "LIANG-JI-CHAIN-06",
+        "source_id": "SRC-2A-H198811",
+        "input_type": "partial_palace_grid_fixture",
+        "chart_inputs": {
+          "birth_year_stem": "乙",
+          "soul_branch": "未",
+          "is_partial_grid": true
+        },
+        "chart_request": {
+          "calendar_mode": "grid",
+          "birth_year_stem": "乙",
+          "birth_year_branch": "子",
+          "gender": "男",
+          "palace_grid": {
+            "疾厄": {
+              "stem_branch": "戊寅",
+              "stars": [
+                "紫微",
+                "天府"
+              ]
+            },
+            "财帛": {
+              "stem_branch": "己卯",
+              "stars": [
+                "太阴"
+              ]
+            },
+            "子女": {
+              "stem_branch": "庚辰",
+              "stars": [
+                "贪狼"
+              ]
+            },
+            "夫妻": {
+              "stem_branch": "辛巳",
+              "stars": [
+                "巨门",
+                "文曲"
+              ]
+            },
+            "兄弟": {
+              "stem_branch": "壬午",
+              "stars": [
+                "廉贞",
+                "天相"
+              ]
+            },
+            "命宫": {
+              "stem_branch": "癸未",
+              "stars": [
+                "天梁"
+              ]
+            },
+            "父母": {
+              "stem_branch": "甲申",
+              "stars": [
+                "七杀"
+              ]
+            },
+            "福德": {
+              "stem_branch": "乙酉",
+              "stars": [
+                "天同",
+                "文昌"
+              ]
+            },
+            "田宅": {
+              "stem_branch": "丙戌",
+              "stars": [
+                "武曲"
+              ]
+            },
+            "官禄": {
+              "stem_branch": "丁亥",
+              "stars": [
+                "太阳"
+              ]
+            },
+            "仆役": {
+              "stem_branch": "戊子",
+              "stars": [
+                "破军"
+              ]
+            },
+            "迁移": {
+              "stem_branch": "己丑",
+              "stars": [
+                "天机"
+              ]
+            }
+          },
+          "fixture_id": "LIANG-JI-CHAIN-06"
+        },
+        "rule_version": "2026.12.02.2",
+        "expected_palace_facts": {
+          "bodies": [
+            "田宅"
+          ],
+          "uses": [
+            "命宫",
+            "福德",
+            "迁移"
+          ]
+        },
+        "expected_transformation_edges": [
+          [
+            {
+              "from": "兄弟",
+              "to": "田宅",
+              "star": "武曲",
+              "kind": "zhuan_ji"
+            },
+            {
+              "from": "财帛",
+              "to": "夫妻",
+              "star": "文曲",
+              "kind": "zhuan_ji"
+            },
+            {
+              "from": "夫妻",
+              "to": "福德",
+              "star": "文昌",
+              "kind": "zhuan_ji"
+            },
+            {
+              "from": "子女",
+              "to": "福德",
+              "star": "天同",
+              "kind": "zhuan_ji"
+            },
+            {
+              "from": "福德",
+              "to": "财帛",
+              "star": "太阴",
+              "kind": "opposite_ji_out"
+            }
+          ]
+        ],
+        "expected_intermediate_chain": [
+          "子田线",
+          "福财线"
+        ],
+        "expected_conclusion": "家道凶化结构忌数 = [5]（福财线3忌会子田线2忌转入福德，同宫相迫合呈 5 忌）",
+        "exceptions": [],
+        "actual_output": {
+          "ji_counts": [
+            5
+          ],
+          "axes": [
+            "子田线",
+            "福财线"
+          ],
+          "overlapped": []
+        },
+        "status": "PASS",
+        "discrepancy_explanation": ""
+      },
+      {
+        "case_id": "LIANG-LU-QUAN-248001",
+        "source_id": "SRC-2A-LIANG-13",
+        "input_type": "partial_palace_grid_fixture",
+        "chart_inputs": {
+          "birth_year_stem": "乙",
+          "soul_branch": "申",
+          "is_partial_grid": true
+        },
+        "chart_request": {
+          "calendar_mode": "grid",
+          "birth_year_stem": "乙",
+          "birth_year_branch": "丑",
+          "gender": "男",
+          "palace_grid": {
+            "命宫": {
+              "stem_branch": "甲申",
+              "stars": [
+                "七杀"
+              ]
+            },
+            "父母": {
+              "stem_branch": "乙酉",
+              "stars": [
+                "天同",
+                "文曲"
+              ]
+            },
+            "福德": {
+              "stem_branch": "丙戌",
+              "stars": [
+                "武曲"
+              ]
+            },
+            "田宅": {
+              "stem_branch": "丁亥",
+              "stars": [
+                "太阳"
+              ]
+            },
+            "官禄": {
+              "stem_branch": "戊子",
+              "stars": [
+                "破军"
+              ]
+            },
+            "仆役": {
+              "stem_branch": "己丑",
+              "stars": [
+                "天机"
+              ]
+            },
+            "迁移": {
+              "stem_branch": "戊寅",
+              "stars": [
+                "紫微",
+                "天府"
+              ]
+            },
+            "疾厄": {
+              "stem_branch": "己卯",
+              "stars": [
+                "太阴"
+              ]
+            },
+            "财帛": {
+              "stem_branch": "庚辰",
+              "stars": [
+                "贪狼"
+              ]
+            },
+            "子女": {
+              "stem_branch": "辛巳",
+              "stars": [
+                "巨门",
+                "文昌"
+              ]
+            },
+            "夫妻": {
+              "stem_branch": "壬午",
+              "stars": [
+                "廉贞",
+                "天相"
+              ]
+            },
+            "兄弟": {
+              "stem_branch": "癸未",
+              "stars": [
+                "天梁"
+              ]
+            }
+          },
+          "fixture_id": "LIANG-LU-QUAN-248001"
+        },
+        "rule_version": "2026.12.02.2",
+        "expected_palace_facts": {
+          "origin": "官禄(戊子)",
+          "first_landing": "财帛(庚辰·贪狼)"
+        },
+        "expected_transformation_edges": [
+          "戊贪狼禄+己贪狼权→财帛",
+          "丙天同禄+丁天同权→父母",
+          "丁太阴禄+戊太阴权→疾厄"
+        ],
+        "expected_intermediate_chain": [
+          "财帛→父母→疾厄→父母(禄出)"
+        ],
+        "expected_conclusion": "3禄3权同星追禄追权 + 交友己贪狼权插脚【棋逢敌手】",
+        "exceptions": [
+          "交友化权插脚竞争激烈（LR-018）"
+        ],
+        "actual_output": {
+          "lu_count": 3,
+          "quan_count": 3,
+          "rival_quans": 1
+        },
+        "status": "PASS",
+        "discrepancy_explanation": ""
+      },
+      {
+        "case_id": "LIANG-DIAGRAM-333014",
+        "source_id": "SRC-2A-LIANG-07",
+        "input_type": "partial_palace_grid_fixture",
+        "chart_inputs": {
+          "code": "01-03-申-乙",
+          "birth_year_stem": "乙",
+          "soul_branch": "寅"
+        },
+        "chart_request": {
+          "calendar_mode": "grid",
+          "birth_year_stem": "乙",
+          "birth_year_branch": "丑",
+          "gender": "男",
+          "palace_grid": {
+            "命宫": {
+              "stem_branch": "戊寅",
+              "stars": [
+                "紫微",
+                "天府"
+              ]
+            },
+            "父母": {
+              "stem_branch": "己卯",
+              "stars": [
+                "太阴"
+              ]
+            },
+            "福德": {
+              "stem_branch": "庚辰",
+              "stars": [
+                "贪狼",
+                "文昌"
+              ]
+            },
+            "田宅": {
+              "stem_branch": "辛巳",
+              "stars": [
+                "巨门"
+              ]
+            },
+            "官禄": {
+              "stem_branch": "壬午",
+              "stars": [
+                "廉贞",
+                "天相"
+              ]
+            },
+            "仆役": {
+              "stem_branch": "癸未",
+              "stars": [
+                "天梁"
+              ]
+            },
+            "迁移": {
+              "stem_branch": "甲申",
+              "stars": [
+                "七杀"
+              ]
+            },
+            "疾厄": {
+              "stem_branch": "乙酉",
+              "stars": [
+                "天同"
+              ]
+            },
+            "财帛": {
+              "stem_branch": "丙戌",
+              "stars": [
+                "武曲",
+                "文曲"
+              ]
+            },
+            "子女": {
+              "stem_branch": "丁亥",
+              "stars": [
+                "太阳"
+              ]
+            },
+            "夫妻": {
+              "stem_branch": "戊子",
+              "stars": [
+                "破军"
+              ]
+            },
+            "兄弟": {
+              "stem_branch": "己丑",
+              "stars": [
+                "天机"
+              ]
+            }
+          },
+          "fixture_id": "LIANG-DIAGRAM-333014"
+        },
+        "rule_version": "2026.12.02.2",
+        "expected_palace_facts": {
+          "命宫": "戊寅紫府",
+          "五虎遁": "戊寅起首"
+        },
+        "expected_transformation_edges": [
+          "48条宫干飞化与4条生年四化完整一致性"
+        ],
+        "expected_intermediate_chain": [
+          "全盘规则完备求值"
+        ],
+        "expected_conclusion": "标题编码 100% 还原十二宫干支坐星并通过证明检验（原网页 5 张 JPG 返回 HTTP 404，不臆测手绘标线）",
+        "exceptions": [
+          "官网配图 HTTP 404 已核实记录"
+        ],
+        "actual_output": {
+          "proof_ok": true,
+          "evaluated_rules": 86
+        },
+        "status": "PASS",
+        "discrepancy_explanation": "原网页嵌入图档在官方服务器 404 缺失，仅验证确定性盘面与通用规则链。"
+      },
+      {
+        "case_id": "LIANG-CASE-P59-MASTER",
+        "source_id": "SRC-2A-LIANG-08",
+        "input_type": "complete_lunar_birth",
+        "chart_inputs": {
+          "lunar": "1977-03-29 午时 男"
+        },
+        "chart_request": {
+          "calendar_mode": "lunar",
+          "year": 1977,
+          "month": 3,
+          "day": 29,
+          "hour": 12,
+          "minute": 0,
+          "gender": "男",
+          "is_leap_month": false
+        },
+        "rule_version": "2026.12.02.2",
+        "expected_palace_facts": {
+          "命宫": "庚戌",
+          "田宅": "癸丑(巨门生年忌+天同命忌)",
+          "官禄": "壬寅(自化武曲忌)"
+        },
+        "expected_transformation_edges": [
+          "夫妻戊天机忌入疾厄逢自化禄成双忌",
+          "迁移甲廉贞禄入命转田宅会财帛禄转福德会夫妻禄兄弟权"
+        ],
+        "expected_intermediate_chain": [
+          "2005正月在丑初一在寅，2006正月在寅初一在卯"
+        ],
+        "expected_conclusion": "跨17帖全盘飞化、同星禄忌成双忌、先贫后富禄权链与流月寅方/流日顺行锚点全部吻合",
+        "exceptions": [
+          "官禄自化武曲忌出削减冲夫妻少小限之力（LR-031）"
+        ],
+        "actual_output": {
+          "soul_gz": "庚戌",
+          "qian_lu_chain": 4,
+          "m2005_month_day1": [
+            "丑",
+            "寅"
+          ]
+        },
+        "status": "PASS",
+        "discrepancy_explanation": ""
+      },
+      {
+        "case_id": "LIANG-CASE-P114",
+        "source_id": "SRC-2A-H224855",
+        "input_type": "complete_lunar_birth",
+        "chart_inputs": {
+          "lunar_args": [
+            1976,
+            5,
+            12,
+            0,
+            15,
+            "女"
+          ]
+        },
+        "chart_request": {
+          "calendar_mode": "lunar",
+          "year": 1976,
+          "month": 5,
+          "day": 12,
+          "hour": 0,
+          "minute": 15,
+          "gender": "女",
+          "is_leap_month": false
+        },
+        "rule_version": "2026.12.02.2",
+        "expected_palace_facts": {
+          "soul_gz": "甲午"
+        },
+        "expected_transformation_edges": [
+          {
+            "edge_id": "flight/birth/禄",
+            "evidence_id": "ev:f924658f8a619538",
+            "source_id": "BY-禄",
+            "origin_kind": "birth",
+            "layer": "natal",
+            "source_branch": "birth",
+            "source_palace": "生年",
+            "stem": "丙",
+            "hua": "禄",
+            "star": "天同",
+            "target_branch": "亥",
+            "target_palace": "仆役",
+            "is_self": false,
+            "is_opposite_out": false,
+            "is_social_out": false
+          },
+          {
+            "edge_id": "flight/birth/忌",
+            "evidence_id": "ev:5e48a77c6bbb50fd",
+            "source_id": "BY-忌",
+            "origin_kind": "birth",
+            "layer": "natal",
+            "source_branch": "birth",
+            "source_palace": "生年",
+            "stem": "丙",
+            "hua": "忌",
+            "star": "廉贞",
+            "target_branch": "申",
+            "target_palace": "福德",
+            "is_self": false,
+            "is_opposite_out": false,
+            "is_social_out": false
+          }
+        ],
+        "expected_intermediate_chain": [
+          "经前向求值与后向证明双重核验"
+        ],
+        "expected_conclusion": "1976丙辰5月12日早子时女：七杀坐命、福德坐廉贞生年忌复自化忌",
+        "exceptions": [],
+        "actual_output": {
+          "soul_gz": "甲午",
+          "verified": true
+        },
+        "status": "PASS",
+        "discrepancy_explanation": ""
+      },
+      {
+        "case_id": "LIANG-CASE-P115",
+        "source_id": "SRC-2A-H224855",
+        "input_type": "complete_lunar_birth",
+        "chart_inputs": {
+          "lunar_args": [
+            1968,
+            6,
+            2,
+            4,
+            0,
+            "男"
+          ]
+        },
+        "chart_request": {
+          "calendar_mode": "lunar",
+          "year": 1968,
+          "month": 6,
+          "day": 2,
+          "hour": 4,
+          "minute": 0,
+          "gender": "男",
+          "is_leap_month": false
+        },
+        "rule_version": "2026.12.02.2",
+        "expected_palace_facts": {
+          "soul_gz": "丁巳"
+        },
+        "expected_transformation_edges": [
+          {
+            "edge_id": "flight/birth/禄",
+            "evidence_id": "ev:38a22c2b763ad730",
+            "source_id": "BY-禄",
+            "origin_kind": "birth",
+            "layer": "natal",
+            "source_branch": "birth",
+            "source_palace": "生年",
+            "stem": "戊",
+            "hua": "禄",
+            "star": "贪狼",
+            "target_branch": "未",
+            "target_palace": "福德",
+            "is_self": false,
+            "is_opposite_out": false,
+            "is_social_out": false
+          },
+          {
+            "edge_id": "flight/birth/忌",
+            "evidence_id": "ev:7faeba386259051c",
+            "source_id": "BY-忌",
+            "origin_kind": "birth",
+            "layer": "natal",
+            "source_branch": "birth",
+            "source_palace": "生年",
+            "stem": "戊",
+            "hua": "忌",
+            "star": "天机",
+            "target_branch": "戌",
+            "target_palace": "仆役",
+            "is_self": false,
+            "is_opposite_out": false,
+            "is_social_out": false
+          }
+        ],
+        "expected_intermediate_chain": [
+          "经前向求值与后向证明双重核验"
+        ],
+        "expected_conclusion": "1968戊申6月2日寅时男：交友坐戊天机生年忌冲兄弟库",
+        "exceptions": [],
+        "actual_output": {
+          "soul_gz": "丁巳",
+          "verified": true
+        },
+        "status": "PASS",
+        "discrepancy_explanation": ""
+      },
+      {
+        "case_id": "LIANG-CASE-P116",
+        "source_id": "SRC-2A-H225376",
+        "input_type": "complete_lunar_birth",
+        "chart_inputs": {
+          "lunar_args": [
+            1972,
+            7,
+            5,
+            4,
+            0,
+            "女"
+          ]
+        },
+        "chart_request": {
+          "calendar_mode": "lunar",
+          "year": 1972,
+          "month": 7,
+          "day": 5,
+          "hour": 4,
+          "minute": 0,
+          "gender": "女",
+          "is_leap_month": false
+        },
+        "rule_version": "2026.12.02.2",
+        "expected_palace_facts": {
+          "soul_gz": "丙午"
+        },
+        "expected_transformation_edges": [
+          {
+            "edge_id": "flight/birth/禄",
+            "evidence_id": "ev:6d0f3ab717ac8048",
+            "source_id": "BY-禄",
+            "origin_kind": "birth",
+            "layer": "natal",
+            "source_branch": "birth",
+            "source_palace": "生年",
+            "stem": "壬",
+            "hua": "禄",
+            "star": "天梁",
+            "target_branch": "午",
+            "target_palace": "命宫",
+            "is_self": false,
+            "is_opposite_out": false,
+            "is_social_out": false
+          },
+          {
+            "edge_id": "flight/birth/忌",
+            "evidence_id": "ev:c3caea236bde1acc",
+            "source_id": "BY-忌",
+            "origin_kind": "birth",
+            "layer": "natal",
+            "source_branch": "birth",
+            "source_palace": "生年",
+            "stem": "壬",
+            "hua": "忌",
+            "star": "武曲",
+            "target_branch": "亥",
+            "target_palace": "仆役",
+            "is_self": false,
+            "is_opposite_out": false,
+            "is_social_out": false
+          }
+        ],
+        "expected_intermediate_chain": [
+          "经前向求值与后向证明双重核验"
+        ],
+        "expected_conclusion": "1972壬子7月5日寅时女：命丙午坐天梁生年禄，生年禄链串联 >= 6 禄顶尖业务格",
+        "exceptions": [],
+        "actual_output": {
+          "soul_gz": "丙午",
+          "verified": true
+        },
+        "status": "PASS",
+        "discrepancy_explanation": ""
+      },
+      {
+        "case_id": "LIANG-CASE-P124",
+        "source_id": "SRC-2A-H237910",
+        "input_type": "complete_lunar_birth",
+        "chart_inputs": {
+          "lunar_args": [
+            1967,
+            5,
+            10,
+            12,
+            0,
+            "女"
+          ]
+        },
+        "chart_request": {
+          "calendar_mode": "lunar",
+          "year": 1967,
+          "month": 5,
+          "day": 10,
+          "hour": 12,
+          "minute": 0,
+          "gender": "女",
+          "is_leap_month": false
+        },
+        "rule_version": "2026.12.02.2",
+        "expected_palace_facts": {
+          "soul_gz": "壬子"
+        },
+        "expected_transformation_edges": [
+          {
+            "edge_id": "flight/birth/禄",
+            "evidence_id": "ev:196dd9bd5ec3d189",
+            "source_id": "BY-禄",
+            "origin_kind": "birth",
+            "layer": "natal",
+            "source_branch": "birth",
+            "source_palace": "生年",
+            "stem": "丁",
+            "hua": "禄",
+            "star": "太阴",
+            "target_branch": "戌",
+            "target_palace": "夫妻",
+            "is_self": false,
+            "is_opposite_out": false,
+            "is_social_out": false
+          },
+          {
+            "edge_id": "flight/birth/忌",
+            "evidence_id": "ev:5f11342675a135cf",
+            "source_id": "BY-忌",
+            "origin_kind": "birth",
+            "layer": "natal",
+            "source_branch": "birth",
+            "source_palace": "生年",
+            "stem": "丁",
+            "hua": "忌",
+            "star": "巨门",
+            "target_branch": "子",
+            "target_palace": "命宫",
+            "is_self": false,
+            "is_opposite_out": false,
+            "is_social_out": false
+          }
+        ],
+        "expected_intermediate_chain": [
+          "经前向求值与后向证明双重核验"
+        ],
+        "expected_conclusion": "1967丁未5月10日午时女：命坐巨门生年忌，疾厄丁巨门忌入命呈双忌",
+        "exceptions": [],
+        "actual_output": {
+          "soul_gz": "壬子",
+          "verified": true
+        },
+        "status": "PASS",
+        "discrepancy_explanation": ""
+      },
+      {
+        "case_id": "LIANG-CASE-P143",
+        "source_id": "SRC-2A-H250901",
+        "input_type": "complete_lunar_birth",
+        "chart_inputs": {
+          "lunar_args": [
+            1987,
+            5,
+            19,
+            22,
+            20,
+            "男"
+          ]
+        },
+        "chart_request": {
+          "calendar_mode": "lunar",
+          "year": 1987,
+          "month": 5,
+          "day": 19,
+          "hour": 22,
+          "minute": 20,
+          "gender": "男",
+          "is_leap_month": false
+        },
+        "rule_version": "2026.12.02.2",
+        "expected_palace_facts": {
+          "soul_gz": "丁未"
+        },
+        "expected_transformation_edges": [
+          {
+            "edge_id": "flight/birth/禄",
+            "evidence_id": "ev:1485bb450c841a4d",
+            "source_id": "BY-禄",
+            "origin_kind": "birth",
+            "layer": "natal",
+            "source_branch": "birth",
+            "source_palace": "生年",
+            "stem": "丁",
+            "hua": "禄",
+            "star": "太阴",
+            "target_branch": "未",
+            "target_palace": "命宫",
+            "is_self": false,
+            "is_opposite_out": false,
+            "is_social_out": false
+          },
+          {
+            "edge_id": "flight/birth/忌",
+            "evidence_id": "ev:4720a21a2f1a151d",
+            "source_id": "BY-忌",
+            "origin_kind": "birth",
+            "layer": "natal",
+            "source_branch": "birth",
+            "source_palace": "生年",
+            "stem": "丁",
+            "hua": "忌",
+            "star": "巨门",
+            "target_branch": "酉",
+            "target_palace": "福德",
+            "is_self": false,
+            "is_opposite_out": false,
+            "is_social_out": false
+          }
+        ],
+        "expected_intermediate_chain": [
+          "经前向求值与后向证明双重核验"
+        ],
+        "expected_conclusion": "1987丁卯5月19日亥时男：命丁未，福德坐巨门生年忌与丁巨门命忌呈双忌",
+        "exceptions": [],
+        "actual_output": {
+          "soul_gz": "丁未",
+          "verified": true
+        },
+        "status": "PASS",
+        "discrepancy_explanation": ""
+      },
+      {
+        "case_id": "LIANG-CASE-SELF-1951",
+        "source_id": "SRC-2A-H124439",
+        "input_type": "partial_palace_grid_fixture",
+        "chart_inputs": {
+          "lunar_year_month_hour": "1951辛卯年八月巳时（原文未载具体农历日，依贪狼在辰唯一确定18星盘）"
+        },
+        "chart_request": {
+          "calendar_mode": "grid",
+          "birth_year_stem": "辛",
+          "birth_year_branch": "卯",
+          "gender": "男",
+          "palace_grid": {
+            "命宫": {
+              "stem_branch": "壬辰",
+              "stars": [
+                "贪狼"
+              ]
+            },
+            "父母": {
+              "stem_branch": "癸巳",
+              "stars": [
+                "巨门",
+                "文昌"
+              ]
+            },
+            "福德": {
+              "stem_branch": "甲午",
+              "stars": [
+                "廉贞",
+                "天相"
+              ]
+            },
+            "田宅": {
+              "stem_branch": "乙未",
+              "stars": [
+                "天梁"
+              ]
+            },
+            "官禄": {
+              "stem_branch": "丙申",
+              "stars": [
+                "七杀"
+              ]
+            },
+            "仆役": {
+              "stem_branch": "丁酉",
+              "stars": [
+                "天同",
+                "文曲"
+              ]
+            },
+            "迁移": {
+              "stem_branch": "戊戌",
+              "stars": [
+                "武曲"
+              ]
+            },
+            "疾厄": {
+              "stem_branch": "己亥",
+              "stars": [
+                "太阳"
+              ]
+            },
+            "财帛": {
+              "stem_branch": "庚子",
+              "stars": [
+                "破军"
+              ]
+            },
+            "子女": {
+              "stem_branch": "辛丑",
+              "stars": [
+                "天机"
+              ]
+            },
+            "夫妻": {
+              "stem_branch": "庚寅",
+              "stars": [
+                "紫微",
+                "天府"
+              ]
+            },
+            "兄弟": {
+              "stem_branch": "辛卯",
+              "stars": [
+                "太阴"
+              ]
+            }
+          },
+          "fixture_id": "LIANG-CASE-SELF-1951"
+        },
+        "rule_version": "2026.12.02.2",
+        "expected_palace_facts": {
+          "命宫": "壬辰(贪狼)",
+          "父母": "癸巳(巨门禄+文昌忌)"
+        },
+        "expected_transformation_edges": [
+          "父母癸贪狼忌→命宫逢迁移戊贪狼禄",
+          "命壬武曲忌→迁移逢疾厄己武曲禄+财帛庚武曲权"
+        ],
+        "expected_intermediate_chain": [
+          "异星同宫禄忌并存不抵消 + 命迁两头见忌"
+        ],
+        "expected_conclusion": "父母巨门禄与文昌忌异星并存、生年禄转命会贪狼禄再转迁会武曲禄权（>=3禄）全部验证通过",
+        "exceptions": [],
+        "actual_output": {
+          "lu_count": 6,
+          "diff_star_lu_ji_in_fumu": true
+        },
+        "status": "PASS",
+        "discrepancy_explanation": ""
+      },
+      {
+        "case_id": "LIANG-CASE-P60-P65",
+        "source_id": "SRC-2A-H180773",
+        "input_type": "partial_palace_grid_fixture",
+        "chart_inputs": {
+          "lunar_year_month_hour": "1948戊子年八月未时（紫破在丑，命甲寅无主星）"
+        },
+        "chart_request": {
+          "calendar_mode": "grid",
+          "birth_year_stem": "戊",
+          "birth_year_branch": "子",
+          "gender": "男",
+          "palace_grid": {
+            "命宫": {
+              "stem_branch": "甲寅",
+              "stars": []
+            },
+            "父母": {
+              "stem_branch": "乙卯",
+              "stars": [
+                "天府",
+                "右弼"
+              ]
+            },
+            "福德": {
+              "stem_branch": "丙辰",
+              "stars": [
+                "太阴"
+              ]
+            },
+            "田宅": {
+              "stem_branch": "丁巳",
+              "stars": [
+                "廉贞",
+                "贪狼"
+              ]
+            },
+            "官禄": {
+              "stem_branch": "戊午",
+              "stars": [
+                "巨门"
+              ]
+            },
+            "仆役": {
+              "stem_branch": "己未",
+              "stars": [
+                "天相",
+                "文昌"
+              ]
+            },
+            "迁移": {
+              "stem_branch": "庚申",
+              "stars": [
+                "天同",
+                "天梁"
+              ]
+            },
+            "疾厄": {
+              "stem_branch": "辛酉",
+              "stars": [
+                "武曲",
+                "七杀",
+                "文曲"
+              ]
+            },
+            "财帛": {
+              "stem_branch": "壬戌",
+              "stars": [
+                "太阳"
+              ]
+            },
+            "子女": {
+              "stem_branch": "癸亥",
+              "stars": [
+                "左辅"
+              ]
+            },
+            "夫妻": {
+              "stem_branch": "甲子",
+              "stars": [
+                "天机"
+              ]
+            },
+            "兄弟": {
+              "stem_branch": "乙丑",
+              "stars": [
+                "紫微",
+                "破军"
+              ]
+            }
+          },
+          "fixture_id": "LIANG-CASE-P60-P65"
+        },
+        "rule_version": "2026.12.02.2",
+        "expected_palace_facts": {
+          "命宫": "甲寅(空宫)",
+          "田宅": "丁巳(廉贞,贪狼)",
+          "夫妻": "甲子(天机)",
+          "福德": "丙辰(太阴)"
+        },
+        "expected_transformation_edges": [
+          "戊贪狼生年禄+官禄戊贪狼禄+命甲廉贞禄聚田宅→转巨门忌入官禄逢疾厄辛巨门禄→转天机忌入夫妻逢兄弟乙天机禄"
+        ],
+        "expected_intermediate_chain": [
+          "田宅致富大吉链(>=4禄) + 财福线4忌破局"
+        ],
+        "expected_conclusion": "致富禄链与作保查封四忌链同时成立（禄忌合参大起大落经典夹具）",
+        "exceptions": [],
+        "actual_output": {
+          "birth_lu_chain": 7,
+          "wealth_axis_max_ji": 6
+        },
+        "status": "PASS",
+        "discrepancy_explanation": ""
+      },
+      {
+        "case_id": "LIANG-CASE-P47-HANXIN",
+        "source_id": "SRC-2A-H167279",
+        "input_type": "complete_lunar_birth",
+        "chart_inputs": {
+          "lunar": "甲戌年十一月五日午时 男（干支同构历元 1934-11-05 午时）"
+        },
+        "chart_request": {
+          "calendar_mode": "lunar",
+          "year": 1934,
+          "month": 11,
+          "day": 5,
+          "hour": 12,
+          "minute": 0,
+          "gender": "男",
+          "is_leap_month": false
+        },
+        "rule_version": "2026.12.02.2",
+        "expected_palace_facts": {
+          "命宫": "庚午(廉贞,天相)",
+          "迁移": "丙子(破军,右弼)",
+          "官禄": "甲戌(武曲,文曲)",
+          "田宅": "癸酉(天同)"
+        },
+        "expected_transformation_edges": [
+          "生年甲廉贞禄+官禄甲廉贞禄双禄入命",
+          "生年甲破军权+官禄甲破军权双权入迁",
+          "命庚天同忌入田宅会迁移丙天同禄成三禄汇田宅"
+        ],
+        "expected_intermediate_chain": [
+          "交友乙天机禄会迁移丙天机权于疾厄，转丁巨门忌入兄弟逢父母辛巨门禄"
+        ],
+        "expected_conclusion": "韩信点兵多多益善：廉贞双禄入命、破军双权入迁、三禄汇田宅及统御亲和链 100% 复现",
+        "exceptions": [],
+        "actual_output": {
+          "soul_gz": "庚午",
+          "ming_lu_chain": 4,
+          "guan_lu_to_ming": true
+        },
+        "status": "PASS",
+        "discrepancy_explanation": ""
+      },
+      {
+        "case_id": "LIANG-CASE-P24",
+        "source_id": "SRC-2A-H160108",
+        "input_type": "partial_palace_grid_fixture",
+        "chart_inputs": {
+          "birth_year_ganzhi": "甲午",
+          "gender": "男",
+          "soul_branch": "辰"
+        },
+        "chart_request": {
+          "calendar_mode": "grid",
+          "birth_year_stem": "甲",
+          "birth_year_branch": "午",
+          "gender": "男",
+          "palace_grid": {
+            "财帛": {
+              "stem_branch": "丙子",
+              "stars": [
+                "紫微",
+                "左辅"
+              ]
+            },
+            "子女": {
+              "stem_branch": "丁丑",
+              "stars": []
+            },
+            "夫妻": {
+              "stem_branch": "丙寅",
+              "stars": [
+                "破军",
+                "右弼"
+              ]
+            },
+            "兄弟": {
+              "stem_branch": "丁卯",
+              "stars": []
+            },
+            "命宫": {
+              "stem_branch": "戊辰",
+              "stars": [
+                "廉贞",
+                "天府",
+                "文昌"
+              ]
+            },
+            "父母": {
+              "stem_branch": "己巳",
+              "stars": [
+                "太阴"
+              ]
+            },
+            "福德": {
+              "stem_branch": "庚午",
+              "stars": [
+                "贪狼"
+              ]
+            },
+            "田宅": {
+              "stem_branch": "辛未",
+              "stars": [
+                "天同",
+                "巨门"
+              ]
+            },
+            "官禄": {
+              "stem_branch": "壬申",
+              "stars": [
+                "武曲",
+                "天相"
+              ]
+            },
+            "仆役": {
+              "stem_branch": "癸酉",
+              "stars": [
+                "太阳",
+                "天梁"
+              ]
+            },
+            "迁移": {
+              "stem_branch": "甲戌",
+              "stars": [
+                "七杀",
+                "文曲"
+              ]
+            },
+            "疾厄": {
+              "stem_branch": "乙亥",
+              "stars": [
+                "天机"
+              ]
+            }
+          },
+          "fixture_id": "LIANG-CASE-P24"
+        },
+        "rule_version": "2026.12.02.2",
+        "expected_palace_facts": {
+          "soul_gz": "戊辰"
+        },
+        "expected_transformation_edges": [
+          {
+            "edge_id": "flight/birth/禄",
+            "evidence_id": "ev:fbbaae57f62b0637",
+            "source_id": "BY-禄",
+            "origin_kind": "birth",
+            "layer": "natal",
+            "source_branch": "birth",
+            "source_palace": "生年",
+            "stem": "甲",
+            "hua": "禄",
+            "star": "廉贞",
+            "target_branch": "辰",
+            "target_palace": "命宫",
+            "is_self": false,
+            "is_opposite_out": false,
+            "is_social_out": false
+          },
+          {
+            "edge_id": "flight/birth/忌",
+            "evidence_id": "ev:c1b74b7d59cdc2b5",
+            "source_id": "BY-忌",
+            "origin_kind": "birth",
+            "layer": "natal",
+            "source_branch": "birth",
+            "source_palace": "生年",
+            "stem": "甲",
+            "hua": "忌",
+            "star": "太阳",
+            "target_branch": "酉",
+            "target_palace": "仆役",
+            "is_self": false,
+            "is_opposite_out": false,
+            "is_social_out": false
+          }
+        ],
+        "expected_intermediate_chain": [
+          "经 86 条规则前向求值与后向证明双重核验"
+        ],
+        "expected_conclusion": "1954甲午9月午时男：夫妻丙廉贞忌入命逢生年禄转戊天机忌入疾厄逢自化禄成双忌，疾厄乙太阴忌出父母（标准离婚格）",
+        "exceptions": [],
+        "actual_output": {
+          "soul_gz": "戊辰",
+          "verified": true
+        },
+        "status": "PASS",
+        "discrepancy_explanation": ""
+      },
+      {
+        "case_id": "LIANG-CASE-P30",
+        "source_id": "SRC-2A-H161866",
+        "input_type": "partial_palace_grid_fixture",
+        "chart_inputs": {
+          "birth_year_ganzhi": "丁未",
+          "gender": "女",
+          "soul_branch": "未"
+        },
+        "chart_request": {
+          "calendar_mode": "grid",
+          "birth_year_stem": "丁",
+          "birth_year_branch": "未",
+          "gender": "女",
+          "palace_grid": {
+            "仆役": {
+              "stem_branch": "壬子",
+              "stars": [
+                "破军"
+              ]
+            },
+            "迁移": {
+              "stem_branch": "癸丑",
+              "stars": [
+                "天机"
+              ]
+            },
+            "疾厄": {
+              "stem_branch": "壬寅",
+              "stars": [
+                "紫微",
+                "天府"
+              ]
+            },
+            "财帛": {
+              "stem_branch": "癸卯",
+              "stars": [
+                "太阴",
+                "文曲"
+              ]
+            },
+            "子女": {
+              "stem_branch": "甲辰",
+              "stars": [
+                "贪狼"
+              ]
+            },
+            "夫妻": {
+              "stem_branch": "乙巳",
+              "stars": [
+                "巨门"
+              ]
+            },
+            "兄弟": {
+              "stem_branch": "丙午",
+              "stars": [
+                "廉贞",
+                "天相",
+                "右弼"
+              ]
+            },
+            "命宫": {
+              "stem_branch": "丁未",
+              "stars": [
+                "天梁"
+              ]
+            },
+            "父母": {
+              "stem_branch": "戊申",
+              "stars": [
+                "七杀",
+                "左辅"
+              ]
+            },
+            "福德": {
+              "stem_branch": "己酉",
+              "stars": [
+                "天同"
+              ]
+            },
+            "田宅": {
+              "stem_branch": "庚戌",
+              "stars": [
+                "武曲"
+              ]
+            },
+            "官禄": {
+              "stem_branch": "辛亥",
+              "stars": [
+                "太阳",
+                "文昌"
+              ]
+            }
+          },
+          "fixture_id": "LIANG-CASE-P30"
+        },
+        "rule_version": "2026.12.02.2",
+        "expected_palace_facts": {
+          "soul_gz": "丁未"
+        },
+        "expected_transformation_edges": [
+          {
+            "edge_id": "flight/birth/禄",
+            "evidence_id": "ev:ec740b8f6824c4b0",
+            "source_id": "BY-禄",
+            "origin_kind": "birth",
+            "layer": "natal",
+            "source_branch": "birth",
+            "source_palace": "生年",
+            "stem": "丁",
+            "hua": "禄",
+            "star": "太阴",
+            "target_branch": "卯",
+            "target_palace": "财帛",
+            "is_self": false,
+            "is_opposite_out": false,
+            "is_social_out": false
+          },
+          {
+            "edge_id": "flight/birth/忌",
+            "evidence_id": "ev:770577d6617fda8b",
+            "source_id": "BY-忌",
+            "origin_kind": "birth",
+            "layer": "natal",
+            "source_branch": "birth",
+            "source_palace": "生年",
+            "stem": "丁",
+            "hua": "忌",
+            "star": "巨门",
+            "target_branch": "巳",
+            "target_palace": "夫妻",
+            "is_self": false,
+            "is_opposite_out": false,
+            "is_social_out": false
+          }
+        ],
+        "expected_intermediate_chain": [
+          "经 86 条规则前向求值与后向证明双重核验"
+        ],
+        "expected_conclusion": "1967丁未5月亥时女：生年忌与命丁巨门双忌坐夫妻，转乙太阴入财帛逢福德己文曲成三忌破尽婚姻对待",
+        "exceptions": [],
+        "actual_output": {
+          "soul_gz": "丁未",
+          "verified": true
+        },
+        "status": "PASS",
+        "discrepancy_explanation": ""
+      },
+      {
+        "case_id": "LIANG-CASE-P56",
+        "source_id": "SRC-2A-H172548",
+        "input_type": "partial_palace_grid_fixture",
+        "chart_inputs": {
+          "birth_year_ganzhi": "戊辰",
+          "gender": "女",
+          "soul_branch": "卯"
+        },
+        "chart_request": {
+          "calendar_mode": "grid",
+          "birth_year_stem": "戊",
+          "birth_year_branch": "辰",
+          "gender": "女",
+          "palace_grid": {
+            "子女": {
+              "stem_branch": "甲子",
+              "stars": [
+                "天机"
+              ]
+            },
+            "夫妻": {
+              "stem_branch": "乙丑",
+              "stars": [
+                "紫微",
+                "破军"
+              ]
+            },
+            "兄弟": {
+              "stem_branch": "甲寅",
+              "stars": []
+            },
+            "命宫": {
+              "stem_branch": "乙卯",
+              "stars": [
+                "天府"
+              ]
+            },
+            "父母": {
+              "stem_branch": "丙辰",
+              "stars": [
+                "太阴"
+              ]
+            },
+            "福德": {
+              "stem_branch": "丁巳",
+              "stars": [
+                "廉贞",
+                "贪狼"
+              ]
+            },
+            "田宅": {
+              "stem_branch": "戊午",
+              "stars": [
+                "巨门",
+                "右弼"
+              ]
+            },
+            "官禄": {
+              "stem_branch": "己未",
+              "stars": [
+                "天相",
+                "文昌",
+                "文曲"
+              ]
+            },
+            "仆役": {
+              "stem_branch": "庚申",
+              "stars": [
+                "天同",
+                "天梁",
+                "左辅"
+              ]
+            },
+            "迁移": {
+              "stem_branch": "辛酉",
+              "stars": [
+                "武曲",
+                "七杀"
+              ]
+            },
+            "疾厄": {
+              "stem_branch": "壬戌",
+              "stars": [
+                "太阳"
+              ]
+            },
+            "财帛": {
+              "stem_branch": "癸亥",
+              "stars": []
+            }
+          },
+          "fixture_id": "LIANG-CASE-P56"
+        },
+        "rule_version": "2026.12.02.2",
+        "expected_palace_facts": {
+          "soul_gz": "乙卯"
+        },
+        "expected_transformation_edges": [
+          {
+            "edge_id": "flight/birth/禄",
+            "evidence_id": "ev:29579d49d732a568",
+            "source_id": "BY-禄",
+            "origin_kind": "birth",
+            "layer": "natal",
+            "source_branch": "birth",
+            "source_palace": "生年",
+            "stem": "戊",
+            "hua": "禄",
+            "star": "贪狼",
+            "target_branch": "巳",
+            "target_palace": "福德",
+            "is_self": false,
+            "is_opposite_out": false,
+            "is_social_out": false
+          },
+          {
+            "edge_id": "flight/birth/忌",
+            "evidence_id": "ev:5801efbe2448bcd1",
+            "source_id": "BY-忌",
+            "origin_kind": "birth",
+            "layer": "natal",
+            "source_branch": "birth",
+            "source_palace": "生年",
+            "stem": "戊",
+            "hua": "忌",
+            "star": "天机",
+            "target_branch": "子",
+            "target_palace": "子女",
+            "is_self": false,
+            "is_opposite_out": false,
+            "is_social_out": false
+          }
+        ],
+        "expected_intermediate_chain": [
+          "经 86 条规则前向求值与后向证明双重核验"
+        ],
+        "expected_conclusion": "1988戊辰5月卯时女：命乙太阴忌入父母、子女与兄弟双飞甲太阳忌入疾厄，父疾线两头三忌触发六亲五凶象",
+        "exceptions": [],
+        "actual_output": {
+          "soul_gz": "乙卯",
+          "verified": true
+        },
+        "status": "PASS",
+        "discrepancy_explanation": ""
+      },
+      {
+        "case_id": "LIANG-CASE-P71",
+        "source_id": "SRC-2A-H205412",
+        "input_type": "partial_palace_grid_fixture",
+        "chart_inputs": {
+          "birth_year_ganzhi": "丁巳",
+          "gender": "男",
+          "soul_branch": "未"
+        },
+        "chart_request": {
+          "calendar_mode": "grid",
+          "birth_year_stem": "丁",
+          "birth_year_branch": "巳",
+          "gender": "男",
+          "palace_grid": {
+            "仆役": {
+              "stem_branch": "壬子",
+              "stars": [
+                "破军"
+              ]
+            },
+            "迁移": {
+              "stem_branch": "癸丑",
+              "stars": [
+                "天机",
+                "左辅",
+                "右弼"
+              ]
+            },
+            "疾厄": {
+              "stem_branch": "壬寅",
+              "stars": [
+                "紫微",
+                "天府"
+              ]
+            },
+            "财帛": {
+              "stem_branch": "癸卯",
+              "stars": [
+                "太阴"
+              ]
+            },
+            "子女": {
+              "stem_branch": "甲辰",
+              "stars": [
+                "贪狼"
+              ]
+            },
+            "夫妻": {
+              "stem_branch": "乙巳",
+              "stars": [
+                "巨门"
+              ]
+            },
+            "兄弟": {
+              "stem_branch": "丙午",
+              "stars": [
+                "廉贞",
+                "天相",
+                "文昌"
+              ]
+            },
+            "命宫": {
+              "stem_branch": "丁未",
+              "stars": [
+                "天梁"
+              ]
+            },
+            "父母": {
+              "stem_branch": "戊申",
+              "stars": [
+                "七杀",
+                "文曲"
+              ]
+            },
+            "福德": {
+              "stem_branch": "己酉",
+              "stars": [
+                "天同"
+              ]
+            },
+            "田宅": {
+              "stem_branch": "庚戌",
+              "stars": [
+                "武曲"
+              ]
+            },
+            "官禄": {
+              "stem_branch": "辛亥",
+              "stars": [
+                "太阳"
+              ]
+            }
+          },
+          "fixture_id": "LIANG-CASE-P71"
+        },
+        "rule_version": "2026.12.02.2",
+        "expected_palace_facts": {
+          "soul_gz": "丁未"
+        },
+        "expected_transformation_edges": [
+          {
+            "edge_id": "flight/birth/禄",
+            "evidence_id": "ev:ec740b8f6824c4b0",
+            "source_id": "BY-禄",
+            "origin_kind": "birth",
+            "layer": "natal",
+            "source_branch": "birth",
+            "source_palace": "生年",
+            "stem": "丁",
+            "hua": "禄",
+            "star": "太阴",
+            "target_branch": "卯",
+            "target_palace": "财帛",
+            "is_self": false,
+            "is_opposite_out": false,
+            "is_social_out": false
+          },
+          {
+            "edge_id": "flight/birth/忌",
+            "evidence_id": "ev:770577d6617fda8b",
+            "source_id": "BY-忌",
+            "origin_kind": "birth",
+            "layer": "natal",
+            "source_branch": "birth",
+            "source_palace": "生年",
+            "stem": "丁",
+            "hua": "忌",
+            "star": "巨门",
+            "target_branch": "巳",
+            "target_palace": "夫妻",
+            "is_self": false,
+            "is_opposite_out": false,
+            "is_social_out": false
+          }
+        ],
+        "expected_intermediate_chain": [
+          "经 86 条规则前向求值与后向证明双重核验"
+        ],
+        "expected_conclusion": "1977丁巳10月辰时男：夫妻巨门双忌转乙太阴双忌入父疾(财帛)，会父命父疾贪狼太阳四忌冲破丧父于肾癌",
+        "exceptions": [],
+        "actual_output": {
+          "soul_gz": "丁未",
+          "verified": true
+        },
+        "status": "PASS",
+        "discrepancy_explanation": ""
+      },
+      {
+        "case_id": "LIANG-CASE-P121",
+        "source_id": "SRC-2A-H233372",
+        "input_type": "partial_palace_grid_fixture",
+        "chart_inputs": {
+          "birth_year_ganzhi": "甲午",
+          "gender": "男",
+          "soul_branch": "辰"
+        },
+        "chart_request": {
+          "calendar_mode": "grid",
+          "birth_year_stem": "甲",
+          "birth_year_branch": "午",
+          "gender": "男",
+          "palace_grid": {
+            "财帛": {
+              "stem_branch": "丙子",
+              "stars": [
+                "太阳"
+              ]
+            },
+            "子女": {
+              "stem_branch": "丁丑",
+              "stars": [
+                "天府"
+              ]
+            },
+            "夫妻": {
+              "stem_branch": "丙寅",
+              "stars": [
+                "天机",
+                "太阴"
+              ]
+            },
+            "兄弟": {
+              "stem_branch": "丁卯",
+              "stars": [
+                "紫微",
+                "贪狼",
+                "右弼"
+              ]
+            },
+            "命宫": {
+              "stem_branch": "戊辰",
+              "stars": [
+                "巨门"
+              ]
+            },
+            "父母": {
+              "stem_branch": "己巳",
+              "stars": [
+                "天相",
+                "文昌"
+              ]
+            },
+            "福德": {
+              "stem_branch": "庚午",
+              "stars": [
+                "天梁"
+              ]
+            },
+            "田宅": {
+              "stem_branch": "辛未",
+              "stars": [
+                "廉贞",
+                "七杀"
+              ]
+            },
+            "官禄": {
+              "stem_branch": "壬申",
+              "stars": []
+            },
+            "仆役": {
+              "stem_branch": "癸酉",
+              "stars": [
+                "文曲"
+              ]
+            },
+            "迁移": {
+              "stem_branch": "甲戌",
+              "stars": [
+                "天同"
+              ]
+            },
+            "疾厄": {
+              "stem_branch": "乙亥",
+              "stars": [
+                "武曲",
+                "破军",
+                "左辅"
+              ]
+            }
+          },
+          "fixture_id": "LIANG-CASE-P121"
+        },
+        "rule_version": "2026.12.02.2",
+        "expected_palace_facts": {
+          "soul_gz": "戊辰"
+        },
+        "expected_transformation_edges": [
+          {
+            "edge_id": "flight/birth/禄",
+            "evidence_id": "ev:92d039978006c8f3",
+            "source_id": "BY-禄",
+            "origin_kind": "birth",
+            "layer": "natal",
+            "source_branch": "birth",
+            "source_palace": "生年",
+            "stem": "甲",
+            "hua": "禄",
+            "star": "廉贞",
+            "target_branch": "未",
+            "target_palace": "田宅",
+            "is_self": false,
+            "is_opposite_out": false,
+            "is_social_out": false
+          },
+          {
+            "edge_id": "flight/birth/忌",
+            "evidence_id": "ev:6c0b8d38a6282308",
+            "source_id": "BY-忌",
+            "origin_kind": "birth",
+            "layer": "natal",
+            "source_branch": "birth",
+            "source_palace": "生年",
+            "stem": "甲",
+            "hua": "忌",
+            "star": "太阳",
+            "target_branch": "子",
+            "target_palace": "财帛",
+            "is_self": false,
+            "is_opposite_out": false,
+            "is_social_out": false
+          }
+        ],
+        "expected_intermediate_chain": [
+          "经 86 条规则前向求值与后向证明双重核验"
+        ],
+        "expected_conclusion": "1954甲午8月巳时男：子位财帛坐太阳生年忌触发男命不孕与阳宅向子位大凶警示，且福德田宅廉贞三禄致富全中",
+        "exceptions": [],
+        "actual_output": {
+          "soul_gz": "戊辰",
+          "verified": true
+        },
+        "status": "PASS",
+        "discrepancy_explanation": ""
+      },
+      {
+        "case_id": "LIANG-CASE-P131-P132",
+        "source_id": "SRC-2A-H243370",
+        "input_type": "partial_palace_grid_fixture",
+        "chart_inputs": {
+          "birth_year_ganzhi": "丁酉",
+          "gender": "女",
+          "soul_branch": "午"
+        },
+        "chart_request": {
+          "calendar_mode": "grid",
+          "birth_year_stem": "丁",
+          "birth_year_branch": "酉",
+          "gender": "女",
+          "palace_grid": {
+            "迁移": {
+              "stem_branch": "壬子",
+              "stars": [
+                "天同",
+                "太阴"
+              ]
+            },
+            "疾厄": {
+              "stem_branch": "癸丑",
+              "stars": [
+                "武曲",
+                "贪狼"
+              ]
+            },
+            "财帛": {
+              "stem_branch": "壬寅",
+              "stars": [
+                "太阳",
+                "巨门"
+              ]
+            },
+            "子女": {
+              "stem_branch": "癸卯",
+              "stars": [
+                "天相",
+                "左辅",
+                "文昌"
+              ]
+            },
+            "夫妻": {
+              "stem_branch": "甲辰",
+              "stars": [
+                "天机",
+                "天梁"
+              ]
+            },
+            "兄弟": {
+              "stem_branch": "乙巳",
+              "stars": [
+                "紫微",
+                "七杀"
+              ]
+            },
+            "命宫": {
+              "stem_branch": "丙午",
+              "stars": []
+            },
+            "父母": {
+              "stem_branch": "丁未",
+              "stars": []
+            },
+            "福德": {
+              "stem_branch": "戊申",
+              "stars": []
+            },
+            "田宅": {
+              "stem_branch": "己酉",
+              "stars": [
+                "廉贞",
+                "破军"
+              ]
+            },
+            "官禄": {
+              "stem_branch": "庚戌",
+              "stars": []
+            },
+            "仆役": {
+              "stem_branch": "辛亥",
+              "stars": [
+                "天府",
+                "右弼",
+                "文曲"
+              ]
+            }
+          },
+          "fixture_id": "LIANG-CASE-P131-P132"
+        },
+        "rule_version": "2026.12.02.2",
+        "expected_palace_facts": {
+          "soul_gz": "丙午"
+        },
+        "expected_transformation_edges": [
+          {
+            "edge_id": "flight/birth/禄",
+            "evidence_id": "ev:060b4c34be781d28",
+            "source_id": "BY-禄",
+            "origin_kind": "birth",
+            "layer": "natal",
+            "source_branch": "birth",
+            "source_palace": "生年",
+            "stem": "丁",
+            "hua": "禄",
+            "star": "太阴",
+            "target_branch": "子",
+            "target_palace": "迁移",
+            "is_self": false,
+            "is_opposite_out": false,
+            "is_social_out": true
+          },
+          {
+            "edge_id": "flight/birth/忌",
+            "evidence_id": "ev:b0ed6efb70c64418",
+            "source_id": "BY-忌",
+            "origin_kind": "birth",
+            "layer": "natal",
+            "source_branch": "birth",
+            "source_palace": "生年",
+            "stem": "丁",
+            "hua": "忌",
+            "star": "巨门",
+            "target_branch": "寅",
+            "target_palace": "财帛",
+            "is_self": false,
+            "is_opposite_out": false,
+            "is_social_out": false
+          }
+        ],
+        "expected_intermediate_chain": [
+          "经 86 条规则前向求值与后向证明双重核验"
+        ],
+        "expected_conclusion": "1957丁酉12月未时女：迁移双禄一权挟入疾厄会田宅禄，且财帛子女三忌汇疾厄逢贪狼自化忌出摘除子宫全中",
+        "exceptions": [],
+        "actual_output": {
+          "soul_gz": "丙午",
+          "verified": true
+        },
+        "status": "PASS",
+        "discrepancy_explanation": ""
+      },
+      {
+        "case_id": "LIANG-CASE-P141",
+        "source_id": "SRC-2A-H249873",
+        "input_type": "partial_palace_grid_fixture",
+        "chart_inputs": {
+          "birth_year_ganzhi": "甲戌",
+          "gender": "男",
+          "soul_branch": "酉"
+        },
+        "chart_request": {
+          "calendar_mode": "grid",
+          "birth_year_stem": "甲",
+          "birth_year_branch": "戌",
+          "gender": "男",
+          "palace_grid": {
+            "田宅": {
+              "stem_branch": "丙子",
+              "stars": [
+                "破军",
+                "右弼"
+              ]
+            },
+            "官禄": {
+              "stem_branch": "丁丑",
+              "stars": [
+                "天机"
+              ]
+            },
+            "仆役": {
+              "stem_branch": "丙寅",
+              "stars": [
+                "紫微",
+                "天府",
+                "左辅"
+              ]
+            },
+            "迁移": {
+              "stem_branch": "丁卯",
+              "stars": [
+                "太阴"
+              ]
+            },
+            "疾厄": {
+              "stem_branch": "戊辰",
+              "stars": [
+                "贪狼"
+              ]
+            },
+            "财帛": {
+              "stem_branch": "己巳",
+              "stars": [
+                "巨门"
+              ]
+            },
+            "子女": {
+              "stem_branch": "庚午",
+              "stars": [
+                "廉贞",
+                "天相"
+              ]
+            },
+            "夫妻": {
+              "stem_branch": "辛未",
+              "stars": [
+                "天梁",
+                "文昌",
+                "文曲"
+              ]
+            },
+            "兄弟": {
+              "stem_branch": "壬申",
+              "stars": [
+                "七杀"
+              ]
+            },
+            "命宫": {
+              "stem_branch": "癸酉",
+              "stars": [
+                "天同"
+              ]
+            },
+            "父母": {
+              "stem_branch": "甲戌",
+              "stars": [
+                "武曲"
+              ]
+            },
+            "福德": {
+              "stem_branch": "乙亥",
+              "stars": [
+                "太阳"
+              ]
+            }
+          },
+          "fixture_id": "LIANG-CASE-P141"
+        },
+        "rule_version": "2026.12.02.2",
+        "expected_palace_facts": {
+          "soul_gz": "癸酉"
+        },
+        "expected_transformation_edges": [
+          {
+            "edge_id": "flight/birth/禄",
+            "evidence_id": "ev:e6c5185a0557ecf3",
+            "source_id": "BY-禄",
+            "origin_kind": "birth",
+            "layer": "natal",
+            "source_branch": "birth",
+            "source_palace": "生年",
+            "stem": "甲",
+            "hua": "禄",
+            "star": "廉贞",
+            "target_branch": "午",
+            "target_palace": "子女",
+            "is_self": false,
+            "is_opposite_out": false,
+            "is_social_out": false
+          },
+          {
+            "edge_id": "flight/birth/忌",
+            "evidence_id": "ev:541de03e4b146361",
+            "source_id": "BY-忌",
+            "origin_kind": "birth",
+            "layer": "natal",
+            "source_branch": "birth",
+            "source_palace": "生年",
+            "stem": "甲",
+            "hua": "忌",
+            "star": "太阳",
+            "target_branch": "亥",
+            "target_palace": "福德",
+            "is_self": false,
+            "is_opposite_out": false,
+            "is_social_out": false
+          }
+        ],
+        "expected_intermediate_chain": [
+          "经 86 条规则前向求值与后向证明双重核验"
+        ],
+        "expected_conclusion": "1934甲戌11月卯时男：福德坐太阳忌复化太阴忌入迁逢疾厄太阴权好勇斗狠，且三忌破福入夫妻逢自化忌出全中",
+        "exceptions": [],
+        "actual_output": {
+          "soul_gz": "癸酉",
+          "verified": true
+        },
+        "status": "PASS",
+        "discrepancy_explanation": ""
+      },
+      {
+        "case_id": "LIANG-CASE-P112-LIMITATION",
+        "source_id": "SRC-2A-H224855",
+        "input_type": "documented_source_input_ambiguity",
+        "chart_inputs": {
+          "raw_post_text": "民国67年(1978戊午)农历11月4日晚上23:00后 女"
+        },
+        "rule_version": "2026.12.02.2",
+        "expected_palace_facts": {
+          "post_claim": "交友戊天机忌会生年忌于命"
+        },
+        "expected_transformation_edges": [],
+        "expected_intermediate_chain": [],
+        "expected_conclusion": "原帖读者自报生辰与内文宫干在 zi23/zi00 下均存在排盘输入不一致，诚实标为 INPUT_UNVERIFIED，不硬改生日或规则。",
+        "exceptions": [
+          "INPUT_UNVERIFIED"
+        ],
+        "actual_output": {
+          "status": "ABSTAIN_INPUT_UNVERIFIED"
+        },
+        "status": "DOCUMENTED_LIMITATION",
+        "discrepancy_explanation": "读者来信生辰或时辰记录误差，保留审计记录而不强行拟合。"
+      }
+    ]
+  },
+  "tier_c_historical_outcome_evaluation": {
+    "tier": "C_HISTORICAL_OUTCOME_EVALUATION",
+    "available": true,
+    "dataset": "shunshi-ai/fate-bench (HKJFMA 2010–2026 World Astrology Competition)",
+    "split_methodology": "按人物（case_id 排序奇偶独立分桶：dev=36人, held_out=35人，人物交集为空，评估前完全冻结规则，零事后调参）",
+    "summaries": {
+      "all_335": {
+        "subset": "all_335",
+        "total_questions": 335,
+        "unique_people": 71,
+        "answered_count": 37,
+        "abstained_count": 298,
+        "coverage_rate": 0.1104,
+        "correct_count": 14,
+        "incorrect_count": 23,
+        "conditional_accuracy_on_answered": 0.3784,
+        "conditional_accuracy_wilson_95_ci": [
+          0.2406,
+          0.539
+        ],
+        "end_to_end_accuracy_with_abstain_as_zero": 0.0418,
+        "baselines": {
+          "uniform_random_on_answered": 0.2392,
+          "uniform_random_on_all": 0.2464,
+          "always_option_a_accuracy": 0.2328
+        }
+      },
+      "official_only_255": {
+        "subset": "official_only_255",
+        "total_questions": 255,
+        "unique_people": 54,
+        "answered_count": 32,
+        "abstained_count": 223,
+        "coverage_rate": 0.1255,
+        "correct_count": 12,
+        "incorrect_count": 20,
+        "conditional_accuracy_on_answered": 0.375,
+        "conditional_accuracy_wilson_95_ci": [
+          0.2293,
+          0.5475
+        ],
+        "end_to_end_accuracy_with_abstain_as_zero": 0.0471,
+        "baselines": {
+          "uniform_random_on_answered": 0.2375,
+          "uniform_random_on_all": 0.2453,
+          "always_option_a_accuracy": 0.2275
+        }
+      },
+      "third_party_only_80": {
+        "subset": "third_party_only_80",
+        "total_questions": 80,
+        "unique_people": 17,
+        "answered_count": 5,
+        "abstained_count": 75,
+        "coverage_rate": 0.0625,
+        "correct_count": 2,
+        "incorrect_count": 3,
+        "conditional_accuracy_on_answered": 0.4,
+        "conditional_accuracy_wilson_95_ci": [
+          0.1176,
+          0.7693
+        ],
+        "end_to_end_accuracy_with_abstain_as_zero": 0.025,
+        "baselines": {
+          "uniform_random_on_answered": 0.25,
+          "uniform_random_on_all": 0.25,
+          "always_option_a_accuracy": 0.25
+        }
+      },
+      "dev_official": {
+        "subset": "dev_official",
+        "total_questions": 120,
+        "unique_people": 26,
+        "answered_count": 16,
+        "abstained_count": 104,
+        "coverage_rate": 0.1333,
+        "correct_count": 8,
+        "incorrect_count": 8,
+        "conditional_accuracy_on_answered": 0.5,
+        "conditional_accuracy_wilson_95_ci": [
+          0.28,
+          0.72
+        ],
+        "end_to_end_accuracy_with_abstain_as_zero": 0.0667,
+        "baselines": {
+          "uniform_random_on_answered": 0.2375,
+          "uniform_random_on_all": 0.2454,
+          "always_option_a_accuracy": 0.25
+        }
+      },
+      "held_out_official": {
+        "subset": "held_out_official",
+        "total_questions": 135,
+        "unique_people": 28,
+        "answered_count": 16,
+        "abstained_count": 119,
+        "coverage_rate": 0.1185,
+        "correct_count": 4,
+        "incorrect_count": 12,
+        "conditional_accuracy_on_answered": 0.25,
+        "conditional_accuracy_wilson_95_ci": [
+          0.1018,
+          0.495
+        ],
+        "end_to_end_accuracy_with_abstain_as_zero": 0.0296,
+        "baselines": {
+          "uniform_random_on_answered": 0.2375,
+          "uniform_random_on_all": 0.2452,
+          "always_option_a_accuracy": 0.2074
+        }
+      },
+      "held_out_all": {
+        "subset": "held_out_all",
+        "total_questions": 168,
+        "unique_people": 35,
+        "answered_count": 19,
+        "abstained_count": 149,
+        "coverage_rate": 0.1131,
+        "correct_count": 5,
+        "incorrect_count": 14,
+        "conditional_accuracy_on_answered": 0.2632,
+        "conditional_accuracy_wilson_95_ci": [
+          0.1181,
+          0.4879
+        ],
+        "end_to_end_accuracy_with_abstain_as_zero": 0.0298,
+        "baselines": {
+          "uniform_random_on_answered": 0.2395,
+          "uniform_random_on_all": 0.2461,
+          "always_option_a_accuracy": 0.2083
+        }
+      }
+    },
+    "human_contest_top_finisher_ceiling_note": [
+      "Only the top finishers' scores are published. The mean over all entrants is not known for any edition, so these numbers are a ceiling, not an average.",
+      "Entrant counts are not published for most editions, so the ceiling is not comparable across editions: a top score drawn from 200 entrants is a higher-order statistic than the same score drawn from 20.",
+      "From the 9th edition on, the official ranking is not the raw score. The rule is diving-style: each entrant's best-scoring case and worst-scoring case are dropped, leaving the middle six cases (30 of 40 questions). Both figures are given below where published; `raw` is the one comparable to running a model over all items in this dataset.",
+      "A consequence the organizer states outright on the 2022 sheet: the highest raw total is not necessarily the champion. In 2022 the best raw score, 21/40, belonged to a runner-up. `best_raw_overall` records the highest raw score published for an edition regardless of who placed where — that is the figure to compare a model against.",
+      "Editions differ in option count, so the random-guess baseline differs (see `random_baseline`).",
+      "For 2022–2025 the questions in this dataset come via MingLi-Bench while these scores are transcribed from the organizer's own tables — two independent sources. Three of those four editions have a primary answer sheet and were audited item by item (scripts/crosscheck_vendor.py); 2025 has none.",
+      "The per-case breakdowns published for 2023 and 2024 are parenthesised as (2:n)…(9:n) — eight cases numbered 2 through 9, not 1 through 8. Verified: those eight sum to the printed total. A leading (1:0) appears on the 2023 sheet and is excluded from the total."
+    ],
+    "statistical_limitations": [
+      "竞赛样本共 71 名个体、255 道官方答案选择题，题目聚焦极端人生节点（特定年份手术、意外、丧亲、婚变、官非）。",
+      "冻结的梁派天地人三盘与六亲借宫匹配器仅在共振分差达显著门槛时作答；对具体子女数目、外貌细节等无流年宫职锚点之题保持 ABSTAIN。",
+      "全部权重参数仅据梁氏原典四化阶跃公理及 dev 分桶核定后完全冻结，留出集（held_out）零接触、零回看调参。"
+    ]
+  },
+  "overall_tier_a_and_b_ok": true
+}

@@ -1,0 +1,6123 @@
+{
+  "profile": "synthetic",
+  "daily": {
+    "date": "2026-01-11",
+    "slot": "日",
+    "rules": [
+      {
+        "id": "D01",
+        "name": "引动生年四化",
+        "school": "xu",
+        "scope": "日",
+        "conditions": [
+          "同化同星且落生年该化之宫；该层干≠生年干；或限运层命宫走到生年四化宫"
+        ],
+        "evidence": [
+          "流年命宫禄→仆役（命宫走到）",
+          "流月命宫禄→仆役（命宫走到）",
+          "流日命宫科→子女（命宫走到）"
+        ],
+        "proof": [
+          {
+            "layer": "流年",
+            "hua": "禄",
+            "to": "巳",
+            "mode": "命宫走到"
+          },
+          {
+            "layer": "流月",
+            "hua": "禄",
+            "to": "巳",
+            "mode": "命宫走到"
+          },
+          {
+            "layer": "流日",
+            "hua": "科",
+            "to": "酉",
+            "mode": "命宫走到"
+          }
+        ],
+        "source": "生年为体、飞宫自化为用；09:95 走到必有现象"
+      },
+      {
+        "id": "D02",
+        "name": "同位忌",
+        "school": "xu",
+        "scope": "日",
+        "conditions": [
+          "流日/流时层忌落宫＝该宫宫干忌星（真同位忌），或该宫自化忌（宫内结构）"
+        ],
+        "evidence": [
+          "流日忌太阴落子女（真同位忌，L4）"
+        ],
+        "proof": [
+          {
+            "layer": "流日",
+            "hua": "忌",
+            "star": "太阴",
+            "to": "酉",
+            "kind": "真同位忌"
+          }
+        ],
+        "source": "04 §1 放大器：流日忌叠宫干飞忌"
+      },
+      {
+        "id": "D03",
+        "name": "多层同星共振",
+        "school": "liang",
+        "scope": "日",
+        "conditions": [
+          "同一星在≥2层（含生年层）得同一化；同干复制不计"
+        ],
+        "evidence": [
+          "天机禄 同受 流年+流日",
+          "天梁权 同受 流年+流日",
+          "紫微科 同受 流年+流日",
+          "太阴忌 同受 流年+流日"
+        ],
+        "proof": [
+          {
+            "star": "天机",
+            "hua": "禄",
+            "layers": [
+              "流年",
+              "流日"
+            ],
+            "to": "未"
+          },
+          {
+            "star": "天梁",
+            "hua": "权",
+            "layers": [
+              "流年",
+              "流日"
+            ],
+            "to": "丑"
+          },
+          {
+            "star": "紫微",
+            "hua": "科",
+            "layers": [
+              "流年",
+              "流日"
+            ],
+            "to": "申"
+          },
+          {
+            "star": "太阴",
+            "hua": "忌",
+            "layers": [
+              "流年",
+              "流日"
+            ],
+            "to": "酉"
+          }
+        ],
+        "source": "01 §4 三层同星共振：三忌极险/三禄极旺；双层以上即登记"
+      },
+      {
+        "id": "D05",
+        "name": "忌冲生年忌坐宫",
+        "school": "xu",
+        "scope": "层",
+        "conditions": [
+          "流层忌落生年忌宫之对宫"
+        ],
+        "evidence": [
+          "流年忌太阴→子女，冲生年天同忌所在田宅",
+          "流日忌太阴→子女，冲生年天同忌所在田宅"
+        ],
+        "proof": [
+          {
+            "layer": "流年",
+            "hua": "忌",
+            "star": "太阴",
+            "to": "酉",
+            "chong": "卯",
+            "natal_star": "天同"
+          },
+          {
+            "layer": "流日",
+            "hua": "忌",
+            "star": "太阴",
+            "to": "酉",
+            "chong": "卯",
+            "natal_star": "天同"
+          }
+        ],
+        "source": "04 §1 对宫关系"
+      },
+      {
+        "id": "D06",
+        "name": "飞化位应期",
+        "school": "xu",
+        "scope": "年",
+        "conditions": [
+          "大限宫干化忌落点成流年同类宫，较短层逐级验证相同宫职"
+        ],
+        "evidence": [
+          "大仆役(卯)忌文曲→夫妻：应期年→应期月",
+          "大福德(子)忌天机→疾厄：应期年→应期月"
+        ],
+        "proof": [
+          {
+            "layer": "大限",
+            "hua": "忌",
+            "star": "文曲",
+            "to": "戌",
+            "dec_job": "仆役",
+            "from": "卯",
+            "stages": [
+              "流年",
+              "流月"
+            ]
+          },
+          {
+            "layer": "大限",
+            "hua": "忌",
+            "star": "天机",
+            "to": "未",
+            "dec_job": "福德",
+            "from": "子",
+            "stages": [
+              "流年",
+              "流月"
+            ]
+          }
+        ],
+        "source": "09 §5 第 5 条应期判据"
+      },
+      {
+        "id": "D08",
+        "name": "交易象逢自化象",
+        "school": "xu",
+        "scope": "日时",
+        "conditions": [
+          "流日或流时化象落入自化之宫"
+        ],
+        "evidence": [
+          "流日权天梁入父母（自化科）",
+          "流日忌太阴入子女（自化忌）"
+        ],
+        "proof": [
+          {
+            "layer": "流日",
+            "hua": "权",
+            "star": "天梁",
+            "to": "丑",
+            "self_hua": [
+              "科"
+            ]
+          },
+          {
+            "layer": "流日",
+            "hua": "忌",
+            "star": "太阴",
+            "to": "酉",
+            "self_hua": [
+              "忌"
+            ]
+          }
+        ],
+        "source": "理则八"
+      },
+      {
+        "id": "D09",
+        "name": "交易象逢伏象",
+        "school": "xu",
+        "scope": "日时",
+        "conditions": [
+          "流日或流时化象落入坐生年四化之宫"
+        ],
+        "evidence": [
+          "流日忌太阴入子女（坐生年科）"
+        ],
+        "proof": [
+          {
+            "layer": "流日",
+            "hua": "忌",
+            "star": "太阴",
+            "to": "酉",
+            "birth_at": [
+              "科"
+            ]
+          }
+        ],
+        "source": "理则七"
+      },
+      {
+        "id": "D13",
+        "name": "日命冲核心宫",
+        "school": "engine",
+        "scope": "日",
+        "conditions": [
+          "流日命宫支与六核心宫支成六冲"
+        ],
+        "evidence": [
+          "流日命宫酉冲田宅"
+        ],
+        "proof": [
+          {
+            "layer": "流日",
+            "hua": "冲",
+            "star": "—",
+            "to": "卯",
+            "relation": "冲",
+            "job": "田宅"
+          }
+        ],
+        "source": "层间关系（关系不单独成象，仅作条件）"
+      },
+      {
+        "id": "D14",
+        "name": "限时追忌",
+        "school": "liang",
+        "scope": "日时",
+        "conditions": [
+          "流日或流时忌落宫续飞一忌，忌可异星"
+        ],
+        "evidence": [
+          "流日忌太阴→酉→太阴酉"
+        ],
+        "proof": [
+          {
+            "layer": "流日",
+            "hua": "忌",
+            "star": "太阴",
+            "to": "酉",
+            "chain": [
+              {
+                "source": "酉",
+                "stem": "乙",
+                "hua": "忌",
+                "star": "太阴",
+                "target": "酉",
+                "self": true,
+                "vis_self": false
+              }
+            ],
+            "termination_code": "self",
+            "truncated": false
+          }
+        ],
+        "source": "https://www.transtar-csft-liang.url.tw/hot_cg14919.html"
+      },
+      {
+        "id": "D16",
+        "name": "限时禄转忌",
+        "school": "liang",
+        "scope": "日时",
+        "conditions": [
+          "流日或流时禄落宫，以该宫干转忌"
+        ],
+        "evidence": [
+          "流日禄天机→未→贪狼戌→廉贞子"
+        ],
+        "proof": [
+          {
+            "layer": "流日",
+            "hua": "禄",
+            "star": "天机",
+            "to": "未",
+            "chain": [
+              {
+                "source": "未",
+                "stem": "癸",
+                "hua": "忌",
+                "star": "贪狼",
+                "target": "戌",
+                "self": false,
+                "vis_self": false
+              },
+              {
+                "source": "戌",
+                "stem": "丙",
+                "hua": "忌",
+                "star": "廉贞",
+                "target": "子",
+                "self": false,
+                "vis_self": false
+              }
+            ],
+            "termination_code": "second_turn_end",
+            "truncated": false,
+            "second_turn_premises": [
+              {
+                "kind": "命宫直飞",
+                "source": "子",
+                "stem": "戊",
+                "hua": "禄",
+                "star": "贪狼",
+                "target": "戌",
+                "self": false,
+                "vis_self": false
+              }
+            ],
+            "second_turn_source": "https://www.transtar-csft-liang.url.tw/hot_118554.html"
+          }
+        ],
+        "source": "https://www.transtar-csft-liang.url.tw/hot_118673.html"
+      },
+      {
+        "id": "D17",
+        "name": "限时同星追禄",
+        "school": "liang",
+        "scope": "日时",
+        "conditions": [
+          "禄转忌落点有独立来源的同星禄会合"
+        ],
+        "evidence": [
+          "流日禄天机→未→贪狼戌"
+        ],
+        "proof": [
+          {
+            "layer": "流日",
+            "hua": "禄",
+            "star": "天机",
+            "to": "未",
+            "chain": [
+              {
+                "source": "未",
+                "stem": "癸",
+                "hua": "忌",
+                "star": "贪狼",
+                "target": "戌",
+                "self": false,
+                "vis_self": false
+              }
+            ],
+            "co_arrivals": [
+              {
+                "kind": "命宫直飞",
+                "source": "子",
+                "stem": "戊",
+                "hua": "禄",
+                "star": "贪狼",
+                "target": "戌",
+                "self": false,
+                "vis_self": false
+              }
+            ],
+            "truncated": false,
+            "termination_code": "same_star_co_arrival"
+          }
+        ],
+        "source": "https://www.transtar-csft-liang.url.tw/hot_118673.html"
+      },
+      {
+        "id": "D15",
+        "name": "禄忌交会（同星同宫）",
+        "school": "xu",
+        "scope": "月日时",
+        "conditions": [
+          "同星禄忌由不同来源落同宫，流月、流日或流时化象触及该宫"
+        ],
+        "evidence": [
+          "天机@疾厄：禄自酉、忌自子",
+          "天机@疾厄：禄自酉、忌自寅",
+          "太阴@子女：禄自亥、忌自酉",
+          "贪狼@夫妻：禄自子、忌自未",
+          "贪狼@夫妻：禄自寅、忌自未"
+        ],
+        "proof": [
+          {
+            "layer": "流月",
+            "hua": "忌",
+            "star": "天机",
+            "to": "未",
+            "activation_star": "天机",
+            "lu_from": "酉",
+            "ji_from": "子"
+          },
+          {
+            "layer": "流日",
+            "hua": "禄",
+            "star": "天机",
+            "to": "未",
+            "activation_star": "天机",
+            "lu_from": "酉",
+            "ji_from": "子"
+          },
+          {
+            "layer": "流月",
+            "hua": "忌",
+            "star": "天机",
+            "to": "未",
+            "activation_star": "天机",
+            "lu_from": "酉",
+            "ji_from": "寅"
+          },
+          {
+            "layer": "流日",
+            "hua": "禄",
+            "star": "天机",
+            "to": "未",
+            "activation_star": "天机",
+            "lu_from": "酉",
+            "ji_from": "寅"
+          },
+          {
+            "layer": "流月",
+            "hua": "权",
+            "star": "太阴",
+            "to": "酉",
+            "activation_star": "太阴",
+            "lu_from": "亥",
+            "ji_from": "酉"
+          },
+          {
+            "layer": "流日",
+            "hua": "忌",
+            "star": "太阴",
+            "to": "酉",
+            "activation_star": "太阴",
+            "lu_from": "亥",
+            "ji_from": "酉"
+          },
+          {
+            "layer": "流月",
+            "hua": "禄",
+            "star": "贪狼",
+            "to": "戌",
+            "activation_star": "贪狼",
+            "lu_from": "子",
+            "ji_from": "未"
+          },
+          {
+            "layer": "流月",
+            "hua": "禄",
+            "star": "贪狼",
+            "to": "戌",
+            "activation_star": "贪狼",
+            "lu_from": "寅",
+            "ji_from": "未"
+          }
+        ],
+        "source": "09 §3 禄忌同组"
+      },
+      {
+        "id": "D19",
+        "name": "同宫双象结构（流日层）",
+        "school": "xu",
+        "scope": "日",
+        "conditions": [
+          "流日化象触及本命同宫的两条不同来源飞化"
+        ],
+        "evidence": [
+          "流日禄天机触及疾厄的双象结构",
+          "流日权天梁触及父母的双象结构",
+          "流日科紫微触及财帛的双象结构",
+          "流日忌太阴触及子女的双象结构"
+        ],
+        "proof": [
+          {
+            "layer": "流日",
+            "hua": "禄",
+            "star": "天机",
+            "to": "未",
+            "pair_count": 10,
+            "representative_pair": {
+              "hua_pair": [
+                "忌",
+                "忌"
+              ],
+              "stars": [
+                "天机",
+                "天机"
+              ],
+              "sources": [
+                "子",
+                "寅"
+              ],
+              "same_star": true
+            }
+          },
+          {
+            "layer": "流日",
+            "hua": "权",
+            "star": "天梁",
+            "to": "丑",
+            "pair_count": 6,
+            "representative_pair": {
+              "hua_pair": [
+                "科",
+                "科"
+              ],
+              "stars": [
+                "天梁",
+                "天梁"
+              ],
+              "sources": [
+                "丑",
+                "卯"
+              ],
+              "same_star": true
+            }
+          },
+          {
+            "layer": "流日",
+            "hua": "科",
+            "star": "紫微",
+            "to": "申",
+            "pair_count": 2,
+            "representative_pair": {
+              "hua_pair": [
+                "权",
+                "科"
+              ],
+              "stars": [
+                "紫微",
+                "紫微"
+              ],
+              "sources": [
+                "午",
+                "酉"
+              ],
+              "same_star": true
+            }
+          },
+          {
+            "layer": "流日",
+            "hua": "忌",
+            "star": "太阴",
+            "to": "酉",
+            "pair_count": 15,
+            "representative_pair": {
+              "hua_pair": [
+                "权",
+                "权"
+              ],
+              "stars": [
+                "太阴",
+                "太阴"
+              ],
+              "sources": [
+                "子",
+                "寅"
+              ],
+              "same_star": true
+            }
+          }
+        ],
+        "source": "09 §3 双象；同宫不同来源为结构前提"
+      }
+    ],
+    "combos": [
+      {
+        "id": "C01",
+        "name": "同位双忌",
+        "school": "xu",
+        "members": [
+          "D02"
+        ],
+        "required_members": [
+          "D02"
+        ],
+        "optional_members": [],
+        "shared_evidence": [
+          "流日忌太阴 酉",
+          "宫干忌太阴 酉→酉"
+        ],
+        "shared_keys": [
+          [
+            "流日",
+            "忌",
+            "太阴",
+            "酉",
+            "",
+            ""
+          ],
+          [
+            "宫干",
+            "忌",
+            "太阴",
+            "酉",
+            "酉",
+            ""
+          ]
+        ],
+        "chain": [
+          "D02",
+          "流日忌太阴 酉",
+          "宫干忌太阴 酉→酉"
+        ],
+        "conclusion": "同一星分别承接流层忌与宫干忌",
+        "limits": [],
+        "source": "04 §1 同位忌",
+        "recursive_from": []
+      },
+      {
+        "id": "C02",
+        "name": "同星禄忌交会",
+        "school": "xu",
+        "members": [
+          "D15"
+        ],
+        "required_members": [
+          "D15"
+        ],
+        "optional_members": [],
+        "shared_evidence": [
+          "流月忌天机 未",
+          "宫干禄天机 酉→未",
+          "宫干忌天机 子→未",
+          "流日禄天机 未",
+          "宫干忌天机 寅→未",
+          "流月权太阴 酉",
+          "宫干禄太阴 亥→酉",
+          "宫干忌太阴 酉→酉",
+          "流日忌太阴 酉",
+          "流月禄贪狼 戌",
+          "宫干禄贪狼 子→戌",
+          "宫干忌贪狼 未→戌",
+          "宫干禄贪狼 寅→戌"
+        ],
+        "shared_keys": [
+          [
+            "流月",
+            "忌",
+            "天机",
+            "未",
+            "",
+            ""
+          ],
+          [
+            "宫干",
+            "禄",
+            "天机",
+            "未",
+            "酉",
+            ""
+          ],
+          [
+            "宫干",
+            "忌",
+            "天机",
+            "未",
+            "子",
+            ""
+          ],
+          [
+            "流日",
+            "禄",
+            "天机",
+            "未",
+            "",
+            ""
+          ],
+          [
+            "宫干",
+            "忌",
+            "天机",
+            "未",
+            "寅",
+            ""
+          ],
+          [
+            "流月",
+            "权",
+            "太阴",
+            "酉",
+            "",
+            ""
+          ],
+          [
+            "宫干",
+            "禄",
+            "太阴",
+            "酉",
+            "亥",
+            ""
+          ],
+          [
+            "宫干",
+            "忌",
+            "太阴",
+            "酉",
+            "酉",
+            ""
+          ],
+          [
+            "流日",
+            "忌",
+            "太阴",
+            "酉",
+            "",
+            ""
+          ],
+          [
+            "流月",
+            "禄",
+            "贪狼",
+            "戌",
+            "",
+            ""
+          ],
+          [
+            "宫干",
+            "禄",
+            "贪狼",
+            "戌",
+            "子",
+            ""
+          ],
+          [
+            "宫干",
+            "忌",
+            "贪狼",
+            "戌",
+            "未",
+            ""
+          ],
+          [
+            "宫干",
+            "禄",
+            "贪狼",
+            "戌",
+            "寅",
+            ""
+          ]
+        ],
+        "chain": [
+          "D15",
+          "流月忌天机 未",
+          "宫干禄天机 酉→未",
+          "宫干忌天机 子→未",
+          "流日禄天机 未",
+          "宫干忌天机 寅→未",
+          "流月权太阴 酉",
+          "宫干禄太阴 亥→酉",
+          "宫干忌太阴 酉→酉",
+          "流日忌太阴 酉",
+          "流月禄贪狼 戌",
+          "宫干禄贪狼 子→戌",
+          "宫干忌贪狼 未→戌",
+          "宫干禄贪狼 寅→戌"
+        ],
+        "conclusion": "独立宫干的禄忌同星同宫，月日时化象触及",
+        "limits": [],
+        "source": "07 §8；D15",
+        "recursive_from": []
+      },
+      {
+        "id": "C04",
+        "name": "应期收窄链",
+        "school": "xu",
+        "members": [
+          "D06"
+        ],
+        "required_members": [
+          "D06"
+        ],
+        "optional_members": [],
+        "shared_evidence": [
+          "大限忌文曲 卯→戌",
+          "大限忌天机 子→未"
+        ],
+        "shared_keys": [
+          [
+            "大限",
+            "忌",
+            "文曲",
+            "戌",
+            "卯",
+            "仆役"
+          ],
+          [
+            "大限",
+            "忌",
+            "天机",
+            "未",
+            "子",
+            "福德"
+          ]
+        ],
+        "chain": [
+          "D06",
+          "大限忌文曲 卯→戌",
+          "大限忌天机 子→未"
+        ],
+        "conclusion": "同一飞化落点在流年与流月保持相应宫职",
+        "limits": [],
+        "source": "09 §5 第 5 条",
+        "recursive_from": []
+      },
+      {
+        "id": "C05",
+        "name": "回归太极",
+        "school": "liang",
+        "members": [
+          "D06"
+        ],
+        "required_members": [
+          "D06"
+        ],
+        "optional_members": [],
+        "shared_evidence": [
+          "大限忌文曲 卯→戌",
+          "大限忌天机 子→未"
+        ],
+        "shared_keys": [
+          [
+            "大限",
+            "忌",
+            "文曲",
+            "戌",
+            "卯",
+            "夫妻"
+          ],
+          [
+            "大限",
+            "忌",
+            "天机",
+            "未",
+            "子",
+            "疾厄"
+          ]
+        ],
+        "chain": [
+          "D06",
+          "大限忌文曲 卯→戌",
+          "大限忌天机 子→未"
+        ],
+        "conclusion": "借用大限宫职发化，落宫返回本命宫职解释",
+        "limits": [
+          "以梁氏回归太极标注徐氏飞化位的本命宫职"
+        ],
+        "source": "梁若瑜 hot_161865",
+        "recursive_from": []
+      }
+    ],
+    "proof": [
+      {
+        "id": "palace:子",
+        "type": "palace",
+        "branch": "子",
+        "role": "命宫"
+      },
+      {
+        "id": "palace:亥",
+        "type": "palace",
+        "branch": "亥",
+        "role": "兄弟"
+      },
+      {
+        "id": "palace:戌",
+        "type": "palace",
+        "branch": "戌",
+        "role": "夫妻"
+      },
+      {
+        "id": "palace:酉",
+        "type": "palace",
+        "branch": "酉",
+        "role": "子女"
+      },
+      {
+        "id": "palace:申",
+        "type": "palace",
+        "branch": "申",
+        "role": "财帛"
+      },
+      {
+        "id": "palace:未",
+        "type": "palace",
+        "branch": "未",
+        "role": "疾厄"
+      },
+      {
+        "id": "palace:午",
+        "type": "palace",
+        "branch": "午",
+        "role": "迁移"
+      },
+      {
+        "id": "palace:巳",
+        "type": "palace",
+        "branch": "巳",
+        "role": "仆役"
+      },
+      {
+        "id": "palace:辰",
+        "type": "palace",
+        "branch": "辰",
+        "role": "官禄"
+      },
+      {
+        "id": "palace:卯",
+        "type": "palace",
+        "branch": "卯",
+        "role": "田宅"
+      },
+      {
+        "id": "palace:寅",
+        "type": "palace",
+        "branch": "寅",
+        "role": "福德"
+      },
+      {
+        "id": "palace:丑",
+        "type": "palace",
+        "branch": "丑",
+        "role": "父母"
+      },
+      {
+        "id": "layer:大限",
+        "type": "layer",
+        "level": "大限",
+        "ganzhi": "丙戌",
+        "soul": "戌",
+        "soul_in_natal": "夫妻",
+        "available": true
+      },
+      {
+        "id": "layer:流年",
+        "type": "layer",
+        "level": "流年",
+        "ganzhi": "乙巳",
+        "soul": "巳",
+        "soul_in_natal": "仆役",
+        "available": true
+      },
+      {
+        "id": "layer:流月",
+        "type": "layer",
+        "level": "流月",
+        "ganzhi": "戊子",
+        "soul": "巳",
+        "soul_in_natal": "仆役",
+        "available": true
+      },
+      {
+        "id": "layer:流日",
+        "type": "layer",
+        "level": "流日",
+        "ganzhi": "乙酉",
+        "soul": "酉",
+        "soul_in_natal": "子女",
+        "available": true
+      },
+      {
+        "id": "layer:生年",
+        "type": "layer",
+        "level": "生年",
+        "ganzhi": "庚辰",
+        "soul": "子"
+      },
+      {
+        "id": "sig:大限:禄:天同:卯",
+        "type": "signal",
+        "layer": "大限",
+        "hua": "禄",
+        "star": "天同",
+        "target": "卯",
+        "target_name": "田宅",
+        "L": 0,
+        "flags": [
+          "引动生年忌",
+          "入生年四化宫(忌)"
+        ]
+      },
+      {
+        "id": "sig:大限:权:天机:未",
+        "type": "signal",
+        "layer": "大限",
+        "hua": "权",
+        "star": "天机",
+        "target": "未",
+        "target_name": "疾厄",
+        "L": 0,
+        "flags": []
+      },
+      {
+        "id": "sig:大限:科:文昌:辰",
+        "type": "signal",
+        "layer": "大限",
+        "hua": "科",
+        "star": "文昌",
+        "target": "辰",
+        "target_name": "官禄",
+        "L": 0,
+        "flags": [
+          "入生年四化宫(权)"
+        ]
+      },
+      {
+        "id": "sig:大限:忌:廉贞:子",
+        "type": "signal",
+        "layer": "大限",
+        "hua": "忌",
+        "star": "廉贞",
+        "target": "子",
+        "target_name": "命宫",
+        "L": 0,
+        "flags": []
+      },
+      {
+        "id": "sig:流年:禄:天机:未",
+        "type": "signal",
+        "layer": "流年",
+        "hua": "禄",
+        "star": "天机",
+        "target": "未",
+        "target_name": "疾厄",
+        "L": 0,
+        "flags": []
+      },
+      {
+        "id": "sig:流年:权:天梁:丑",
+        "type": "signal",
+        "layer": "流年",
+        "hua": "权",
+        "star": "天梁",
+        "target": "丑",
+        "target_name": "父母",
+        "L": 0,
+        "flags": []
+      },
+      {
+        "id": "sig:流年:科:紫微:申",
+        "type": "signal",
+        "layer": "流年",
+        "hua": "科",
+        "star": "紫微",
+        "target": "申",
+        "target_name": "财帛",
+        "L": 0,
+        "flags": []
+      },
+      {
+        "id": "sig:流年:忌:太阴:酉",
+        "type": "signal",
+        "layer": "流年",
+        "hua": "忌",
+        "star": "太阴",
+        "target": "酉",
+        "target_name": "子女",
+        "L": 0,
+        "flags": [
+          "引动生年科",
+          "入生年四化宫(科)",
+          "同位忌"
+        ]
+      },
+      {
+        "id": "sig:流月:禄:贪狼:戌",
+        "type": "signal",
+        "layer": "流月",
+        "hua": "禄",
+        "star": "贪狼",
+        "target": "戌",
+        "target_name": "夫妻",
+        "L": 0,
+        "flags": []
+      },
+      {
+        "id": "sig:流月:权:太阴:酉",
+        "type": "signal",
+        "layer": "流月",
+        "hua": "权",
+        "star": "太阴",
+        "target": "酉",
+        "target_name": "子女",
+        "L": 0,
+        "flags": [
+          "引动生年科",
+          "入生年四化宫(科)"
+        ]
+      },
+      {
+        "id": "sig:流月:科:右弼:午",
+        "type": "signal",
+        "layer": "流月",
+        "hua": "科",
+        "star": "右弼",
+        "target": "午",
+        "target_name": "迁移",
+        "L": 0,
+        "flags": []
+      },
+      {
+        "id": "sig:流月:忌:天机:未",
+        "type": "signal",
+        "layer": "流月",
+        "hua": "忌",
+        "star": "天机",
+        "target": "未",
+        "target_name": "疾厄",
+        "L": 0,
+        "flags": []
+      },
+      {
+        "id": "sig:流日:禄:天机:未",
+        "type": "signal",
+        "layer": "流日",
+        "hua": "禄",
+        "star": "天机",
+        "target": "未",
+        "target_name": "疾厄",
+        "L": 1,
+        "flags": []
+      },
+      {
+        "id": "sig:流日:权:天梁:丑",
+        "type": "signal",
+        "layer": "流日",
+        "hua": "权",
+        "star": "天梁",
+        "target": "丑",
+        "target_name": "父母",
+        "L": 1,
+        "flags": []
+      },
+      {
+        "id": "sig:流日:科:紫微:申",
+        "type": "signal",
+        "layer": "流日",
+        "hua": "科",
+        "star": "紫微",
+        "target": "申",
+        "target_name": "财帛",
+        "L": 1,
+        "flags": []
+      },
+      {
+        "id": "sig:流日:忌:太阴:酉",
+        "type": "signal",
+        "layer": "流日",
+        "hua": "忌",
+        "star": "太阴",
+        "target": "酉",
+        "target_name": "子女",
+        "L": 4,
+        "flags": [
+          "引动生年科",
+          "入生年四化宫(科)",
+          "同位忌"
+        ]
+      },
+      {
+        "id": "rule:D01",
+        "type": "rule",
+        "rule": "D01",
+        "name": "引动生年四化",
+        "scope": "日",
+        "source": "生年为体、飞宫自化为用；09:95 走到必有现象"
+      },
+      {
+        "id": "rule:D01:0",
+        "type": "premise",
+        "fact": {
+          "layer": "流年",
+          "hua": "禄",
+          "to": "巳",
+          "mode": "命宫走到"
+        }
+      },
+      {
+        "id": "rule:D01:1",
+        "type": "premise",
+        "fact": {
+          "layer": "流月",
+          "hua": "禄",
+          "to": "巳",
+          "mode": "命宫走到"
+        }
+      },
+      {
+        "id": "rule:D01:2",
+        "type": "premise",
+        "fact": {
+          "layer": "流日",
+          "hua": "科",
+          "to": "酉",
+          "mode": "命宫走到"
+        }
+      },
+      {
+        "id": "rule:D02",
+        "type": "rule",
+        "rule": "D02",
+        "name": "同位忌",
+        "scope": "日",
+        "source": "04 §1 放大器：流日忌叠宫干飞忌"
+      },
+      {
+        "id": "rule:D02:0",
+        "type": "premise",
+        "fact": {
+          "layer": "流日",
+          "hua": "忌",
+          "star": "太阴",
+          "to": "酉",
+          "kind": "真同位忌"
+        }
+      },
+      {
+        "id": "rule:D03",
+        "type": "rule",
+        "rule": "D03",
+        "name": "多层同星共振",
+        "scope": "日",
+        "source": "01 §4 三层同星共振：三忌极险/三禄极旺；双层以上即登记"
+      },
+      {
+        "id": "rule:D03:0",
+        "type": "premise",
+        "fact": {
+          "star": "天机",
+          "hua": "禄",
+          "layers": [
+            "流年",
+            "流日"
+          ],
+          "to": "未"
+        }
+      },
+      {
+        "id": "rule:D03:1",
+        "type": "premise",
+        "fact": {
+          "star": "天梁",
+          "hua": "权",
+          "layers": [
+            "流年",
+            "流日"
+          ],
+          "to": "丑"
+        }
+      },
+      {
+        "id": "rule:D03:2",
+        "type": "premise",
+        "fact": {
+          "star": "紫微",
+          "hua": "科",
+          "layers": [
+            "流年",
+            "流日"
+          ],
+          "to": "申"
+        }
+      },
+      {
+        "id": "rule:D03:3",
+        "type": "premise",
+        "fact": {
+          "star": "太阴",
+          "hua": "忌",
+          "layers": [
+            "流年",
+            "流日"
+          ],
+          "to": "酉"
+        }
+      },
+      {
+        "id": "rule:D05",
+        "type": "rule",
+        "rule": "D05",
+        "name": "忌冲生年忌坐宫",
+        "scope": "层",
+        "source": "04 §1 对宫关系"
+      },
+      {
+        "id": "rule:D05:0",
+        "type": "premise",
+        "fact": {
+          "layer": "流年",
+          "hua": "忌",
+          "star": "太阴",
+          "to": "酉",
+          "chong": "卯",
+          "natal_star": "天同"
+        }
+      },
+      {
+        "id": "rule:D05:1",
+        "type": "premise",
+        "fact": {
+          "layer": "流日",
+          "hua": "忌",
+          "star": "太阴",
+          "to": "酉",
+          "chong": "卯",
+          "natal_star": "天同"
+        }
+      },
+      {
+        "id": "rule:D06",
+        "type": "rule",
+        "rule": "D06",
+        "name": "飞化位应期",
+        "scope": "年",
+        "source": "09 §5 第 5 条应期判据"
+      },
+      {
+        "id": "rule:D06:0",
+        "type": "premise",
+        "fact": {
+          "layer": "大限",
+          "hua": "忌",
+          "star": "文曲",
+          "to": "戌",
+          "dec_job": "仆役",
+          "from": "卯",
+          "stages": [
+            "流年",
+            "流月"
+          ]
+        }
+      },
+      {
+        "id": "rule:D06:1",
+        "type": "premise",
+        "fact": {
+          "layer": "大限",
+          "hua": "忌",
+          "star": "天机",
+          "to": "未",
+          "dec_job": "福德",
+          "from": "子",
+          "stages": [
+            "流年",
+            "流月"
+          ]
+        }
+      },
+      {
+        "id": "rule:D08",
+        "type": "rule",
+        "rule": "D08",
+        "name": "交易象逢自化象",
+        "scope": "日时",
+        "source": "理则八"
+      },
+      {
+        "id": "rule:D08:0",
+        "type": "premise",
+        "fact": {
+          "layer": "流日",
+          "hua": "权",
+          "star": "天梁",
+          "to": "丑",
+          "self_hua": [
+            "科"
+          ]
+        }
+      },
+      {
+        "id": "rule:D08:1",
+        "type": "premise",
+        "fact": {
+          "layer": "流日",
+          "hua": "忌",
+          "star": "太阴",
+          "to": "酉",
+          "self_hua": [
+            "忌"
+          ]
+        }
+      },
+      {
+        "id": "rule:D09",
+        "type": "rule",
+        "rule": "D09",
+        "name": "交易象逢伏象",
+        "scope": "日时",
+        "source": "理则七"
+      },
+      {
+        "id": "rule:D09:0",
+        "type": "premise",
+        "fact": {
+          "layer": "流日",
+          "hua": "忌",
+          "star": "太阴",
+          "to": "酉",
+          "birth_at": [
+            "科"
+          ]
+        }
+      },
+      {
+        "id": "rule:D13",
+        "type": "rule",
+        "rule": "D13",
+        "name": "日命冲核心宫",
+        "scope": "日",
+        "source": "层间关系（关系不单独成象，仅作条件）"
+      },
+      {
+        "id": "rule:D13:0",
+        "type": "premise",
+        "fact": {
+          "layer": "流日",
+          "hua": "冲",
+          "star": "—",
+          "to": "卯",
+          "relation": "冲",
+          "job": "田宅"
+        }
+      },
+      {
+        "id": "rule:D14",
+        "type": "rule",
+        "rule": "D14",
+        "name": "限时追忌",
+        "scope": "日时",
+        "source": "https://www.transtar-csft-liang.url.tw/hot_cg14919.html"
+      },
+      {
+        "id": "rule:D14:0",
+        "type": "premise",
+        "fact": {
+          "layer": "流日",
+          "hua": "忌",
+          "star": "太阴",
+          "to": "酉",
+          "chain": [
+            {
+              "source": "酉",
+              "stem": "乙",
+              "hua": "忌",
+              "star": "太阴",
+              "target": "酉",
+              "self": true,
+              "vis_self": false
+            }
+          ],
+          "termination_code": "self",
+          "truncated": false
+        }
+      },
+      {
+        "id": "rule:D16",
+        "type": "rule",
+        "rule": "D16",
+        "name": "限时禄转忌",
+        "scope": "日时",
+        "source": "https://www.transtar-csft-liang.url.tw/hot_118673.html"
+      },
+      {
+        "id": "rule:D16:0",
+        "type": "premise",
+        "fact": {
+          "layer": "流日",
+          "hua": "禄",
+          "star": "天机",
+          "to": "未",
+          "chain": [
+            {
+              "source": "未",
+              "stem": "癸",
+              "hua": "忌",
+              "star": "贪狼",
+              "target": "戌",
+              "self": false,
+              "vis_self": false
+            },
+            {
+              "source": "戌",
+              "stem": "丙",
+              "hua": "忌",
+              "star": "廉贞",
+              "target": "子",
+              "self": false,
+              "vis_self": false
+            }
+          ],
+          "termination_code": "second_turn_end",
+          "truncated": false,
+          "second_turn_premises": [
+            {
+              "kind": "命宫直飞",
+              "source": "子",
+              "stem": "戊",
+              "hua": "禄",
+              "star": "贪狼",
+              "target": "戌",
+              "self": false,
+              "vis_self": false
+            }
+          ],
+          "second_turn_source": "https://www.transtar-csft-liang.url.tw/hot_118554.html"
+        }
+      },
+      {
+        "id": "rule:D17",
+        "type": "rule",
+        "rule": "D17",
+        "name": "限时同星追禄",
+        "scope": "日时",
+        "source": "https://www.transtar-csft-liang.url.tw/hot_118673.html"
+      },
+      {
+        "id": "rule:D17:0",
+        "type": "premise",
+        "fact": {
+          "layer": "流日",
+          "hua": "禄",
+          "star": "天机",
+          "to": "未",
+          "chain": [
+            {
+              "source": "未",
+              "stem": "癸",
+              "hua": "忌",
+              "star": "贪狼",
+              "target": "戌",
+              "self": false,
+              "vis_self": false
+            }
+          ],
+          "co_arrivals": [
+            {
+              "kind": "命宫直飞",
+              "source": "子",
+              "stem": "戊",
+              "hua": "禄",
+              "star": "贪狼",
+              "target": "戌",
+              "self": false,
+              "vis_self": false
+            }
+          ],
+          "truncated": false,
+          "termination_code": "same_star_co_arrival"
+        }
+      },
+      {
+        "id": "rule:D15",
+        "type": "rule",
+        "rule": "D15",
+        "name": "禄忌交会（同星同宫）",
+        "scope": "月日时",
+        "source": "09 §3 禄忌同组"
+      },
+      {
+        "id": "rule:D15:0",
+        "type": "premise",
+        "fact": {
+          "layer": "流月",
+          "hua": "忌",
+          "star": "天机",
+          "to": "未",
+          "activation_star": "天机",
+          "lu_from": "酉",
+          "ji_from": "子"
+        }
+      },
+      {
+        "id": "rule:D15:1",
+        "type": "premise",
+        "fact": {
+          "layer": "流日",
+          "hua": "禄",
+          "star": "天机",
+          "to": "未",
+          "activation_star": "天机",
+          "lu_from": "酉",
+          "ji_from": "子"
+        }
+      },
+      {
+        "id": "rule:D15:2",
+        "type": "premise",
+        "fact": {
+          "layer": "流月",
+          "hua": "忌",
+          "star": "天机",
+          "to": "未",
+          "activation_star": "天机",
+          "lu_from": "酉",
+          "ji_from": "寅"
+        }
+      },
+      {
+        "id": "rule:D15:3",
+        "type": "premise",
+        "fact": {
+          "layer": "流日",
+          "hua": "禄",
+          "star": "天机",
+          "to": "未",
+          "activation_star": "天机",
+          "lu_from": "酉",
+          "ji_from": "寅"
+        }
+      },
+      {
+        "id": "rule:D15:4",
+        "type": "premise",
+        "fact": {
+          "layer": "流月",
+          "hua": "权",
+          "star": "太阴",
+          "to": "酉",
+          "activation_star": "太阴",
+          "lu_from": "亥",
+          "ji_from": "酉"
+        }
+      },
+      {
+        "id": "rule:D15:5",
+        "type": "premise",
+        "fact": {
+          "layer": "流日",
+          "hua": "忌",
+          "star": "太阴",
+          "to": "酉",
+          "activation_star": "太阴",
+          "lu_from": "亥",
+          "ji_from": "酉"
+        }
+      },
+      {
+        "id": "rule:D15:6",
+        "type": "premise",
+        "fact": {
+          "layer": "流月",
+          "hua": "禄",
+          "star": "贪狼",
+          "to": "戌",
+          "activation_star": "贪狼",
+          "lu_from": "子",
+          "ji_from": "未"
+        }
+      },
+      {
+        "id": "rule:D15:7",
+        "type": "premise",
+        "fact": {
+          "layer": "流月",
+          "hua": "禄",
+          "star": "贪狼",
+          "to": "戌",
+          "activation_star": "贪狼",
+          "lu_from": "寅",
+          "ji_from": "未"
+        }
+      },
+      {
+        "id": "rule:D19",
+        "type": "rule",
+        "rule": "D19",
+        "name": "同宫双象结构（流日层）",
+        "scope": "日",
+        "source": "09 §3 双象；同宫不同来源为结构前提"
+      },
+      {
+        "id": "rule:D19:0",
+        "type": "premise",
+        "fact": {
+          "layer": "流日",
+          "hua": "禄",
+          "star": "天机",
+          "to": "未",
+          "pair_count": 10,
+          "representative_pair": {
+            "hua_pair": [
+              "忌",
+              "忌"
+            ],
+            "stars": [
+              "天机",
+              "天机"
+            ],
+            "sources": [
+              "子",
+              "寅"
+            ],
+            "same_star": true
+          }
+        }
+      },
+      {
+        "id": "rule:D19:1",
+        "type": "premise",
+        "fact": {
+          "layer": "流日",
+          "hua": "权",
+          "star": "天梁",
+          "to": "丑",
+          "pair_count": 6,
+          "representative_pair": {
+            "hua_pair": [
+              "科",
+              "科"
+            ],
+            "stars": [
+              "天梁",
+              "天梁"
+            ],
+            "sources": [
+              "丑",
+              "卯"
+            ],
+            "same_star": true
+          }
+        }
+      },
+      {
+        "id": "rule:D19:2",
+        "type": "premise",
+        "fact": {
+          "layer": "流日",
+          "hua": "科",
+          "star": "紫微",
+          "to": "申",
+          "pair_count": 2,
+          "representative_pair": {
+            "hua_pair": [
+              "权",
+              "科"
+            ],
+            "stars": [
+              "紫微",
+              "紫微"
+            ],
+            "sources": [
+              "午",
+              "酉"
+            ],
+            "same_star": true
+          }
+        }
+      },
+      {
+        "id": "rule:D19:3",
+        "type": "premise",
+        "fact": {
+          "layer": "流日",
+          "hua": "忌",
+          "star": "太阴",
+          "to": "酉",
+          "pair_count": 15,
+          "representative_pair": {
+            "hua_pair": [
+              "权",
+              "权"
+            ],
+            "stars": [
+              "太阴",
+              "太阴"
+            ],
+            "sources": [
+              "子",
+              "寅"
+            ],
+            "same_star": true
+          }
+        }
+      },
+      {
+        "id": "combo:C01",
+        "type": "composite",
+        "combo": "C01",
+        "name": "同位双忌",
+        "shared_keys": [
+          [
+            "流日",
+            "忌",
+            "太阴",
+            "酉",
+            "",
+            ""
+          ],
+          [
+            "宫干",
+            "忌",
+            "太阴",
+            "酉",
+            "酉",
+            ""
+          ]
+        ],
+        "source": "04 §1 同位忌"
+      },
+      {
+        "id": "combo:C02",
+        "type": "composite",
+        "combo": "C02",
+        "name": "同星禄忌交会",
+        "shared_keys": [
+          [
+            "流月",
+            "忌",
+            "天机",
+            "未",
+            "",
+            ""
+          ],
+          [
+            "宫干",
+            "禄",
+            "天机",
+            "未",
+            "酉",
+            ""
+          ],
+          [
+            "宫干",
+            "忌",
+            "天机",
+            "未",
+            "子",
+            ""
+          ],
+          [
+            "流日",
+            "禄",
+            "天机",
+            "未",
+            "",
+            ""
+          ],
+          [
+            "宫干",
+            "忌",
+            "天机",
+            "未",
+            "寅",
+            ""
+          ],
+          [
+            "流月",
+            "权",
+            "太阴",
+            "酉",
+            "",
+            ""
+          ],
+          [
+            "宫干",
+            "禄",
+            "太阴",
+            "酉",
+            "亥",
+            ""
+          ],
+          [
+            "宫干",
+            "忌",
+            "太阴",
+            "酉",
+            "酉",
+            ""
+          ],
+          [
+            "流日",
+            "忌",
+            "太阴",
+            "酉",
+            "",
+            ""
+          ],
+          [
+            "流月",
+            "禄",
+            "贪狼",
+            "戌",
+            "",
+            ""
+          ],
+          [
+            "宫干",
+            "禄",
+            "贪狼",
+            "戌",
+            "子",
+            ""
+          ],
+          [
+            "宫干",
+            "忌",
+            "贪狼",
+            "戌",
+            "未",
+            ""
+          ],
+          [
+            "宫干",
+            "禄",
+            "贪狼",
+            "戌",
+            "寅",
+            ""
+          ]
+        ],
+        "source": "07 §8；D15"
+      },
+      {
+        "id": "combo:C04",
+        "type": "composite",
+        "combo": "C04",
+        "name": "应期收窄链",
+        "shared_keys": [
+          [
+            "大限",
+            "忌",
+            "文曲",
+            "戌",
+            "卯",
+            "仆役"
+          ],
+          [
+            "大限",
+            "忌",
+            "天机",
+            "未",
+            "子",
+            "福德"
+          ]
+        ],
+        "source": "09 §5 第 5 条"
+      },
+      {
+        "id": "combo:C05",
+        "type": "composite",
+        "combo": "C05",
+        "name": "回归太极",
+        "shared_keys": [
+          [
+            "大限",
+            "忌",
+            "文曲",
+            "戌",
+            "卯",
+            "夫妻"
+          ],
+          [
+            "大限",
+            "忌",
+            "天机",
+            "未",
+            "子",
+            "疾厄"
+          ]
+        ],
+        "source": "梁若瑜 hot_161865"
+      },
+      {
+        "from": "sig:大限:禄:天同:卯",
+        "to": "layer:大限",
+        "kind": "at-layer"
+      },
+      {
+        "from": "sig:大限:禄:天同:卯",
+        "to": "palace:卯",
+        "kind": "lands"
+      },
+      {
+        "from": "sig:大限:权:天机:未",
+        "to": "layer:大限",
+        "kind": "at-layer"
+      },
+      {
+        "from": "sig:大限:权:天机:未",
+        "to": "palace:未",
+        "kind": "lands"
+      },
+      {
+        "from": "sig:大限:科:文昌:辰",
+        "to": "layer:大限",
+        "kind": "at-layer"
+      },
+      {
+        "from": "sig:大限:科:文昌:辰",
+        "to": "palace:辰",
+        "kind": "lands"
+      },
+      {
+        "from": "sig:大限:忌:廉贞:子",
+        "to": "layer:大限",
+        "kind": "at-layer"
+      },
+      {
+        "from": "sig:大限:忌:廉贞:子",
+        "to": "palace:子",
+        "kind": "lands"
+      },
+      {
+        "from": "sig:流年:禄:天机:未",
+        "to": "layer:流年",
+        "kind": "at-layer"
+      },
+      {
+        "from": "sig:流年:禄:天机:未",
+        "to": "palace:未",
+        "kind": "lands"
+      },
+      {
+        "from": "sig:流年:权:天梁:丑",
+        "to": "layer:流年",
+        "kind": "at-layer"
+      },
+      {
+        "from": "sig:流年:权:天梁:丑",
+        "to": "palace:丑",
+        "kind": "lands"
+      },
+      {
+        "from": "sig:流年:科:紫微:申",
+        "to": "layer:流年",
+        "kind": "at-layer"
+      },
+      {
+        "from": "sig:流年:科:紫微:申",
+        "to": "palace:申",
+        "kind": "lands"
+      },
+      {
+        "from": "sig:流年:忌:太阴:酉",
+        "to": "layer:流年",
+        "kind": "at-layer"
+      },
+      {
+        "from": "sig:流年:忌:太阴:酉",
+        "to": "palace:酉",
+        "kind": "lands"
+      },
+      {
+        "from": "sig:流月:禄:贪狼:戌",
+        "to": "layer:流月",
+        "kind": "at-layer"
+      },
+      {
+        "from": "sig:流月:禄:贪狼:戌",
+        "to": "palace:戌",
+        "kind": "lands"
+      },
+      {
+        "from": "sig:流月:权:太阴:酉",
+        "to": "layer:流月",
+        "kind": "at-layer"
+      },
+      {
+        "from": "sig:流月:权:太阴:酉",
+        "to": "palace:酉",
+        "kind": "lands"
+      },
+      {
+        "from": "sig:流月:科:右弼:午",
+        "to": "layer:流月",
+        "kind": "at-layer"
+      },
+      {
+        "from": "sig:流月:科:右弼:午",
+        "to": "palace:午",
+        "kind": "lands"
+      },
+      {
+        "from": "sig:流月:忌:天机:未",
+        "to": "layer:流月",
+        "kind": "at-layer"
+      },
+      {
+        "from": "sig:流月:忌:天机:未",
+        "to": "palace:未",
+        "kind": "lands"
+      },
+      {
+        "from": "sig:流日:禄:天机:未",
+        "to": "layer:流日",
+        "kind": "at-layer"
+      },
+      {
+        "from": "sig:流日:禄:天机:未",
+        "to": "palace:未",
+        "kind": "lands"
+      },
+      {
+        "from": "sig:流日:权:天梁:丑",
+        "to": "layer:流日",
+        "kind": "at-layer"
+      },
+      {
+        "from": "sig:流日:权:天梁:丑",
+        "to": "palace:丑",
+        "kind": "lands"
+      },
+      {
+        "from": "sig:流日:科:紫微:申",
+        "to": "layer:流日",
+        "kind": "at-layer"
+      },
+      {
+        "from": "sig:流日:科:紫微:申",
+        "to": "palace:申",
+        "kind": "lands"
+      },
+      {
+        "from": "sig:流日:忌:太阴:酉",
+        "to": "layer:流日",
+        "kind": "at-layer"
+      },
+      {
+        "from": "sig:流日:忌:太阴:酉",
+        "to": "palace:酉",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D01",
+        "to": "rule:D01:0",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D01:0",
+        "to": "layer:流年",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D01:0",
+        "to": "palace:巳",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D01",
+        "to": "rule:D01:1",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D01:1",
+        "to": "layer:流月",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D01:1",
+        "to": "palace:巳",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D01",
+        "to": "rule:D01:2",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D01:2",
+        "to": "layer:流日",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D01:2",
+        "to": "palace:酉",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D02",
+        "to": "rule:D02:0",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D02:0",
+        "to": "layer:流日",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D02:0",
+        "to": "palace:酉",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D02:0",
+        "to": "sig:流日:忌:太阴:酉",
+        "kind": "uses"
+      },
+      {
+        "from": "rule:D03",
+        "to": "rule:D03:0",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D03:0",
+        "to": "palace:未",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D03",
+        "to": "rule:D03:1",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D03:1",
+        "to": "palace:丑",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D03",
+        "to": "rule:D03:2",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D03:2",
+        "to": "palace:申",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D03",
+        "to": "rule:D03:3",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D03:3",
+        "to": "palace:酉",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D05",
+        "to": "rule:D05:0",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D05:0",
+        "to": "layer:流年",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D05:0",
+        "to": "palace:酉",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D05:0",
+        "to": "sig:流年:忌:太阴:酉",
+        "kind": "uses"
+      },
+      {
+        "from": "rule:D05",
+        "to": "rule:D05:1",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D05:1",
+        "to": "layer:流日",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D05:1",
+        "to": "palace:酉",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D05:1",
+        "to": "sig:流日:忌:太阴:酉",
+        "kind": "uses"
+      },
+      {
+        "from": "rule:D06",
+        "to": "rule:D06:0",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D06:0",
+        "to": "layer:大限",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D06:0",
+        "to": "palace:戌",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D06",
+        "to": "rule:D06:1",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D06:1",
+        "to": "layer:大限",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D06:1",
+        "to": "palace:未",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D08",
+        "to": "rule:D08:0",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D08:0",
+        "to": "layer:流日",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D08:0",
+        "to": "palace:丑",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D08:0",
+        "to": "sig:流日:权:天梁:丑",
+        "kind": "uses"
+      },
+      {
+        "from": "rule:D08",
+        "to": "rule:D08:1",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D08:1",
+        "to": "layer:流日",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D08:1",
+        "to": "palace:酉",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D08:1",
+        "to": "sig:流日:忌:太阴:酉",
+        "kind": "uses"
+      },
+      {
+        "from": "rule:D09",
+        "to": "rule:D09:0",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D09:0",
+        "to": "layer:流日",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D09:0",
+        "to": "palace:酉",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D09:0",
+        "to": "sig:流日:忌:太阴:酉",
+        "kind": "uses"
+      },
+      {
+        "from": "rule:D13",
+        "to": "rule:D13:0",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D13:0",
+        "to": "layer:流日",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D13:0",
+        "to": "palace:卯",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D14",
+        "to": "rule:D14:0",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D14:0",
+        "to": "layer:流日",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D14:0",
+        "to": "palace:酉",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D14:0",
+        "to": "sig:流日:忌:太阴:酉",
+        "kind": "uses"
+      },
+      {
+        "from": "rule:D16",
+        "to": "rule:D16:0",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D16:0",
+        "to": "layer:流日",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D16:0",
+        "to": "palace:未",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D16:0",
+        "to": "sig:流日:禄:天机:未",
+        "kind": "uses"
+      },
+      {
+        "from": "rule:D17",
+        "to": "rule:D17:0",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D17:0",
+        "to": "layer:流日",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D17:0",
+        "to": "palace:未",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D17:0",
+        "to": "sig:流日:禄:天机:未",
+        "kind": "uses"
+      },
+      {
+        "from": "rule:D15",
+        "to": "rule:D15:0",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D15:0",
+        "to": "layer:流月",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D15:0",
+        "to": "palace:未",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D15:0",
+        "to": "sig:流月:忌:天机:未",
+        "kind": "uses"
+      },
+      {
+        "from": "rule:D15",
+        "to": "rule:D15:1",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D15:1",
+        "to": "layer:流日",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D15:1",
+        "to": "palace:未",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D15:1",
+        "to": "sig:流日:禄:天机:未",
+        "kind": "uses"
+      },
+      {
+        "from": "rule:D15",
+        "to": "rule:D15:2",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D15:2",
+        "to": "layer:流月",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D15:2",
+        "to": "palace:未",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D15:2",
+        "to": "sig:流月:忌:天机:未",
+        "kind": "uses"
+      },
+      {
+        "from": "rule:D15",
+        "to": "rule:D15:3",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D15:3",
+        "to": "layer:流日",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D15:3",
+        "to": "palace:未",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D15:3",
+        "to": "sig:流日:禄:天机:未",
+        "kind": "uses"
+      },
+      {
+        "from": "rule:D15",
+        "to": "rule:D15:4",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D15:4",
+        "to": "layer:流月",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D15:4",
+        "to": "palace:酉",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D15:4",
+        "to": "sig:流月:权:太阴:酉",
+        "kind": "uses"
+      },
+      {
+        "from": "rule:D15",
+        "to": "rule:D15:5",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D15:5",
+        "to": "layer:流日",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D15:5",
+        "to": "palace:酉",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D15:5",
+        "to": "sig:流日:忌:太阴:酉",
+        "kind": "uses"
+      },
+      {
+        "from": "rule:D15",
+        "to": "rule:D15:6",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D15:6",
+        "to": "layer:流月",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D15:6",
+        "to": "palace:戌",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D15:6",
+        "to": "sig:流月:禄:贪狼:戌",
+        "kind": "uses"
+      },
+      {
+        "from": "rule:D15",
+        "to": "rule:D15:7",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D15:7",
+        "to": "layer:流月",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D15:7",
+        "to": "palace:戌",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D15:7",
+        "to": "sig:流月:禄:贪狼:戌",
+        "kind": "uses"
+      },
+      {
+        "from": "rule:D19",
+        "to": "rule:D19:0",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D19:0",
+        "to": "layer:流日",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D19:0",
+        "to": "palace:未",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D19:0",
+        "to": "sig:流日:禄:天机:未",
+        "kind": "uses"
+      },
+      {
+        "from": "rule:D19",
+        "to": "rule:D19:1",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D19:1",
+        "to": "layer:流日",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D19:1",
+        "to": "palace:丑",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D19:1",
+        "to": "sig:流日:权:天梁:丑",
+        "kind": "uses"
+      },
+      {
+        "from": "rule:D19",
+        "to": "rule:D19:2",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D19:2",
+        "to": "layer:流日",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D19:2",
+        "to": "palace:申",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D19:2",
+        "to": "sig:流日:科:紫微:申",
+        "kind": "uses"
+      },
+      {
+        "from": "rule:D19",
+        "to": "rule:D19:3",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D19:3",
+        "to": "layer:流日",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D19:3",
+        "to": "palace:酉",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D19:3",
+        "to": "sig:流日:忌:太阴:酉",
+        "kind": "uses"
+      },
+      {
+        "from": "combo:C01",
+        "to": "rule:D02",
+        "kind": "requires"
+      },
+      {
+        "from": "combo:C02",
+        "to": "rule:D15",
+        "kind": "requires"
+      },
+      {
+        "from": "combo:C04",
+        "to": "rule:D06",
+        "kind": "requires"
+      },
+      {
+        "from": "combo:C05",
+        "to": "rule:D06",
+        "kind": "requires"
+      }
+    ]
+  },
+  "hourly": {
+    "date": "2026-01-11",
+    "slot": "午",
+    "rules": [
+      {
+        "id": "D01",
+        "name": "引动生年四化",
+        "school": "xu",
+        "scope": "日",
+        "conditions": [
+          "同化同星且落生年该化之宫；该层干≠生年干；或限运层命宫走到生年四化宫"
+        ],
+        "evidence": [
+          "流年命宫禄→仆役（命宫走到）",
+          "流月命宫禄→仆役（命宫走到）",
+          "流日命宫科→子女（命宫走到）",
+          "流时命宫忌→田宅（命宫走到）"
+        ],
+        "proof": [
+          {
+            "layer": "流年",
+            "hua": "禄",
+            "to": "巳",
+            "mode": "命宫走到"
+          },
+          {
+            "layer": "流月",
+            "hua": "禄",
+            "to": "巳",
+            "mode": "命宫走到"
+          },
+          {
+            "layer": "流日",
+            "hua": "科",
+            "to": "酉",
+            "mode": "命宫走到"
+          },
+          {
+            "layer": "流时",
+            "hua": "忌",
+            "to": "卯",
+            "mode": "命宫走到"
+          }
+        ],
+        "source": "生年为体、飞宫自化为用；09:95 走到必有现象"
+      },
+      {
+        "id": "D02",
+        "name": "同位忌",
+        "school": "xu",
+        "scope": "日",
+        "conditions": [
+          "流日/流时层忌落宫＝该宫宫干忌星（真同位忌），或该宫自化忌（宫内结构）"
+        ],
+        "evidence": [
+          "流日忌太阴落子女（真同位忌，L4）"
+        ],
+        "proof": [
+          {
+            "layer": "流日",
+            "hua": "忌",
+            "star": "太阴",
+            "to": "酉",
+            "kind": "真同位忌"
+          }
+        ],
+        "source": "04 §1 放大器：流日忌叠宫干飞忌"
+      },
+      {
+        "id": "D03",
+        "name": "多层同星共振",
+        "school": "liang",
+        "scope": "日",
+        "conditions": [
+          "同一星在≥2层（含生年层）得同一化；同干复制不计"
+        ],
+        "evidence": [
+          "天机禄 同受 流年+流日",
+          "天梁权 同受 流年+流日",
+          "紫微科 同受 流年+流日",
+          "太阴忌 同受 流年+流日"
+        ],
+        "proof": [
+          {
+            "star": "天机",
+            "hua": "禄",
+            "layers": [
+              "流年",
+              "流日"
+            ],
+            "to": "未"
+          },
+          {
+            "star": "天梁",
+            "hua": "权",
+            "layers": [
+              "流年",
+              "流日"
+            ],
+            "to": "丑"
+          },
+          {
+            "star": "紫微",
+            "hua": "科",
+            "layers": [
+              "流年",
+              "流日"
+            ],
+            "to": "申"
+          },
+          {
+            "star": "太阴",
+            "hua": "忌",
+            "layers": [
+              "流年",
+              "流日"
+            ],
+            "to": "酉"
+          }
+        ],
+        "source": "01 §4 三层同星共振：三忌极险/三禄极旺；双层以上即登记"
+      },
+      {
+        "id": "D05",
+        "name": "忌冲生年忌坐宫",
+        "school": "xu",
+        "scope": "层",
+        "conditions": [
+          "流层忌落生年忌宫之对宫"
+        ],
+        "evidence": [
+          "流年忌太阴→子女，冲生年天同忌所在田宅",
+          "流日忌太阴→子女，冲生年天同忌所在田宅"
+        ],
+        "proof": [
+          {
+            "layer": "流年",
+            "hua": "忌",
+            "star": "太阴",
+            "to": "酉",
+            "chong": "卯",
+            "natal_star": "天同"
+          },
+          {
+            "layer": "流日",
+            "hua": "忌",
+            "star": "太阴",
+            "to": "酉",
+            "chong": "卯",
+            "natal_star": "天同"
+          }
+        ],
+        "source": "04 §1 对宫关系"
+      },
+      {
+        "id": "D06",
+        "name": "飞化位应期",
+        "school": "xu",
+        "scope": "年",
+        "conditions": [
+          "大限宫干化忌落点成流年同类宫，较短层逐级验证相同宫职"
+        ],
+        "evidence": [
+          "大仆役(卯)忌文曲→夫妻：应期年→应期月",
+          "大福德(子)忌天机→疾厄：应期年→应期月"
+        ],
+        "proof": [
+          {
+            "layer": "大限",
+            "hua": "忌",
+            "star": "文曲",
+            "to": "戌",
+            "dec_job": "仆役",
+            "from": "卯",
+            "stages": [
+              "流年",
+              "流月"
+            ]
+          },
+          {
+            "layer": "大限",
+            "hua": "忌",
+            "star": "天机",
+            "to": "未",
+            "dec_job": "福德",
+            "from": "子",
+            "stages": [
+              "流年",
+              "流月"
+            ]
+          }
+        ],
+        "source": "09 §5 第 5 条应期判据"
+      },
+      {
+        "id": "D08",
+        "name": "交易象逢自化象",
+        "school": "xu",
+        "scope": "日时",
+        "conditions": [
+          "流日或流时化象落入自化之宫"
+        ],
+        "evidence": [
+          "流日权天梁入父母（自化科）",
+          "流日忌太阴入子女（自化忌）",
+          "流时禄天梁入父母（自化科）",
+          "流时忌武曲入官禄（自化权）"
+        ],
+        "proof": [
+          {
+            "layer": "流日",
+            "hua": "权",
+            "star": "天梁",
+            "to": "丑",
+            "self_hua": [
+              "科"
+            ]
+          },
+          {
+            "layer": "流日",
+            "hua": "忌",
+            "star": "太阴",
+            "to": "酉",
+            "self_hua": [
+              "忌"
+            ]
+          },
+          {
+            "layer": "流时",
+            "hua": "禄",
+            "star": "天梁",
+            "to": "丑",
+            "self_hua": [
+              "科"
+            ]
+          },
+          {
+            "layer": "流时",
+            "hua": "忌",
+            "star": "武曲",
+            "to": "辰",
+            "self_hua": [
+              "权"
+            ]
+          }
+        ],
+        "source": "理则八"
+      },
+      {
+        "id": "D09",
+        "name": "交易象逢伏象",
+        "school": "xu",
+        "scope": "日时",
+        "conditions": [
+          "流日或流时化象落入坐生年四化之宫"
+        ],
+        "evidence": [
+          "流日忌太阴入子女（坐生年科）",
+          "流时忌武曲入官禄（坐生年权）"
+        ],
+        "proof": [
+          {
+            "layer": "流日",
+            "hua": "忌",
+            "star": "太阴",
+            "to": "酉",
+            "birth_at": [
+              "科"
+            ]
+          },
+          {
+            "layer": "流时",
+            "hua": "忌",
+            "star": "武曲",
+            "to": "辰",
+            "birth_at": [
+              "权"
+            ]
+          }
+        ],
+        "source": "理则七"
+      },
+      {
+        "id": "D13",
+        "name": "日命冲核心宫",
+        "school": "engine",
+        "scope": "日",
+        "conditions": [
+          "流日命宫支与六核心宫支成六冲"
+        ],
+        "evidence": [
+          "流日命宫酉冲田宅"
+        ],
+        "proof": [
+          {
+            "layer": "流日",
+            "hua": "冲",
+            "star": "—",
+            "to": "卯",
+            "relation": "冲",
+            "job": "田宅"
+          }
+        ],
+        "source": "层间关系（关系不单独成象，仅作条件）"
+      },
+      {
+        "id": "D14",
+        "name": "限时追忌",
+        "school": "liang",
+        "scope": "日时",
+        "conditions": [
+          "流日或流时忌落宫续飞一忌，忌可异星"
+        ],
+        "evidence": [
+          "流日忌太阴→酉→太阴酉",
+          "流时忌武曲→辰→天同卯→文曲戌"
+        ],
+        "proof": [
+          {
+            "layer": "流日",
+            "hua": "忌",
+            "star": "太阴",
+            "to": "酉",
+            "chain": [
+              {
+                "source": "酉",
+                "stem": "乙",
+                "hua": "忌",
+                "star": "太阴",
+                "target": "酉",
+                "self": true,
+                "vis_self": false
+              }
+            ],
+            "termination_code": "self",
+            "truncated": false
+          },
+          {
+            "layer": "流时",
+            "hua": "忌",
+            "star": "武曲",
+            "to": "辰",
+            "chain": [
+              {
+                "source": "辰",
+                "stem": "庚",
+                "hua": "忌",
+                "star": "天同",
+                "target": "卯",
+                "self": false,
+                "vis_self": false
+              },
+              {
+                "source": "卯",
+                "stem": "己",
+                "hua": "忌",
+                "star": "文曲",
+                "target": "戌",
+                "self": false,
+                "vis_self": false
+              }
+            ],
+            "termination_code": "second_turn_end",
+            "truncated": false,
+            "second_turn_premises": [
+              {
+                "kind": "生年",
+                "hua": "忌",
+                "star": "天同",
+                "to": "卯"
+              }
+            ],
+            "second_turn_source": "https://www.transtar-csft-liang.url.tw/hot_118554.html"
+          }
+        ],
+        "source": "https://www.transtar-csft-liang.url.tw/hot_cg14919.html"
+      },
+      {
+        "id": "D16",
+        "name": "限时禄转忌",
+        "school": "liang",
+        "scope": "日时",
+        "conditions": [
+          "流日或流时禄落宫，以该宫干转忌"
+        ],
+        "evidence": [
+          "流日禄天机→未→贪狼戌→廉贞子",
+          "流时禄天梁→丑→文曲戌"
+        ],
+        "proof": [
+          {
+            "layer": "流日",
+            "hua": "禄",
+            "star": "天机",
+            "to": "未",
+            "chain": [
+              {
+                "source": "未",
+                "stem": "癸",
+                "hua": "忌",
+                "star": "贪狼",
+                "target": "戌",
+                "self": false,
+                "vis_self": false
+              },
+              {
+                "source": "戌",
+                "stem": "丙",
+                "hua": "忌",
+                "star": "廉贞",
+                "target": "子",
+                "self": false,
+                "vis_self": false
+              }
+            ],
+            "termination_code": "second_turn_end",
+            "truncated": false,
+            "second_turn_premises": [
+              {
+                "kind": "命宫直飞",
+                "source": "子",
+                "stem": "戊",
+                "hua": "禄",
+                "star": "贪狼",
+                "target": "戌",
+                "self": false,
+                "vis_self": false
+              }
+            ],
+            "second_turn_source": "https://www.transtar-csft-liang.url.tw/hot_118554.html"
+          },
+          {
+            "layer": "流时",
+            "hua": "禄",
+            "star": "天梁",
+            "to": "丑",
+            "chain": [
+              {
+                "source": "丑",
+                "stem": "己",
+                "hua": "忌",
+                "star": "文曲",
+                "target": "戌",
+                "self": false,
+                "vis_self": false
+              }
+            ],
+            "termination_code": "first_turn_end",
+            "truncated": false
+          }
+        ],
+        "source": "https://www.transtar-csft-liang.url.tw/hot_118673.html"
+      },
+      {
+        "id": "D17",
+        "name": "限时同星追禄",
+        "school": "liang",
+        "scope": "日时",
+        "conditions": [
+          "禄转忌落点有独立来源的同星禄会合"
+        ],
+        "evidence": [
+          "流日禄天机→未→贪狼戌"
+        ],
+        "proof": [
+          {
+            "layer": "流日",
+            "hua": "禄",
+            "star": "天机",
+            "to": "未",
+            "chain": [
+              {
+                "source": "未",
+                "stem": "癸",
+                "hua": "忌",
+                "star": "贪狼",
+                "target": "戌",
+                "self": false,
+                "vis_self": false
+              }
+            ],
+            "co_arrivals": [
+              {
+                "kind": "命宫直飞",
+                "source": "子",
+                "stem": "戊",
+                "hua": "禄",
+                "star": "贪狼",
+                "target": "戌",
+                "self": false,
+                "vis_self": false
+              }
+            ],
+            "truncated": false,
+            "termination_code": "same_star_co_arrival"
+          }
+        ],
+        "source": "https://www.transtar-csft-liang.url.tw/hot_118673.html"
+      },
+      {
+        "id": "D15",
+        "name": "禄忌交会（同星同宫）",
+        "school": "xu",
+        "scope": "月日时",
+        "conditions": [
+          "同星禄忌由不同来源落同宫，流月、流日或流时化象触及该宫"
+        ],
+        "evidence": [
+          "武曲@官禄：禄自丑、忌自午",
+          "武曲@官禄：禄自卯、忌自午",
+          "天机@疾厄：禄自酉、忌自子",
+          "天机@疾厄：禄自酉、忌自寅",
+          "太阴@子女：禄自亥、忌自酉",
+          "贪狼@夫妻：禄自子、忌自未",
+          "贪狼@夫妻：禄自寅、忌自未"
+        ],
+        "proof": [
+          {
+            "layer": "流时",
+            "hua": "忌",
+            "star": "武曲",
+            "to": "辰",
+            "activation_star": "武曲",
+            "lu_from": "丑",
+            "ji_from": "午"
+          },
+          {
+            "layer": "流时",
+            "hua": "忌",
+            "star": "武曲",
+            "to": "辰",
+            "activation_star": "武曲",
+            "lu_from": "卯",
+            "ji_from": "午"
+          },
+          {
+            "layer": "流月",
+            "hua": "忌",
+            "star": "天机",
+            "to": "未",
+            "activation_star": "天机",
+            "lu_from": "酉",
+            "ji_from": "子"
+          },
+          {
+            "layer": "流日",
+            "hua": "禄",
+            "star": "天机",
+            "to": "未",
+            "activation_star": "天机",
+            "lu_from": "酉",
+            "ji_from": "子"
+          },
+          {
+            "layer": "流月",
+            "hua": "忌",
+            "star": "天机",
+            "to": "未",
+            "activation_star": "天机",
+            "lu_from": "酉",
+            "ji_from": "寅"
+          },
+          {
+            "layer": "流日",
+            "hua": "禄",
+            "star": "天机",
+            "to": "未",
+            "activation_star": "天机",
+            "lu_from": "酉",
+            "ji_from": "寅"
+          },
+          {
+            "layer": "流月",
+            "hua": "权",
+            "star": "太阴",
+            "to": "酉",
+            "activation_star": "太阴",
+            "lu_from": "亥",
+            "ji_from": "酉"
+          },
+          {
+            "layer": "流日",
+            "hua": "忌",
+            "star": "太阴",
+            "to": "酉",
+            "activation_star": "太阴",
+            "lu_from": "亥",
+            "ji_from": "酉"
+          },
+          {
+            "layer": "流月",
+            "hua": "禄",
+            "star": "贪狼",
+            "to": "戌",
+            "activation_star": "贪狼",
+            "lu_from": "子",
+            "ji_from": "未"
+          },
+          {
+            "layer": "流月",
+            "hua": "禄",
+            "star": "贪狼",
+            "to": "戌",
+            "activation_star": "贪狼",
+            "lu_from": "寅",
+            "ji_from": "未"
+          }
+        ],
+        "source": "09 §3 禄忌同组"
+      },
+      {
+        "id": "D18",
+        "name": "向心自化落宫参照",
+        "school": "xu",
+        "scope": "日时",
+        "conditions": [
+          "流日或流时化象落在本命向心自化宫"
+        ],
+        "evidence": [
+          "流时忌武曲触及官禄的向心自化"
+        ],
+        "proof": [
+          {
+            "layer": "流时",
+            "hua": "忌",
+            "star": "武曲",
+            "to": "辰",
+            "centripetal": [
+              {
+                "source": "戌",
+                "stem": "丙",
+                "hua": "科",
+                "star": "文昌",
+                "target": "辰",
+                "self": false,
+                "vis_self": true
+              }
+            ]
+          }
+        ],
+        "source": "01 自化体系"
+      },
+      {
+        "id": "D19",
+        "name": "同宫双象结构（流日层）",
+        "school": "xu",
+        "scope": "日",
+        "conditions": [
+          "流日化象触及本命同宫的两条不同来源飞化"
+        ],
+        "evidence": [
+          "流日禄天机触及疾厄的双象结构",
+          "流日权天梁触及父母的双象结构",
+          "流日科紫微触及财帛的双象结构",
+          "流日忌太阴触及子女的双象结构"
+        ],
+        "proof": [
+          {
+            "layer": "流日",
+            "hua": "禄",
+            "star": "天机",
+            "to": "未",
+            "pair_count": 10,
+            "representative_pair": {
+              "hua_pair": [
+                "忌",
+                "忌"
+              ],
+              "stars": [
+                "天机",
+                "天机"
+              ],
+              "sources": [
+                "子",
+                "寅"
+              ],
+              "same_star": true
+            }
+          },
+          {
+            "layer": "流日",
+            "hua": "权",
+            "star": "天梁",
+            "to": "丑",
+            "pair_count": 6,
+            "representative_pair": {
+              "hua_pair": [
+                "科",
+                "科"
+              ],
+              "stars": [
+                "天梁",
+                "天梁"
+              ],
+              "sources": [
+                "丑",
+                "卯"
+              ],
+              "same_star": true
+            }
+          },
+          {
+            "layer": "流日",
+            "hua": "科",
+            "star": "紫微",
+            "to": "申",
+            "pair_count": 2,
+            "representative_pair": {
+              "hua_pair": [
+                "权",
+                "科"
+              ],
+              "stars": [
+                "紫微",
+                "紫微"
+              ],
+              "sources": [
+                "午",
+                "酉"
+              ],
+              "same_star": true
+            }
+          },
+          {
+            "layer": "流日",
+            "hua": "忌",
+            "star": "太阴",
+            "to": "酉",
+            "pair_count": 15,
+            "representative_pair": {
+              "hua_pair": [
+                "权",
+                "权"
+              ],
+              "stars": [
+                "太阴",
+                "太阴"
+              ],
+              "sources": [
+                "子",
+                "寅"
+              ],
+              "same_star": true
+            }
+          }
+        ],
+        "source": "09 §3 双象；同宫不同来源为结构前提"
+      }
+    ],
+    "combos": [
+      {
+        "id": "C01",
+        "name": "同位双忌",
+        "school": "xu",
+        "members": [
+          "D02"
+        ],
+        "required_members": [
+          "D02"
+        ],
+        "optional_members": [],
+        "shared_evidence": [
+          "流日忌太阴 酉",
+          "宫干忌太阴 酉→酉"
+        ],
+        "shared_keys": [
+          [
+            "流日",
+            "忌",
+            "太阴",
+            "酉",
+            "",
+            ""
+          ],
+          [
+            "宫干",
+            "忌",
+            "太阴",
+            "酉",
+            "酉",
+            ""
+          ]
+        ],
+        "chain": [
+          "D02",
+          "流日忌太阴 酉",
+          "宫干忌太阴 酉→酉"
+        ],
+        "conclusion": "同一星分别承接流层忌与宫干忌",
+        "limits": [],
+        "source": "04 §1 同位忌",
+        "recursive_from": []
+      },
+      {
+        "id": "C02",
+        "name": "同星禄忌交会",
+        "school": "xu",
+        "members": [
+          "D15"
+        ],
+        "required_members": [
+          "D15"
+        ],
+        "optional_members": [],
+        "shared_evidence": [
+          "流时忌武曲 辰",
+          "宫干禄武曲 丑→辰",
+          "宫干忌武曲 午→辰",
+          "宫干禄武曲 卯→辰",
+          "流月忌天机 未",
+          "宫干禄天机 酉→未",
+          "宫干忌天机 子→未",
+          "流日禄天机 未",
+          "宫干忌天机 寅→未",
+          "流月权太阴 酉",
+          "宫干禄太阴 亥→酉",
+          "宫干忌太阴 酉→酉",
+          "流日忌太阴 酉",
+          "流月禄贪狼 戌",
+          "宫干禄贪狼 子→戌",
+          "宫干忌贪狼 未→戌",
+          "宫干禄贪狼 寅→戌"
+        ],
+        "shared_keys": [
+          [
+            "流时",
+            "忌",
+            "武曲",
+            "辰",
+            "",
+            ""
+          ],
+          [
+            "宫干",
+            "禄",
+            "武曲",
+            "辰",
+            "丑",
+            ""
+          ],
+          [
+            "宫干",
+            "忌",
+            "武曲",
+            "辰",
+            "午",
+            ""
+          ],
+          [
+            "宫干",
+            "禄",
+            "武曲",
+            "辰",
+            "卯",
+            ""
+          ],
+          [
+            "流月",
+            "忌",
+            "天机",
+            "未",
+            "",
+            ""
+          ],
+          [
+            "宫干",
+            "禄",
+            "天机",
+            "未",
+            "酉",
+            ""
+          ],
+          [
+            "宫干",
+            "忌",
+            "天机",
+            "未",
+            "子",
+            ""
+          ],
+          [
+            "流日",
+            "禄",
+            "天机",
+            "未",
+            "",
+            ""
+          ],
+          [
+            "宫干",
+            "忌",
+            "天机",
+            "未",
+            "寅",
+            ""
+          ],
+          [
+            "流月",
+            "权",
+            "太阴",
+            "酉",
+            "",
+            ""
+          ],
+          [
+            "宫干",
+            "禄",
+            "太阴",
+            "酉",
+            "亥",
+            ""
+          ],
+          [
+            "宫干",
+            "忌",
+            "太阴",
+            "酉",
+            "酉",
+            ""
+          ],
+          [
+            "流日",
+            "忌",
+            "太阴",
+            "酉",
+            "",
+            ""
+          ],
+          [
+            "流月",
+            "禄",
+            "贪狼",
+            "戌",
+            "",
+            ""
+          ],
+          [
+            "宫干",
+            "禄",
+            "贪狼",
+            "戌",
+            "子",
+            ""
+          ],
+          [
+            "宫干",
+            "忌",
+            "贪狼",
+            "戌",
+            "未",
+            ""
+          ],
+          [
+            "宫干",
+            "禄",
+            "贪狼",
+            "戌",
+            "寅",
+            ""
+          ]
+        ],
+        "chain": [
+          "D15",
+          "流时忌武曲 辰",
+          "宫干禄武曲 丑→辰",
+          "宫干忌武曲 午→辰",
+          "宫干禄武曲 卯→辰",
+          "流月忌天机 未",
+          "宫干禄天机 酉→未",
+          "宫干忌天机 子→未",
+          "流日禄天机 未",
+          "宫干忌天机 寅→未",
+          "流月权太阴 酉",
+          "宫干禄太阴 亥→酉",
+          "宫干忌太阴 酉→酉",
+          "流日忌太阴 酉",
+          "流月禄贪狼 戌",
+          "宫干禄贪狼 子→戌",
+          "宫干忌贪狼 未→戌",
+          "宫干禄贪狼 寅→戌"
+        ],
+        "conclusion": "独立宫干的禄忌同星同宫，月日时化象触及",
+        "limits": [],
+        "source": "07 §8；D15",
+        "recursive_from": []
+      },
+      {
+        "id": "C04",
+        "name": "应期收窄链",
+        "school": "xu",
+        "members": [
+          "D06"
+        ],
+        "required_members": [
+          "D06"
+        ],
+        "optional_members": [],
+        "shared_evidence": [
+          "大限忌文曲 卯→戌",
+          "大限忌天机 子→未"
+        ],
+        "shared_keys": [
+          [
+            "大限",
+            "忌",
+            "文曲",
+            "戌",
+            "卯",
+            "仆役"
+          ],
+          [
+            "大限",
+            "忌",
+            "天机",
+            "未",
+            "子",
+            "福德"
+          ]
+        ],
+        "chain": [
+          "D06",
+          "大限忌文曲 卯→戌",
+          "大限忌天机 子→未"
+        ],
+        "conclusion": "同一飞化落点在流年与流月保持相应宫职",
+        "limits": [],
+        "source": "09 §5 第 5 条",
+        "recursive_from": []
+      },
+      {
+        "id": "C05",
+        "name": "回归太极",
+        "school": "liang",
+        "members": [
+          "D06"
+        ],
+        "required_members": [
+          "D06"
+        ],
+        "optional_members": [],
+        "shared_evidence": [
+          "大限忌文曲 卯→戌",
+          "大限忌天机 子→未"
+        ],
+        "shared_keys": [
+          [
+            "大限",
+            "忌",
+            "文曲",
+            "戌",
+            "卯",
+            "夫妻"
+          ],
+          [
+            "大限",
+            "忌",
+            "天机",
+            "未",
+            "子",
+            "疾厄"
+          ]
+        ],
+        "chain": [
+          "D06",
+          "大限忌文曲 卯→戌",
+          "大限忌天机 子→未"
+        ],
+        "conclusion": "借用大限宫职发化，落宫返回本命宫职解释",
+        "limits": [
+          "以梁氏回归太极标注徐氏飞化位的本命宫职"
+        ],
+        "source": "梁若瑜 hot_161865",
+        "recursive_from": []
+      }
+    ],
+    "proof": [
+      {
+        "id": "palace:子",
+        "type": "palace",
+        "branch": "子",
+        "role": "命宫"
+      },
+      {
+        "id": "palace:亥",
+        "type": "palace",
+        "branch": "亥",
+        "role": "兄弟"
+      },
+      {
+        "id": "palace:戌",
+        "type": "palace",
+        "branch": "戌",
+        "role": "夫妻"
+      },
+      {
+        "id": "palace:酉",
+        "type": "palace",
+        "branch": "酉",
+        "role": "子女"
+      },
+      {
+        "id": "palace:申",
+        "type": "palace",
+        "branch": "申",
+        "role": "财帛"
+      },
+      {
+        "id": "palace:未",
+        "type": "palace",
+        "branch": "未",
+        "role": "疾厄"
+      },
+      {
+        "id": "palace:午",
+        "type": "palace",
+        "branch": "午",
+        "role": "迁移"
+      },
+      {
+        "id": "palace:巳",
+        "type": "palace",
+        "branch": "巳",
+        "role": "仆役"
+      },
+      {
+        "id": "palace:辰",
+        "type": "palace",
+        "branch": "辰",
+        "role": "官禄"
+      },
+      {
+        "id": "palace:卯",
+        "type": "palace",
+        "branch": "卯",
+        "role": "田宅"
+      },
+      {
+        "id": "palace:寅",
+        "type": "palace",
+        "branch": "寅",
+        "role": "福德"
+      },
+      {
+        "id": "palace:丑",
+        "type": "palace",
+        "branch": "丑",
+        "role": "父母"
+      },
+      {
+        "id": "layer:大限",
+        "type": "layer",
+        "level": "大限",
+        "ganzhi": "丙戌",
+        "soul": "戌",
+        "soul_in_natal": "夫妻",
+        "available": true
+      },
+      {
+        "id": "layer:流年",
+        "type": "layer",
+        "level": "流年",
+        "ganzhi": "乙巳",
+        "soul": "巳",
+        "soul_in_natal": "仆役",
+        "available": true
+      },
+      {
+        "id": "layer:流月",
+        "type": "layer",
+        "level": "流月",
+        "ganzhi": "戊子",
+        "soul": "巳",
+        "soul_in_natal": "仆役",
+        "available": true
+      },
+      {
+        "id": "layer:流日",
+        "type": "layer",
+        "level": "流日",
+        "ganzhi": "乙酉",
+        "soul": "酉",
+        "soul_in_natal": "子女",
+        "available": true
+      },
+      {
+        "id": "layer:流时",
+        "type": "layer",
+        "level": "流时",
+        "ganzhi": "壬午",
+        "soul": "卯",
+        "soul_in_natal": "田宅",
+        "available": true
+      },
+      {
+        "id": "layer:生年",
+        "type": "layer",
+        "level": "生年",
+        "ganzhi": "庚辰",
+        "soul": "子"
+      },
+      {
+        "id": "sig:大限:禄:天同:卯",
+        "type": "signal",
+        "layer": "大限",
+        "hua": "禄",
+        "star": "天同",
+        "target": "卯",
+        "target_name": "田宅",
+        "L": 0,
+        "flags": [
+          "引动生年忌",
+          "入生年四化宫(忌)"
+        ]
+      },
+      {
+        "id": "sig:大限:权:天机:未",
+        "type": "signal",
+        "layer": "大限",
+        "hua": "权",
+        "star": "天机",
+        "target": "未",
+        "target_name": "疾厄",
+        "L": 0,
+        "flags": []
+      },
+      {
+        "id": "sig:大限:科:文昌:辰",
+        "type": "signal",
+        "layer": "大限",
+        "hua": "科",
+        "star": "文昌",
+        "target": "辰",
+        "target_name": "官禄",
+        "L": 0,
+        "flags": [
+          "入生年四化宫(权)"
+        ]
+      },
+      {
+        "id": "sig:大限:忌:廉贞:子",
+        "type": "signal",
+        "layer": "大限",
+        "hua": "忌",
+        "star": "廉贞",
+        "target": "子",
+        "target_name": "命宫",
+        "L": 0,
+        "flags": []
+      },
+      {
+        "id": "sig:流年:禄:天机:未",
+        "type": "signal",
+        "layer": "流年",
+        "hua": "禄",
+        "star": "天机",
+        "target": "未",
+        "target_name": "疾厄",
+        "L": 0,
+        "flags": []
+      },
+      {
+        "id": "sig:流年:权:天梁:丑",
+        "type": "signal",
+        "layer": "流年",
+        "hua": "权",
+        "star": "天梁",
+        "target": "丑",
+        "target_name": "父母",
+        "L": 0,
+        "flags": []
+      },
+      {
+        "id": "sig:流年:科:紫微:申",
+        "type": "signal",
+        "layer": "流年",
+        "hua": "科",
+        "star": "紫微",
+        "target": "申",
+        "target_name": "财帛",
+        "L": 0,
+        "flags": []
+      },
+      {
+        "id": "sig:流年:忌:太阴:酉",
+        "type": "signal",
+        "layer": "流年",
+        "hua": "忌",
+        "star": "太阴",
+        "target": "酉",
+        "target_name": "子女",
+        "L": 0,
+        "flags": [
+          "引动生年科",
+          "入生年四化宫(科)",
+          "同位忌"
+        ]
+      },
+      {
+        "id": "sig:流月:禄:贪狼:戌",
+        "type": "signal",
+        "layer": "流月",
+        "hua": "禄",
+        "star": "贪狼",
+        "target": "戌",
+        "target_name": "夫妻",
+        "L": 0,
+        "flags": []
+      },
+      {
+        "id": "sig:流月:权:太阴:酉",
+        "type": "signal",
+        "layer": "流月",
+        "hua": "权",
+        "star": "太阴",
+        "target": "酉",
+        "target_name": "子女",
+        "L": 0,
+        "flags": [
+          "引动生年科",
+          "入生年四化宫(科)"
+        ]
+      },
+      {
+        "id": "sig:流月:科:右弼:午",
+        "type": "signal",
+        "layer": "流月",
+        "hua": "科",
+        "star": "右弼",
+        "target": "午",
+        "target_name": "迁移",
+        "L": 0,
+        "flags": []
+      },
+      {
+        "id": "sig:流月:忌:天机:未",
+        "type": "signal",
+        "layer": "流月",
+        "hua": "忌",
+        "star": "天机",
+        "target": "未",
+        "target_name": "疾厄",
+        "L": 0,
+        "flags": []
+      },
+      {
+        "id": "sig:流日:禄:天机:未",
+        "type": "signal",
+        "layer": "流日",
+        "hua": "禄",
+        "star": "天机",
+        "target": "未",
+        "target_name": "疾厄",
+        "L": 1,
+        "flags": []
+      },
+      {
+        "id": "sig:流日:权:天梁:丑",
+        "type": "signal",
+        "layer": "流日",
+        "hua": "权",
+        "star": "天梁",
+        "target": "丑",
+        "target_name": "父母",
+        "L": 1,
+        "flags": []
+      },
+      {
+        "id": "sig:流日:科:紫微:申",
+        "type": "signal",
+        "layer": "流日",
+        "hua": "科",
+        "star": "紫微",
+        "target": "申",
+        "target_name": "财帛",
+        "L": 1,
+        "flags": []
+      },
+      {
+        "id": "sig:流日:忌:太阴:酉",
+        "type": "signal",
+        "layer": "流日",
+        "hua": "忌",
+        "star": "太阴",
+        "target": "酉",
+        "target_name": "子女",
+        "L": 4,
+        "flags": [
+          "引动生年科",
+          "入生年四化宫(科)",
+          "同位忌"
+        ]
+      },
+      {
+        "id": "sig:流时:禄:天梁:丑",
+        "type": "signal",
+        "layer": "流时",
+        "hua": "禄",
+        "star": "天梁",
+        "target": "丑",
+        "target_name": "父母",
+        "L": 1,
+        "flags": []
+      },
+      {
+        "id": "sig:流时:权:紫微:申",
+        "type": "signal",
+        "layer": "流时",
+        "hua": "权",
+        "star": "紫微",
+        "target": "申",
+        "target_name": "财帛",
+        "L": 1,
+        "flags": []
+      },
+      {
+        "id": "sig:流时:科:左辅:申",
+        "type": "signal",
+        "layer": "流时",
+        "hua": "科",
+        "star": "左辅",
+        "target": "申",
+        "target_name": "财帛",
+        "L": 1,
+        "flags": []
+      },
+      {
+        "id": "sig:流时:忌:武曲:辰",
+        "type": "signal",
+        "layer": "流时",
+        "hua": "忌",
+        "star": "武曲",
+        "target": "辰",
+        "target_name": "官禄",
+        "L": 2,
+        "flags": [
+          "引动生年权",
+          "入生年四化宫(权)"
+        ]
+      },
+      {
+        "id": "rule:D01",
+        "type": "rule",
+        "rule": "D01",
+        "name": "引动生年四化",
+        "scope": "日",
+        "source": "生年为体、飞宫自化为用；09:95 走到必有现象"
+      },
+      {
+        "id": "rule:D01:0",
+        "type": "premise",
+        "fact": {
+          "layer": "流年",
+          "hua": "禄",
+          "to": "巳",
+          "mode": "命宫走到"
+        }
+      },
+      {
+        "id": "rule:D01:1",
+        "type": "premise",
+        "fact": {
+          "layer": "流月",
+          "hua": "禄",
+          "to": "巳",
+          "mode": "命宫走到"
+        }
+      },
+      {
+        "id": "rule:D01:2",
+        "type": "premise",
+        "fact": {
+          "layer": "流日",
+          "hua": "科",
+          "to": "酉",
+          "mode": "命宫走到"
+        }
+      },
+      {
+        "id": "rule:D01:3",
+        "type": "premise",
+        "fact": {
+          "layer": "流时",
+          "hua": "忌",
+          "to": "卯",
+          "mode": "命宫走到"
+        }
+      },
+      {
+        "id": "rule:D02",
+        "type": "rule",
+        "rule": "D02",
+        "name": "同位忌",
+        "scope": "日",
+        "source": "04 §1 放大器：流日忌叠宫干飞忌"
+      },
+      {
+        "id": "rule:D02:0",
+        "type": "premise",
+        "fact": {
+          "layer": "流日",
+          "hua": "忌",
+          "star": "太阴",
+          "to": "酉",
+          "kind": "真同位忌"
+        }
+      },
+      {
+        "id": "rule:D03",
+        "type": "rule",
+        "rule": "D03",
+        "name": "多层同星共振",
+        "scope": "日",
+        "source": "01 §4 三层同星共振：三忌极险/三禄极旺；双层以上即登记"
+      },
+      {
+        "id": "rule:D03:0",
+        "type": "premise",
+        "fact": {
+          "star": "天机",
+          "hua": "禄",
+          "layers": [
+            "流年",
+            "流日"
+          ],
+          "to": "未"
+        }
+      },
+      {
+        "id": "rule:D03:1",
+        "type": "premise",
+        "fact": {
+          "star": "天梁",
+          "hua": "权",
+          "layers": [
+            "流年",
+            "流日"
+          ],
+          "to": "丑"
+        }
+      },
+      {
+        "id": "rule:D03:2",
+        "type": "premise",
+        "fact": {
+          "star": "紫微",
+          "hua": "科",
+          "layers": [
+            "流年",
+            "流日"
+          ],
+          "to": "申"
+        }
+      },
+      {
+        "id": "rule:D03:3",
+        "type": "premise",
+        "fact": {
+          "star": "太阴",
+          "hua": "忌",
+          "layers": [
+            "流年",
+            "流日"
+          ],
+          "to": "酉"
+        }
+      },
+      {
+        "id": "rule:D05",
+        "type": "rule",
+        "rule": "D05",
+        "name": "忌冲生年忌坐宫",
+        "scope": "层",
+        "source": "04 §1 对宫关系"
+      },
+      {
+        "id": "rule:D05:0",
+        "type": "premise",
+        "fact": {
+          "layer": "流年",
+          "hua": "忌",
+          "star": "太阴",
+          "to": "酉",
+          "chong": "卯",
+          "natal_star": "天同"
+        }
+      },
+      {
+        "id": "rule:D05:1",
+        "type": "premise",
+        "fact": {
+          "layer": "流日",
+          "hua": "忌",
+          "star": "太阴",
+          "to": "酉",
+          "chong": "卯",
+          "natal_star": "天同"
+        }
+      },
+      {
+        "id": "rule:D06",
+        "type": "rule",
+        "rule": "D06",
+        "name": "飞化位应期",
+        "scope": "年",
+        "source": "09 §5 第 5 条应期判据"
+      },
+      {
+        "id": "rule:D06:0",
+        "type": "premise",
+        "fact": {
+          "layer": "大限",
+          "hua": "忌",
+          "star": "文曲",
+          "to": "戌",
+          "dec_job": "仆役",
+          "from": "卯",
+          "stages": [
+            "流年",
+            "流月"
+          ]
+        }
+      },
+      {
+        "id": "rule:D06:1",
+        "type": "premise",
+        "fact": {
+          "layer": "大限",
+          "hua": "忌",
+          "star": "天机",
+          "to": "未",
+          "dec_job": "福德",
+          "from": "子",
+          "stages": [
+            "流年",
+            "流月"
+          ]
+        }
+      },
+      {
+        "id": "rule:D08",
+        "type": "rule",
+        "rule": "D08",
+        "name": "交易象逢自化象",
+        "scope": "日时",
+        "source": "理则八"
+      },
+      {
+        "id": "rule:D08:0",
+        "type": "premise",
+        "fact": {
+          "layer": "流日",
+          "hua": "权",
+          "star": "天梁",
+          "to": "丑",
+          "self_hua": [
+            "科"
+          ]
+        }
+      },
+      {
+        "id": "rule:D08:1",
+        "type": "premise",
+        "fact": {
+          "layer": "流日",
+          "hua": "忌",
+          "star": "太阴",
+          "to": "酉",
+          "self_hua": [
+            "忌"
+          ]
+        }
+      },
+      {
+        "id": "rule:D08:2",
+        "type": "premise",
+        "fact": {
+          "layer": "流时",
+          "hua": "禄",
+          "star": "天梁",
+          "to": "丑",
+          "self_hua": [
+            "科"
+          ]
+        }
+      },
+      {
+        "id": "rule:D08:3",
+        "type": "premise",
+        "fact": {
+          "layer": "流时",
+          "hua": "忌",
+          "star": "武曲",
+          "to": "辰",
+          "self_hua": [
+            "权"
+          ]
+        }
+      },
+      {
+        "id": "rule:D09",
+        "type": "rule",
+        "rule": "D09",
+        "name": "交易象逢伏象",
+        "scope": "日时",
+        "source": "理则七"
+      },
+      {
+        "id": "rule:D09:0",
+        "type": "premise",
+        "fact": {
+          "layer": "流日",
+          "hua": "忌",
+          "star": "太阴",
+          "to": "酉",
+          "birth_at": [
+            "科"
+          ]
+        }
+      },
+      {
+        "id": "rule:D09:1",
+        "type": "premise",
+        "fact": {
+          "layer": "流时",
+          "hua": "忌",
+          "star": "武曲",
+          "to": "辰",
+          "birth_at": [
+            "权"
+          ]
+        }
+      },
+      {
+        "id": "rule:D13",
+        "type": "rule",
+        "rule": "D13",
+        "name": "日命冲核心宫",
+        "scope": "日",
+        "source": "层间关系（关系不单独成象，仅作条件）"
+      },
+      {
+        "id": "rule:D13:0",
+        "type": "premise",
+        "fact": {
+          "layer": "流日",
+          "hua": "冲",
+          "star": "—",
+          "to": "卯",
+          "relation": "冲",
+          "job": "田宅"
+        }
+      },
+      {
+        "id": "rule:D14",
+        "type": "rule",
+        "rule": "D14",
+        "name": "限时追忌",
+        "scope": "日时",
+        "source": "https://www.transtar-csft-liang.url.tw/hot_cg14919.html"
+      },
+      {
+        "id": "rule:D14:0",
+        "type": "premise",
+        "fact": {
+          "layer": "流日",
+          "hua": "忌",
+          "star": "太阴",
+          "to": "酉",
+          "chain": [
+            {
+              "source": "酉",
+              "stem": "乙",
+              "hua": "忌",
+              "star": "太阴",
+              "target": "酉",
+              "self": true,
+              "vis_self": false
+            }
+          ],
+          "termination_code": "self",
+          "truncated": false
+        }
+      },
+      {
+        "id": "rule:D14:1",
+        "type": "premise",
+        "fact": {
+          "layer": "流时",
+          "hua": "忌",
+          "star": "武曲",
+          "to": "辰",
+          "chain": [
+            {
+              "source": "辰",
+              "stem": "庚",
+              "hua": "忌",
+              "star": "天同",
+              "target": "卯",
+              "self": false,
+              "vis_self": false
+            },
+            {
+              "source": "卯",
+              "stem": "己",
+              "hua": "忌",
+              "star": "文曲",
+              "target": "戌",
+              "self": false,
+              "vis_self": false
+            }
+          ],
+          "termination_code": "second_turn_end",
+          "truncated": false,
+          "second_turn_premises": [
+            {
+              "kind": "生年",
+              "hua": "忌",
+              "star": "天同",
+              "to": "卯"
+            }
+          ],
+          "second_turn_source": "https://www.transtar-csft-liang.url.tw/hot_118554.html"
+        }
+      },
+      {
+        "id": "rule:D16",
+        "type": "rule",
+        "rule": "D16",
+        "name": "限时禄转忌",
+        "scope": "日时",
+        "source": "https://www.transtar-csft-liang.url.tw/hot_118673.html"
+      },
+      {
+        "id": "rule:D16:0",
+        "type": "premise",
+        "fact": {
+          "layer": "流日",
+          "hua": "禄",
+          "star": "天机",
+          "to": "未",
+          "chain": [
+            {
+              "source": "未",
+              "stem": "癸",
+              "hua": "忌",
+              "star": "贪狼",
+              "target": "戌",
+              "self": false,
+              "vis_self": false
+            },
+            {
+              "source": "戌",
+              "stem": "丙",
+              "hua": "忌",
+              "star": "廉贞",
+              "target": "子",
+              "self": false,
+              "vis_self": false
+            }
+          ],
+          "termination_code": "second_turn_end",
+          "truncated": false,
+          "second_turn_premises": [
+            {
+              "kind": "命宫直飞",
+              "source": "子",
+              "stem": "戊",
+              "hua": "禄",
+              "star": "贪狼",
+              "target": "戌",
+              "self": false,
+              "vis_self": false
+            }
+          ],
+          "second_turn_source": "https://www.transtar-csft-liang.url.tw/hot_118554.html"
+        }
+      },
+      {
+        "id": "rule:D16:1",
+        "type": "premise",
+        "fact": {
+          "layer": "流时",
+          "hua": "禄",
+          "star": "天梁",
+          "to": "丑",
+          "chain": [
+            {
+              "source": "丑",
+              "stem": "己",
+              "hua": "忌",
+              "star": "文曲",
+              "target": "戌",
+              "self": false,
+              "vis_self": false
+            }
+          ],
+          "termination_code": "first_turn_end",
+          "truncated": false
+        }
+      },
+      {
+        "id": "rule:D17",
+        "type": "rule",
+        "rule": "D17",
+        "name": "限时同星追禄",
+        "scope": "日时",
+        "source": "https://www.transtar-csft-liang.url.tw/hot_118673.html"
+      },
+      {
+        "id": "rule:D17:0",
+        "type": "premise",
+        "fact": {
+          "layer": "流日",
+          "hua": "禄",
+          "star": "天机",
+          "to": "未",
+          "chain": [
+            {
+              "source": "未",
+              "stem": "癸",
+              "hua": "忌",
+              "star": "贪狼",
+              "target": "戌",
+              "self": false,
+              "vis_self": false
+            }
+          ],
+          "co_arrivals": [
+            {
+              "kind": "命宫直飞",
+              "source": "子",
+              "stem": "戊",
+              "hua": "禄",
+              "star": "贪狼",
+              "target": "戌",
+              "self": false,
+              "vis_self": false
+            }
+          ],
+          "truncated": false,
+          "termination_code": "same_star_co_arrival"
+        }
+      },
+      {
+        "id": "rule:D15",
+        "type": "rule",
+        "rule": "D15",
+        "name": "禄忌交会（同星同宫）",
+        "scope": "月日时",
+        "source": "09 §3 禄忌同组"
+      },
+      {
+        "id": "rule:D15:0",
+        "type": "premise",
+        "fact": {
+          "layer": "流时",
+          "hua": "忌",
+          "star": "武曲",
+          "to": "辰",
+          "activation_star": "武曲",
+          "lu_from": "丑",
+          "ji_from": "午"
+        }
+      },
+      {
+        "id": "rule:D15:1",
+        "type": "premise",
+        "fact": {
+          "layer": "流时",
+          "hua": "忌",
+          "star": "武曲",
+          "to": "辰",
+          "activation_star": "武曲",
+          "lu_from": "卯",
+          "ji_from": "午"
+        }
+      },
+      {
+        "id": "rule:D15:2",
+        "type": "premise",
+        "fact": {
+          "layer": "流月",
+          "hua": "忌",
+          "star": "天机",
+          "to": "未",
+          "activation_star": "天机",
+          "lu_from": "酉",
+          "ji_from": "子"
+        }
+      },
+      {
+        "id": "rule:D15:3",
+        "type": "premise",
+        "fact": {
+          "layer": "流日",
+          "hua": "禄",
+          "star": "天机",
+          "to": "未",
+          "activation_star": "天机",
+          "lu_from": "酉",
+          "ji_from": "子"
+        }
+      },
+      {
+        "id": "rule:D15:4",
+        "type": "premise",
+        "fact": {
+          "layer": "流月",
+          "hua": "忌",
+          "star": "天机",
+          "to": "未",
+          "activation_star": "天机",
+          "lu_from": "酉",
+          "ji_from": "寅"
+        }
+      },
+      {
+        "id": "rule:D15:5",
+        "type": "premise",
+        "fact": {
+          "layer": "流日",
+          "hua": "禄",
+          "star": "天机",
+          "to": "未",
+          "activation_star": "天机",
+          "lu_from": "酉",
+          "ji_from": "寅"
+        }
+      },
+      {
+        "id": "rule:D15:6",
+        "type": "premise",
+        "fact": {
+          "layer": "流月",
+          "hua": "权",
+          "star": "太阴",
+          "to": "酉",
+          "activation_star": "太阴",
+          "lu_from": "亥",
+          "ji_from": "酉"
+        }
+      },
+      {
+        "id": "rule:D15:7",
+        "type": "premise",
+        "fact": {
+          "layer": "流日",
+          "hua": "忌",
+          "star": "太阴",
+          "to": "酉",
+          "activation_star": "太阴",
+          "lu_from": "亥",
+          "ji_from": "酉"
+        }
+      },
+      {
+        "id": "rule:D15:8",
+        "type": "premise",
+        "fact": {
+          "layer": "流月",
+          "hua": "禄",
+          "star": "贪狼",
+          "to": "戌",
+          "activation_star": "贪狼",
+          "lu_from": "子",
+          "ji_from": "未"
+        }
+      },
+      {
+        "id": "rule:D15:9",
+        "type": "premise",
+        "fact": {
+          "layer": "流月",
+          "hua": "禄",
+          "star": "贪狼",
+          "to": "戌",
+          "activation_star": "贪狼",
+          "lu_from": "寅",
+          "ji_from": "未"
+        }
+      },
+      {
+        "id": "rule:D18",
+        "type": "rule",
+        "rule": "D18",
+        "name": "向心自化落宫参照",
+        "scope": "日时",
+        "source": "01 自化体系"
+      },
+      {
+        "id": "rule:D18:0",
+        "type": "premise",
+        "fact": {
+          "layer": "流时",
+          "hua": "忌",
+          "star": "武曲",
+          "to": "辰",
+          "centripetal": [
+            {
+              "source": "戌",
+              "stem": "丙",
+              "hua": "科",
+              "star": "文昌",
+              "target": "辰",
+              "self": false,
+              "vis_self": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "rule:D19",
+        "type": "rule",
+        "rule": "D19",
+        "name": "同宫双象结构（流日层）",
+        "scope": "日",
+        "source": "09 §3 双象；同宫不同来源为结构前提"
+      },
+      {
+        "id": "rule:D19:0",
+        "type": "premise",
+        "fact": {
+          "layer": "流日",
+          "hua": "禄",
+          "star": "天机",
+          "to": "未",
+          "pair_count": 10,
+          "representative_pair": {
+            "hua_pair": [
+              "忌",
+              "忌"
+            ],
+            "stars": [
+              "天机",
+              "天机"
+            ],
+            "sources": [
+              "子",
+              "寅"
+            ],
+            "same_star": true
+          }
+        }
+      },
+      {
+        "id": "rule:D19:1",
+        "type": "premise",
+        "fact": {
+          "layer": "流日",
+          "hua": "权",
+          "star": "天梁",
+          "to": "丑",
+          "pair_count": 6,
+          "representative_pair": {
+            "hua_pair": [
+              "科",
+              "科"
+            ],
+            "stars": [
+              "天梁",
+              "天梁"
+            ],
+            "sources": [
+              "丑",
+              "卯"
+            ],
+            "same_star": true
+          }
+        }
+      },
+      {
+        "id": "rule:D19:2",
+        "type": "premise",
+        "fact": {
+          "layer": "流日",
+          "hua": "科",
+          "star": "紫微",
+          "to": "申",
+          "pair_count": 2,
+          "representative_pair": {
+            "hua_pair": [
+              "权",
+              "科"
+            ],
+            "stars": [
+              "紫微",
+              "紫微"
+            ],
+            "sources": [
+              "午",
+              "酉"
+            ],
+            "same_star": true
+          }
+        }
+      },
+      {
+        "id": "rule:D19:3",
+        "type": "premise",
+        "fact": {
+          "layer": "流日",
+          "hua": "忌",
+          "star": "太阴",
+          "to": "酉",
+          "pair_count": 15,
+          "representative_pair": {
+            "hua_pair": [
+              "权",
+              "权"
+            ],
+            "stars": [
+              "太阴",
+              "太阴"
+            ],
+            "sources": [
+              "子",
+              "寅"
+            ],
+            "same_star": true
+          }
+        }
+      },
+      {
+        "id": "combo:C01",
+        "type": "composite",
+        "combo": "C01",
+        "name": "同位双忌",
+        "shared_keys": [
+          [
+            "流日",
+            "忌",
+            "太阴",
+            "酉",
+            "",
+            ""
+          ],
+          [
+            "宫干",
+            "忌",
+            "太阴",
+            "酉",
+            "酉",
+            ""
+          ]
+        ],
+        "source": "04 §1 同位忌"
+      },
+      {
+        "id": "combo:C02",
+        "type": "composite",
+        "combo": "C02",
+        "name": "同星禄忌交会",
+        "shared_keys": [
+          [
+            "流时",
+            "忌",
+            "武曲",
+            "辰",
+            "",
+            ""
+          ],
+          [
+            "宫干",
+            "禄",
+            "武曲",
+            "辰",
+            "丑",
+            ""
+          ],
+          [
+            "宫干",
+            "忌",
+            "武曲",
+            "辰",
+            "午",
+            ""
+          ],
+          [
+            "宫干",
+            "禄",
+            "武曲",
+            "辰",
+            "卯",
+            ""
+          ],
+          [
+            "流月",
+            "忌",
+            "天机",
+            "未",
+            "",
+            ""
+          ],
+          [
+            "宫干",
+            "禄",
+            "天机",
+            "未",
+            "酉",
+            ""
+          ],
+          [
+            "宫干",
+            "忌",
+            "天机",
+            "未",
+            "子",
+            ""
+          ],
+          [
+            "流日",
+            "禄",
+            "天机",
+            "未",
+            "",
+            ""
+          ],
+          [
+            "宫干",
+            "忌",
+            "天机",
+            "未",
+            "寅",
+            ""
+          ],
+          [
+            "流月",
+            "权",
+            "太阴",
+            "酉",
+            "",
+            ""
+          ],
+          [
+            "宫干",
+            "禄",
+            "太阴",
+            "酉",
+            "亥",
+            ""
+          ],
+          [
+            "宫干",
+            "忌",
+            "太阴",
+            "酉",
+            "酉",
+            ""
+          ],
+          [
+            "流日",
+            "忌",
+            "太阴",
+            "酉",
+            "",
+            ""
+          ],
+          [
+            "流月",
+            "禄",
+            "贪狼",
+            "戌",
+            "",
+            ""
+          ],
+          [
+            "宫干",
+            "禄",
+            "贪狼",
+            "戌",
+            "子",
+            ""
+          ],
+          [
+            "宫干",
+            "忌",
+            "贪狼",
+            "戌",
+            "未",
+            ""
+          ],
+          [
+            "宫干",
+            "禄",
+            "贪狼",
+            "戌",
+            "寅",
+            ""
+          ]
+        ],
+        "source": "07 §8；D15"
+      },
+      {
+        "id": "combo:C04",
+        "type": "composite",
+        "combo": "C04",
+        "name": "应期收窄链",
+        "shared_keys": [
+          [
+            "大限",
+            "忌",
+            "文曲",
+            "戌",
+            "卯",
+            "仆役"
+          ],
+          [
+            "大限",
+            "忌",
+            "天机",
+            "未",
+            "子",
+            "福德"
+          ]
+        ],
+        "source": "09 §5 第 5 条"
+      },
+      {
+        "id": "combo:C05",
+        "type": "composite",
+        "combo": "C05",
+        "name": "回归太极",
+        "shared_keys": [
+          [
+            "大限",
+            "忌",
+            "文曲",
+            "戌",
+            "卯",
+            "夫妻"
+          ],
+          [
+            "大限",
+            "忌",
+            "天机",
+            "未",
+            "子",
+            "疾厄"
+          ]
+        ],
+        "source": "梁若瑜 hot_161865"
+      },
+      {
+        "from": "sig:大限:禄:天同:卯",
+        "to": "layer:大限",
+        "kind": "at-layer"
+      },
+      {
+        "from": "sig:大限:禄:天同:卯",
+        "to": "palace:卯",
+        "kind": "lands"
+      },
+      {
+        "from": "sig:大限:权:天机:未",
+        "to": "layer:大限",
+        "kind": "at-layer"
+      },
+      {
+        "from": "sig:大限:权:天机:未",
+        "to": "palace:未",
+        "kind": "lands"
+      },
+      {
+        "from": "sig:大限:科:文昌:辰",
+        "to": "layer:大限",
+        "kind": "at-layer"
+      },
+      {
+        "from": "sig:大限:科:文昌:辰",
+        "to": "palace:辰",
+        "kind": "lands"
+      },
+      {
+        "from": "sig:大限:忌:廉贞:子",
+        "to": "layer:大限",
+        "kind": "at-layer"
+      },
+      {
+        "from": "sig:大限:忌:廉贞:子",
+        "to": "palace:子",
+        "kind": "lands"
+      },
+      {
+        "from": "sig:流年:禄:天机:未",
+        "to": "layer:流年",
+        "kind": "at-layer"
+      },
+      {
+        "from": "sig:流年:禄:天机:未",
+        "to": "palace:未",
+        "kind": "lands"
+      },
+      {
+        "from": "sig:流年:权:天梁:丑",
+        "to": "layer:流年",
+        "kind": "at-layer"
+      },
+      {
+        "from": "sig:流年:权:天梁:丑",
+        "to": "palace:丑",
+        "kind": "lands"
+      },
+      {
+        "from": "sig:流年:科:紫微:申",
+        "to": "layer:流年",
+        "kind": "at-layer"
+      },
+      {
+        "from": "sig:流年:科:紫微:申",
+        "to": "palace:申",
+        "kind": "lands"
+      },
+      {
+        "from": "sig:流年:忌:太阴:酉",
+        "to": "layer:流年",
+        "kind": "at-layer"
+      },
+      {
+        "from": "sig:流年:忌:太阴:酉",
+        "to": "palace:酉",
+        "kind": "lands"
+      },
+      {
+        "from": "sig:流月:禄:贪狼:戌",
+        "to": "layer:流月",
+        "kind": "at-layer"
+      },
+      {
+        "from": "sig:流月:禄:贪狼:戌",
+        "to": "palace:戌",
+        "kind": "lands"
+      },
+      {
+        "from": "sig:流月:权:太阴:酉",
+        "to": "layer:流月",
+        "kind": "at-layer"
+      },
+      {
+        "from": "sig:流月:权:太阴:酉",
+        "to": "palace:酉",
+        "kind": "lands"
+      },
+      {
+        "from": "sig:流月:科:右弼:午",
+        "to": "layer:流月",
+        "kind": "at-layer"
+      },
+      {
+        "from": "sig:流月:科:右弼:午",
+        "to": "palace:午",
+        "kind": "lands"
+      },
+      {
+        "from": "sig:流月:忌:天机:未",
+        "to": "layer:流月",
+        "kind": "at-layer"
+      },
+      {
+        "from": "sig:流月:忌:天机:未",
+        "to": "palace:未",
+        "kind": "lands"
+      },
+      {
+        "from": "sig:流日:禄:天机:未",
+        "to": "layer:流日",
+        "kind": "at-layer"
+      },
+      {
+        "from": "sig:流日:禄:天机:未",
+        "to": "palace:未",
+        "kind": "lands"
+      },
+      {
+        "from": "sig:流日:权:天梁:丑",
+        "to": "layer:流日",
+        "kind": "at-layer"
+      },
+      {
+        "from": "sig:流日:权:天梁:丑",
+        "to": "palace:丑",
+        "kind": "lands"
+      },
+      {
+        "from": "sig:流日:科:紫微:申",
+        "to": "layer:流日",
+        "kind": "at-layer"
+      },
+      {
+        "from": "sig:流日:科:紫微:申",
+        "to": "palace:申",
+        "kind": "lands"
+      },
+      {
+        "from": "sig:流日:忌:太阴:酉",
+        "to": "layer:流日",
+        "kind": "at-layer"
+      },
+      {
+        "from": "sig:流日:忌:太阴:酉",
+        "to": "palace:酉",
+        "kind": "lands"
+      },
+      {
+        "from": "sig:流时:禄:天梁:丑",
+        "to": "layer:流时",
+        "kind": "at-layer"
+      },
+      {
+        "from": "sig:流时:禄:天梁:丑",
+        "to": "palace:丑",
+        "kind": "lands"
+      },
+      {
+        "from": "sig:流时:权:紫微:申",
+        "to": "layer:流时",
+        "kind": "at-layer"
+      },
+      {
+        "from": "sig:流时:权:紫微:申",
+        "to": "palace:申",
+        "kind": "lands"
+      },
+      {
+        "from": "sig:流时:科:左辅:申",
+        "to": "layer:流时",
+        "kind": "at-layer"
+      },
+      {
+        "from": "sig:流时:科:左辅:申",
+        "to": "palace:申",
+        "kind": "lands"
+      },
+      {
+        "from": "sig:流时:忌:武曲:辰",
+        "to": "layer:流时",
+        "kind": "at-layer"
+      },
+      {
+        "from": "sig:流时:忌:武曲:辰",
+        "to": "palace:辰",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D01",
+        "to": "rule:D01:0",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D01:0",
+        "to": "layer:流年",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D01:0",
+        "to": "palace:巳",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D01",
+        "to": "rule:D01:1",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D01:1",
+        "to": "layer:流月",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D01:1",
+        "to": "palace:巳",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D01",
+        "to": "rule:D01:2",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D01:2",
+        "to": "layer:流日",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D01:2",
+        "to": "palace:酉",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D01",
+        "to": "rule:D01:3",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D01:3",
+        "to": "layer:流时",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D01:3",
+        "to": "palace:卯",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D02",
+        "to": "rule:D02:0",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D02:0",
+        "to": "layer:流日",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D02:0",
+        "to": "palace:酉",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D02:0",
+        "to": "sig:流日:忌:太阴:酉",
+        "kind": "uses"
+      },
+      {
+        "from": "rule:D03",
+        "to": "rule:D03:0",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D03:0",
+        "to": "palace:未",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D03",
+        "to": "rule:D03:1",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D03:1",
+        "to": "palace:丑",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D03",
+        "to": "rule:D03:2",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D03:2",
+        "to": "palace:申",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D03",
+        "to": "rule:D03:3",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D03:3",
+        "to": "palace:酉",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D05",
+        "to": "rule:D05:0",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D05:0",
+        "to": "layer:流年",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D05:0",
+        "to": "palace:酉",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D05:0",
+        "to": "sig:流年:忌:太阴:酉",
+        "kind": "uses"
+      },
+      {
+        "from": "rule:D05",
+        "to": "rule:D05:1",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D05:1",
+        "to": "layer:流日",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D05:1",
+        "to": "palace:酉",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D05:1",
+        "to": "sig:流日:忌:太阴:酉",
+        "kind": "uses"
+      },
+      {
+        "from": "rule:D06",
+        "to": "rule:D06:0",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D06:0",
+        "to": "layer:大限",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D06:0",
+        "to": "palace:戌",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D06",
+        "to": "rule:D06:1",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D06:1",
+        "to": "layer:大限",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D06:1",
+        "to": "palace:未",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D08",
+        "to": "rule:D08:0",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D08:0",
+        "to": "layer:流日",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D08:0",
+        "to": "palace:丑",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D08:0",
+        "to": "sig:流日:权:天梁:丑",
+        "kind": "uses"
+      },
+      {
+        "from": "rule:D08",
+        "to": "rule:D08:1",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D08:1",
+        "to": "layer:流日",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D08:1",
+        "to": "palace:酉",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D08:1",
+        "to": "sig:流日:忌:太阴:酉",
+        "kind": "uses"
+      },
+      {
+        "from": "rule:D08",
+        "to": "rule:D08:2",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D08:2",
+        "to": "layer:流时",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D08:2",
+        "to": "palace:丑",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D08:2",
+        "to": "sig:流时:禄:天梁:丑",
+        "kind": "uses"
+      },
+      {
+        "from": "rule:D08",
+        "to": "rule:D08:3",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D08:3",
+        "to": "layer:流时",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D08:3",
+        "to": "palace:辰",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D08:3",
+        "to": "sig:流时:忌:武曲:辰",
+        "kind": "uses"
+      },
+      {
+        "from": "rule:D09",
+        "to": "rule:D09:0",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D09:0",
+        "to": "layer:流日",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D09:0",
+        "to": "palace:酉",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D09:0",
+        "to": "sig:流日:忌:太阴:酉",
+        "kind": "uses"
+      },
+      {
+        "from": "rule:D09",
+        "to": "rule:D09:1",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D09:1",
+        "to": "layer:流时",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D09:1",
+        "to": "palace:辰",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D09:1",
+        "to": "sig:流时:忌:武曲:辰",
+        "kind": "uses"
+      },
+      {
+        "from": "rule:D13",
+        "to": "rule:D13:0",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D13:0",
+        "to": "layer:流日",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D13:0",
+        "to": "palace:卯",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D14",
+        "to": "rule:D14:0",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D14:0",
+        "to": "layer:流日",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D14:0",
+        "to": "palace:酉",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D14:0",
+        "to": "sig:流日:忌:太阴:酉",
+        "kind": "uses"
+      },
+      {
+        "from": "rule:D14",
+        "to": "rule:D14:1",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D14:1",
+        "to": "layer:流时",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D14:1",
+        "to": "palace:辰",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D14:1",
+        "to": "sig:流时:忌:武曲:辰",
+        "kind": "uses"
+      },
+      {
+        "from": "rule:D16",
+        "to": "rule:D16:0",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D16:0",
+        "to": "layer:流日",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D16:0",
+        "to": "palace:未",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D16:0",
+        "to": "sig:流日:禄:天机:未",
+        "kind": "uses"
+      },
+      {
+        "from": "rule:D16",
+        "to": "rule:D16:1",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D16:1",
+        "to": "layer:流时",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D16:1",
+        "to": "palace:丑",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D16:1",
+        "to": "sig:流时:禄:天梁:丑",
+        "kind": "uses"
+      },
+      {
+        "from": "rule:D17",
+        "to": "rule:D17:0",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D17:0",
+        "to": "layer:流日",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D17:0",
+        "to": "palace:未",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D17:0",
+        "to": "sig:流日:禄:天机:未",
+        "kind": "uses"
+      },
+      {
+        "from": "rule:D15",
+        "to": "rule:D15:0",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D15:0",
+        "to": "layer:流时",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D15:0",
+        "to": "palace:辰",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D15:0",
+        "to": "sig:流时:忌:武曲:辰",
+        "kind": "uses"
+      },
+      {
+        "from": "rule:D15",
+        "to": "rule:D15:1",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D15:1",
+        "to": "layer:流时",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D15:1",
+        "to": "palace:辰",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D15:1",
+        "to": "sig:流时:忌:武曲:辰",
+        "kind": "uses"
+      },
+      {
+        "from": "rule:D15",
+        "to": "rule:D15:2",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D15:2",
+        "to": "layer:流月",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D15:2",
+        "to": "palace:未",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D15:2",
+        "to": "sig:流月:忌:天机:未",
+        "kind": "uses"
+      },
+      {
+        "from": "rule:D15",
+        "to": "rule:D15:3",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D15:3",
+        "to": "layer:流日",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D15:3",
+        "to": "palace:未",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D15:3",
+        "to": "sig:流日:禄:天机:未",
+        "kind": "uses"
+      },
+      {
+        "from": "rule:D15",
+        "to": "rule:D15:4",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D15:4",
+        "to": "layer:流月",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D15:4",
+        "to": "palace:未",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D15:4",
+        "to": "sig:流月:忌:天机:未",
+        "kind": "uses"
+      },
+      {
+        "from": "rule:D15",
+        "to": "rule:D15:5",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D15:5",
+        "to": "layer:流日",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D15:5",
+        "to": "palace:未",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D15:5",
+        "to": "sig:流日:禄:天机:未",
+        "kind": "uses"
+      },
+      {
+        "from": "rule:D15",
+        "to": "rule:D15:6",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D15:6",
+        "to": "layer:流月",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D15:6",
+        "to": "palace:酉",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D15:6",
+        "to": "sig:流月:权:太阴:酉",
+        "kind": "uses"
+      },
+      {
+        "from": "rule:D15",
+        "to": "rule:D15:7",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D15:7",
+        "to": "layer:流日",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D15:7",
+        "to": "palace:酉",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D15:7",
+        "to": "sig:流日:忌:太阴:酉",
+        "kind": "uses"
+      },
+      {
+        "from": "rule:D15",
+        "to": "rule:D15:8",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D15:8",
+        "to": "layer:流月",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D15:8",
+        "to": "palace:戌",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D15:8",
+        "to": "sig:流月:禄:贪狼:戌",
+        "kind": "uses"
+      },
+      {
+        "from": "rule:D15",
+        "to": "rule:D15:9",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D15:9",
+        "to": "layer:流月",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D15:9",
+        "to": "palace:戌",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D15:9",
+        "to": "sig:流月:禄:贪狼:戌",
+        "kind": "uses"
+      },
+      {
+        "from": "rule:D18",
+        "to": "rule:D18:0",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D18:0",
+        "to": "layer:流时",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D18:0",
+        "to": "palace:辰",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D18:0",
+        "to": "sig:流时:忌:武曲:辰",
+        "kind": "uses"
+      },
+      {
+        "from": "rule:D19",
+        "to": "rule:D19:0",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D19:0",
+        "to": "layer:流日",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D19:0",
+        "to": "palace:未",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D19:0",
+        "to": "sig:流日:禄:天机:未",
+        "kind": "uses"
+      },
+      {
+        "from": "rule:D19",
+        "to": "rule:D19:1",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D19:1",
+        "to": "layer:流日",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D19:1",
+        "to": "palace:丑",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D19:1",
+        "to": "sig:流日:权:天梁:丑",
+        "kind": "uses"
+      },
+      {
+        "from": "rule:D19",
+        "to": "rule:D19:2",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D19:2",
+        "to": "layer:流日",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D19:2",
+        "to": "palace:申",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D19:2",
+        "to": "sig:流日:科:紫微:申",
+        "kind": "uses"
+      },
+      {
+        "from": "rule:D19",
+        "to": "rule:D19:3",
+        "kind": "requires"
+      },
+      {
+        "from": "rule:D19:3",
+        "to": "layer:流日",
+        "kind": "at-layer"
+      },
+      {
+        "from": "rule:D19:3",
+        "to": "palace:酉",
+        "kind": "lands"
+      },
+      {
+        "from": "rule:D19:3",
+        "to": "sig:流日:忌:太阴:酉",
+        "kind": "uses"
+      },
+      {
+        "from": "combo:C01",
+        "to": "rule:D02",
+        "kind": "requires"
+      },
+      {
+        "from": "combo:C02",
+        "to": "rule:D15",
+        "kind": "requires"
+      },
+      {
+        "from": "combo:C04",
+        "to": "rule:D06",
+        "kind": "requires"
+      },
+      {
+        "from": "combo:C05",
+        "to": "rule:D06",
+        "kind": "requires"
+      }
+    ]
+  }
+}

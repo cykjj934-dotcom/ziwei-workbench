@@ -1,0 +1,43 @@
+{
+  "dataset": "fate-bench",
+  "source_repo": "https://github.com/shunshi-ai/fate-bench",
+  "license": "数据 CC BY 4.0；代码 MIT（以原仓库 LICENSE 为准）",
+  "total_rows": 335,
+  "kept": 274,
+  "excluded": 61,
+  "missing_ziwei_chart": 6,
+  "boundary_counts": {
+    "excluded": 61,
+    "output": 252,
+    "reference_only": 22
+  },
+  "category_counts": {
+    "灾劫": 4,
+    "健康": 35,
+    "财运": 31,
+    "家庭": 51,
+    "婚姻": 79,
+    "子女": 18,
+    "运势": 7,
+    "学业": 26,
+    "性格": 22,
+    "官非": 4,
+    "事业": 52,
+    "未标注": 1,
+    "外貌": 5
+  },
+  "topic_counts": {
+    "wealth": 31,
+    "home": 51,
+    "marriage": 79,
+    "children": 18,
+    "career": 78,
+    "self": 22
+  },
+  "boundary_policy": {
+    "output": "可进入检索与案例对照；结论仍须本地内核证据支撑",
+    "reference_only": "传统取象参考，不作客观人物/性格识别",
+    "excluded": "健康/灾劫/官非/外貌/笼统运势，仅备查，不进软件输出"
+  },
+  "provenance_policy": "official 答案优先；third-party 仅作旁证；answer 为竞赛题选项，不构成断语"
+}

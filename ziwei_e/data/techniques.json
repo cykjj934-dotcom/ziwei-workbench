@@ -1,0 +1,1173 @@
+{
+  "version": "2026.11.29.1",
+  "note": "技法注册表：status=implemented(已实现并测试)/partial(部分实现)/documented(仅知识库未算法化)/blocked(资料或条件不足)。source 指向本仓库代码或知识库出处。",
+  "traditions": [
+    {
+      "id": "xu",
+      "name": "许铨仁飞宫四化（钦天北派）",
+      "public": "《命理学正解》公开章节、林洋港案、桃花双忌案"
+    },
+    {
+      "id": "liang",
+      "name": "梁若瑜飞星紫微斗数（十二宫六七二象）",
+      "public": "作者官网课程页、书目；《道藏飞秘》未取得全文"
+    },
+    {
+      "id": "cai",
+      "name": "蔡明宏华山钦天四化飞星秘仪",
+      "public": "书目与课程目录；正文未取得"
+    },
+    {
+      "id": "he_luo",
+      "name": "北派河洛四化",
+      "public": "公开讲义片段与二手整理"
+    },
+    {
+      "id": "qipu",
+      "name": "飞星秘仪/忌星棋谱",
+      "public": "豆瓣/CSDN 转帖、清河派笔记"
+    }
+  ],
+  "techniques": [
+    {
+      "id": "T001",
+      "name": "命宫/身宫定位",
+      "school": "通用",
+      "status": "implemented",
+      "module": "chart.build_chart",
+      "source": "安身命诀（iztro 源码核对）",
+      "track_id": "T001",
+      "test_ref": "test_chart_golden.py::test_soul_body_ju"
+    },
+    {
+      "id": "T002",
+      "name": "宫干五虎遁",
+      "school": "通用",
+      "status": "implemented",
+      "module": "chart.build_chart",
+      "source": "五虎遁诀",
+      "track_id": "T002",
+      "test_ref": "test_chart_golden.py::test_palace_stems"
+    },
+    {
+      "id": "T003",
+      "name": "五行局（纳音）",
+      "school": "通用",
+      "status": "implemented",
+      "module": "chart.build_chart",
+      "source": "六十甲子纳音",
+      "track_id": "T003",
+      "test_ref": "test_chart_golden.py::test_soul_body_ju"
+    },
+    {
+      "id": "T004",
+      "name": "紫微/天府定位（求商借数）",
+      "school": "通用",
+      "status": "implemented",
+      "module": "chart._ziwei_branch",
+      "source": "紫微安星诀",
+      "track_id": "T004",
+      "test_ref": "test_layers.py::test_layer_mapping"
+    },
+    {
+      "id": "T005",
+      "name": "十四主星安星",
+      "school": "通用",
+      "status": "implemented",
+      "module": "chart.build_chart",
+      "source": "紫微星系/天府星系诀",
+      "track_id": "T005",
+      "test_ref": "test_chart_golden.py::test_major_stars"
+    },
+    {
+      "id": "T006",
+      "name": "十四辅星安星（辅弼昌曲魁钺禄马羊陀火铃空劫）",
+      "school": "通用",
+      "status": "implemented",
+      "module": "chart.build_chart",
+      "source": "诸辅星诀",
+      "track_id": "T006",
+      "test_ref": "test_chart_golden.py::test_major_stars"
+    },
+    {
+      "id": "T007",
+      "name": "年曜/月曜（鸾喜刑姚华盖咸池孤寡哭虚破碎蜚廉龙池凤阁官福厨德空旬截）",
+      "school": "通用",
+      "status": "implemented",
+      "module": "chart.build_chart",
+      "source": "年曜诸诀",
+      "track_id": "T007",
+      "test_ref": "test_chart_golden.py::test_major_stars"
+    },
+    {
+      "id": "T008",
+      "name": "庙旺利陷亮度表",
+      "school": "通用",
+      "status": "implemented",
+      "module": "constants.BRIGHTNESS",
+      "source": "iztro stars.ts（MIT）",
+      "track_id": "T008",
+      "test_ref": "test_workbench_06.py::test_registered_path_receipt"
+    },
+    {
+      "id": "T009",
+      "name": "生年四化（四流派可配置）",
+      "school": "通用",
+      "status": "implemented",
+      "module": "constants.sihua_table",
+      "source": "horosa ziweiSchools.js 表值 + 传统口诀",
+      "track_id": "T009",
+      "test_ref": "test_chart_golden.py::test_sihua"
+    },
+    {
+      "id": "T010",
+      "name": "大限（阳男阴女顺/阴男阳女逆）",
+      "school": "通用",
+      "status": "implemented",
+      "module": "chart.build_chart",
+      "source": "大限诀；阴阳基准可配置(年支/年干)",
+      "track_id": "T010",
+      "test_ref": "test_layers.py::test_age_and_decadal"
+    },
+    {
+      "id": "T011",
+      "name": "小限（寅午戌起辰/申子辰起戌/巳酉丑起未/亥卯未起丑）",
+      "school": "通用",
+      "status": "implemented",
+      "module": "chart.build_chart",
+      "source": "小限诀",
+      "track_id": "T011",
+      "test_ref": "test_layers.py::test_minor_limit_mutagen"
+    },
+    {
+      "id": "T012",
+      "name": "斗君（流月定位）",
+      "school": "通用",
+      "status": "implemented",
+      "module": "layers.build_horoscope",
+      "source": "斗君诀；逐年顺推校验",
+      "track_id": "T012",
+      "test_ref": "test_layers.py::test_doujun_progression"
+    },
+    {
+      "id": "T013",
+      "name": "流年/流月/流日/流时四化",
+      "school": "通用",
+      "status": "implemented",
+      "module": "layers.Layer",
+      "source": "四化层叠",
+      "track_id": "T013",
+      "test_ref": "test_layers.py::test_layer_stars_present"
+    },
+    {
+      "id": "T014",
+      "name": "流日两派定位（日支法/传统法）",
+      "school": "通用",
+      "status": "implemented",
+      "module": "layers.build_horoscope",
+      "source": "05 §3",
+      "track_id": "T014",
+      "test_ref": "test_layers.py::test_hour_gan_wushudun"
+    },
+    {
+      "id": "T015",
+      "name": "流曜（流禄羊陀马魁钺昌曲鸾喜）",
+      "school": "通用",
+      "status": "implemented",
+      "module": "pipeline.Pipeline._year_stars",
+      "source": "流曜表",
+      "track_id": "T015",
+      "test_ref": "test_layers.py::test_relations"
+    },
+    {
+      "id": "T016",
+      "name": "岁前十二神/将前十二神",
+      "school": "通用",
+      "status": "implemented",
+      "module": "pipeline.Pipeline._year_stars",
+      "source": "岁前/将前起法",
+      "track_id": "T016",
+      "test_ref": "test_layers.py::test_relations"
+    },
+    {
+      "id": "T017",
+      "name": "十二宫四十八条宫干飞化",
+      "school": "xu",
+      "status": "implemented",
+      "module": "feixing.FlyingGraph.all_flights",
+      "source": "飞宫四化",
+      "track_id": "T017",
+      "test_ref": "test_chart_golden.py::test_48_flights"
+    },
+    {
+      "id": "T018",
+      "name": "生年四化入宫（体）",
+      "school": "xu",
+      "status": "implemented",
+      "module": "chart.Chart.sihua_landing",
+      "source": "生年四化为体",
+      "track_id": "T018",
+      "test_ref": "test_chart_golden.py::test_sihua"
+    },
+    {
+      "id": "T019",
+      "name": "自化（宫干化回本宫）",
+      "school": "beipai",
+      "status": "implemented",
+      "module": "feixing.FlyingGraph.self_hua",
+      "source": "北派自化",
+      "track_id": "T019",
+      "test_ref": "test_feixing.py::test_ji_zhuan_ji_self_stop"
+    },
+    {
+      "id": "T020",
+      "name": "视同自化（化入对宫）",
+      "school": "beipai",
+      "status": "implemented",
+      "module": "feixing.FlyingGraph.vis_self_hua",
+      "source": "许铨仁视同自化",
+      "track_id": "T020",
+      "test_ref": "test_reference_rules.py::test_reference_vis_self_hua_not_self"
+    },
+    {
+      "id": "T021",
+      "name": "向心/离心自化判定",
+      "school": "beipai",
+      "status": "implemented",
+      "module": "feixing.FlyingGraph.centripetal",
+      "source": "北派向心离心",
+      "track_id": "T021",
+      "test_ref": "test_feixing.py::test_ji_zhuan_ji_self_stop"
+    },
+    {
+      "id": "T022",
+      "name": "禄转忌（果）",
+      "school": "xu",
+      "status": "implemented",
+      "module": "feixing.FlyingGraph.zhuan_ji",
+      "source": "转忌不多算一忌",
+      "track_id": "T022",
+      "test_ref": "test_feixing.py::test_zhuan_ji_terminates"
+    },
+    {
+      "id": "T023",
+      "name": "忌转忌（含二度/三度）",
+      "school": "xu",
+      "status": "implemented",
+      "module": "feixing.FlyingGraph.zhui_ji",
+      "source": "连环追忌",
+      "track_id": "T023",
+      "test_ref": "test_feixing.py::test_no_infinite_loop"
+    },
+    {
+      "id": "T024",
+      "name": "追禄（同星曜严格口径）",
+      "school": "xu",
+      "status": "implemented",
+      "module": "feixing.FlyingGraph.zhui_lu",
+      "source": "追禄须同星曜",
+      "track_id": "T024",
+      "test_ref": "test_feixing.py::test_zhui_lu_same_star_rule"
+    },
+    {
+      "id": "T025",
+      "name": "转化链终止（自化/闭环/星不在盘/深度）",
+      "school": "xu",
+      "status": "implemented",
+      "module": "feixing.FlyingGraph.trace",
+      "source": "引擎不变量",
+      "track_id": "T025",
+      "test_ref": "test_fastscan.py::test_property_flights"
+    },
+    {
+      "id": "T026",
+      "name": "禄忌交会（同星同宫）",
+      "school": "xu",
+      "status": "implemented",
+      "module": "feixing.FlyingGraph.lu_ji_jiaohui",
+      "source": "禄随忌走",
+      "track_id": "T026",
+      "test_ref": "test_feixing.py::test_lu_ji_jiaohui_structure"
+    },
+    {
+      "id": "T027",
+      "name": "同宫双象结构检测",
+      "school": "xu",
+      "status": "implemented",
+      "module": "feixing.FlyingGraph.dual_palace_hua",
+      "source": "双象六组（结构层）",
+      "track_id": "T027",
+      "test_ref": "test_xiang.py::test_dual_pairs"
+    },
+    {
+      "id": "T028",
+      "name": "双象六组语义归类",
+      "school": "xu",
+      "status": "implemented",
+      "module": "xiang.dual_pairs",
+      "source": "双象六组语义表（族属/财官/婚恋）+6 成立场景",
+      "track_id": "T028",
+      "test_ref": "test_xiang.py::test_dual_table_completeness"
+    },
+    {
+      "id": "T029",
+      "name": "理则一（互为阴阳 A+B=象）",
+      "school": "xu",
+      "status": "implemented",
+      "module": "xiang.principle_one",
+      "source": "A+B=象 结构式计算（48 条全量）",
+      "track_id": "T029",
+      "test_ref": "test_xiang.py::test_principle_one"
+    },
+    {
+      "id": "T030",
+      "name": "理则二（各为阴阳：忌入B冲C）",
+      "school": "xu",
+      "status": "implemented",
+      "module": "feixing.FlyingGraph.principle_checks",
+      "source": "冲照自动推导",
+      "track_id": "T030",
+      "test_ref": "test_feixing.py::test_principles"
+    },
+    {
+      "id": "T031",
+      "name": "理则三（十一宫忌冲本命命宫）",
+      "school": "xu",
+      "status": "implemented",
+      "module": "feixing.FlyingGraph.principle_checks",
+      "source": "一忌走天涯",
+      "track_id": "T031",
+      "test_ref": "test_workbench_06.py::test_registered_path_receipt"
+    },
+    {
+      "id": "T032",
+      "name": "理则四（大限同名宫冲本命同名宫）",
+      "school": "xu",
+      "status": "implemented",
+      "module": "feixing.FlyingGraph.principle_checks",
+      "source": "用冲体",
+      "track_id": "T032",
+      "test_ref": "test_feixing.py::test_principles"
+    },
+    {
+      "id": "T033",
+      "name": "理则五（元太极不可冲）",
+      "school": "xu",
+      "status": "implemented",
+      "module": "daily.Static.evaluate",
+      "source": "元太极对宫结构；日、月、年层作独立核对",
+      "track_id": "T033",
+      "test_ref": "test_workbench_06.py::test_registered_path_receipt"
+    },
+    {
+      "id": "T034",
+      "name": "理则六（宫职由小归大）",
+      "school": "xu",
+      "status": "implemented",
+      "module": "xiang.principle_six",
+      "source": "宫职由小归大：按层时间跨度解析主名",
+      "track_id": "T034",
+      "test_ref": "test_xiang.py::test_principle_six"
+    },
+    {
+      "id": "T035",
+      "name": "理则七（交易象逢伏象）",
+      "school": "xu",
+      "status": "implemented",
+      "module": "daily.Static.evaluate",
+      "source": "象象碰撞",
+      "track_id": "T035",
+      "test_ref": "test_workbench_regression.py::test_coverage_does_not_borrow_counts"
+    },
+    {
+      "id": "T036",
+      "name": "理则八（交易象逢自化象）",
+      "school": "xu",
+      "status": "implemented",
+      "module": "daily.Static.evaluate",
+      "source": "自化碰撞",
+      "track_id": "T036",
+      "test_ref": "test_workbench_regression.py::test_coverage_does_not_borrow_counts"
+    },
+    {
+      "id": "T037",
+      "name": "忌星棋谱·流出忌",
+      "school": "qipu",
+      "status": "implemented",
+      "module": "feixing.FlyingGraph.patterns",
+      "source": "06 §1",
+      "track_id": "T037",
+      "test_ref": "test_feixing.py::test_patterns_hit_shape"
+    },
+    {
+      "id": "T038",
+      "name": "忌星棋谱·流水忌",
+      "school": "qipu",
+      "status": "implemented",
+      "module": "feixing.FlyingGraph.patterns",
+      "source": "06 §2",
+      "track_id": "T038",
+      "test_ref": "test_feixing.py::test_patterns_hit_shape"
+    },
+    {
+      "id": "T039",
+      "name": "忌星棋谱·循环忌",
+      "school": "qipu",
+      "status": "implemented",
+      "module": "feixing.FlyingGraph.patterns",
+      "source": "06 §3",
+      "track_id": "T039",
+      "test_ref": "test_feixing.py::test_cycles_exclude_self"
+    },
+    {
+      "id": "T040",
+      "name": "忌星棋谱·反弓忌",
+      "school": "qipu",
+      "status": "implemented",
+      "module": "feixing.FlyingGraph.patterns",
+      "source": "06 §4（需大限）",
+      "track_id": "T040",
+      "test_ref": "test_feixing.py::test_patterns_hit_shape"
+    },
+    {
+      "id": "T041",
+      "name": "忌星棋谱·是非忌",
+      "school": "qipu",
+      "status": "implemented",
+      "module": "feixing.FlyingGraph.patterns",
+      "source": "06 §5",
+      "track_id": "T041",
+      "test_ref": "test_feixing.py::test_patterns_hit_shape"
+    },
+    {
+      "id": "T042",
+      "name": "忌星棋谱·纠缠忌",
+      "school": "qipu",
+      "status": "implemented",
+      "module": "feixing.FlyingGraph.patterns",
+      "source": "06 §6",
+      "track_id": "T042",
+      "test_ref": "test_feixing.py::test_patterns_hit_shape"
+    },
+    {
+      "id": "T043",
+      "name": "忌星棋谱·逆水忌",
+      "school": "qipu",
+      "status": "implemented",
+      "module": "feixing.FlyingGraph.patterns",
+      "source": "06 §7",
+      "track_id": "T043",
+      "test_ref": "test_feixing.py::test_patterns_hit_shape"
+    },
+    {
+      "id": "T044",
+      "name": "忌星棋谱·水泄忌",
+      "school": "qipu",
+      "status": "implemented",
+      "module": "feixing.FlyingGraph.patterns",
+      "source": "06 §8",
+      "track_id": "T044",
+      "test_ref": "test_feixing.py::test_patterns_hit_shape"
+    },
+    {
+      "id": "T045",
+      "name": "忌星棋谱·拆马忌",
+      "school": "qipu",
+      "status": "implemented",
+      "module": "feixing.FlyingGraph.patterns",
+      "source": "06 §9",
+      "track_id": "T045",
+      "test_ref": "test_feixing.py::test_patterns_hit_shape"
+    },
+    {
+      "id": "T046",
+      "name": "忌星棋谱·入库忌/泄库忌",
+      "school": "qipu",
+      "status": "implemented",
+      "module": "feixing.FlyingGraph.patterns",
+      "source": "06 §10",
+      "track_id": "T046",
+      "test_ref": "test_feixing.py::test_patterns_hit_shape"
+    },
+    {
+      "id": "T047",
+      "name": "忌星棋谱·绝命忌",
+      "school": "qipu",
+      "status": "partial",
+      "module": "feixing.FlyingGraph.patterns",
+      "source": "棋谱二手资料 §11，可计算子集。完整校勘和救应强弱待原典。",
+      "track_id": "T047",
+      "test_ref": "test_research3.py::test_jueming_has_rescue_field"
+    },
+    {
+      "id": "T048",
+      "name": "忌星棋谱·一气生死诀",
+      "school": "qipu",
+      "status": "partial",
+      "module": "feixing.FlyingGraph.patterns",
+      "source": "棋谱二手资料 §12，可计算子集。完整校勘待原典。",
+      "track_id": "T048",
+      "test_ref": "test_feixing.py::test_patterns_hit_shape"
+    },
+    {
+      "id": "T049",
+      "name": "来因宫判定（宫干=生年干且不取子丑）",
+      "school": "cai",
+      "status": "implemented",
+      "module": "chart.build_chart",
+      "source": "horosa isLaiyinPalace 源码级核对",
+      "track_id": "T049",
+      "test_ref": "test_feixing.py::test_principles"
+    },
+    {
+      "id": "T050",
+      "name": "宫位重叠读法（大限/流年叠本命）",
+      "school": "cai",
+      "status": "implemented",
+      "module": "xiang.taiji_overlap",
+      "source": "大限/流年/流月/流日命宫=太极点，输出本命宫职×层宫职重叠",
+      "track_id": "T050",
+      "test_ref": "test_xiang.py::test_taiji"
+    },
+    {
+      "id": "T051",
+      "name": "六内六外分类",
+      "school": "cai",
+      "status": "implemented",
+      "module": "feixing.FlyingGraph.patterns",
+      "source": "六内六外分类供是非忌的六亲宫前提使用",
+      "track_id": "T051",
+      "test_ref": "test_workbench_06.py::test_registered_path_receipt"
+    },
+    {
+      "id": "T052",
+      "name": "法象归宗",
+      "school": "cai",
+      "status": "implemented",
+      "module": "xiang.faxiang_guizong",
+      "source": "自化/视同自化归还同类生年四化宫",
+      "track_id": "T052",
+      "test_ref": "test_xiang.py::test_faxiang"
+    },
+    {
+      "id": "T053",
+      "name": "立太极/太极转换/回归太极",
+      "school": "cai",
+      "status": "implemented",
+      "module": "xiang.huigui_taiji",
+      "source": "回归太极=用归于体（梁若瑜 hot_161865 原文）；立太极/六亲转换/重排三式齐备",
+      "track_id": "T053",
+      "test_ref": "test_research3.py::test_huigui_taiji_uses_natal_name"
+    },
+    {
+      "id": "T054",
+      "name": "三象缘起",
+      "school": "xu",
+      "status": "implemented",
+      "module": "xiang.triple_palaces",
+      "source": "三象结构检测+选象规则（09 §4：须含忌、分禄忌/权科两组）",
+      "track_id": "T054",
+      "test_ref": "test_research3.py::test_helo_and_triple_selection"
+    },
+    {
+      "id": "T055",
+      "name": "象数平衡/组合",
+      "school": "xu",
+      "status": "partial",
+      "module": "feixing.FlyingGraph.lu_ji_jiaohui",
+      "source": "同星禄忌交会由 T026 和 D15 独立记录，象数平衡缺计算定义。",
+      "track_id": "T055",
+      "test_ref": "test_feixing.py::test_lu_ji_jiaohui_structure"
+    },
+    {
+      "id": "T056",
+      "name": "十二宫六七二象（梁派取象）",
+      "school": "liang",
+      "status": "documented",
+      "module": "interpret.PALACE_DOMAIN",
+      "source": "语义词库已入；完整六七二象判读需人工",
+      "track_id": "T056",
+      "test_ref": "test_xiang.py::test_dual_table_completeness"
+    },
+    {
+      "id": "T057",
+      "name": "人/事/物三解",
+      "school": "liang",
+      "status": "documented",
+      "module": "interpret.three_axis_candidates",
+      "source": "知识库层：仅提供人/事/物抽象候选槽位；逐条落宫与转化条件未取得，不作自动判定。",
+      "track_id": "T057",
+      "test_ref": "test_workbench_07.py::test_three_axis_candidates_are_abstract"
+    },
+    {
+      "id": "T058",
+      "name": "天/地/人三盘对应",
+      "school": "liang",
+      "status": "implemented",
+      "module": "xiang.sanpan",
+      "source": "天地人三盘：梁氏(本命/大限/流年)、蔡氏(四正/四库/四马)、王亭之(身宫/福德重排)三传承并列",
+      "track_id": "T058",
+      "test_ref": "test_research3.py::test_sanpan_three_traditions"
+    },
+    {
+      "id": "T059",
+      "name": "河图洛书理数在飞星的应用",
+      "school": "he_luo",
+      "status": "partial",
+      "module": "advanced.add_verified",
+      "source": "河图宫位等号五组已算法化（一六共宗…五十同途，并入双象输出）；理数运算缺原文",
+      "track_id": "T059",
+      "test_ref": "test_advanced_pass.py::test_source_pairings_require_liang_setting"
+    },
+    {
+      "id": "T060",
+      "name": "十字真诀",
+      "school": "he_luo",
+      "status": "partial",
+      "module": "advanced.add_verified",
+      "source": "许铨仁高级班公开笔记及索引有术语与示例。完整规则、例外与停止条件待原章校勘。",
+      "track_id": "T060",
+      "test_ref": "test_advanced_pass.py::test_both_recognition_conditions"
+    },
+    {
+      "id": "T061",
+      "name": "飞星秘仪（高阶功法）",
+      "school": "cai",
+      "status": "blocked",
+      "module": "-",
+      "source": "《华山钦天四化飞星秘仪》正文未取得",
+      "track_id": "T061",
+      "test_ref": ""
+    },
+    {
+      "id": "T062",
+      "name": "道藏飞秘的逻辑与功法",
+      "school": "liang",
+      "status": "partial",
+      "module": "daily.Static._build_transfer_cache",
+      "source": "《斗数一得》4 与独门心法第 5–6 节支持逐次检查独立会合前提；整部功法待证",
+      "track_id": "T062",
+      "test_ref": "test_workbench_06.py::test_transfer_premises"
+    },
+    {
+      "id": "T063",
+      "name": "连续时间逐日推演",
+      "school": "engine",
+      "status": "implemented",
+      "module": "scan.scan",
+      "source": "本引擎核心功能",
+      "track_id": "T063",
+      "test_ref": "test_workbench_06.py::test_registered_path_receipt"
+    },
+    {
+      "id": "T064",
+      "name": "时序差分（缘起、转折、归结）",
+      "school": "engine",
+      "status": "implemented",
+      "module": "temporal.compare",
+      "source": "本引擎核心功能",
+      "track_id": "T064",
+      "test_ref": "test_workbench_regression.py::test_temporal_turn_keeps_prior_state"
+    },
+    {
+      "id": "T065",
+      "name": "象义模板生成（无大模型）",
+      "school": "engine",
+      "status": "implemented",
+      "module": "interpret.render_signal",
+      "source": "本引擎核心功能",
+      "track_id": "T065",
+      "test_ref": "test_chart_golden.py::test_brightness"
+    },
+    {
+      "id": "T066",
+      "name": "流派冲突登记（四化三变体）",
+      "school": "engine",
+      "status": "implemented",
+      "module": "constants.SIHUA_VARIANTS",
+      "source": "流派差异不暗混",
+      "track_id": "T066",
+      "test_ref": "test_workbench_06.py::test_registered_path_receipt"
+    },
+    {
+      "id": "T067",
+      "name": "中州派命主/身主异说",
+      "school": "zhongzhou",
+      "status": "implemented",
+      "module": "chart.build_chart",
+      "source": "中州派命主按生年年支查表（两独立源一致）；天伤天使阴男阳女互换",
+      "track_id": "T067",
+      "test_ref": "test_workbench_06.py::test_registered_path_receipt"
+    },
+    {
+      "id": "T068",
+      "name": "闰月修正（前后半月）",
+      "school": "通用",
+      "status": "implemented",
+      "module": "calendar.BirthData",
+      "source": "通行两派，本引擎取精细派",
+      "track_id": "T068",
+      "test_ref": "test_workbench_06.py::test_registered_path_receipt"
+    },
+    {
+      "id": "T069",
+      "name": "真太阳时校正",
+      "school": "通用",
+      "status": "implemented",
+      "module": "calendar.true_solar_time",
+      "source": "经度时差+均时差",
+      "track_id": "T069",
+      "test_ref": "test_workbench_06.py::test_registered_path_receipt"
+    },
+    {
+      "id": "T070",
+      "name": "子时换日（23点/0点可配）",
+      "school": "通用",
+      "status": "implemented",
+      "module": "calendar.BirthData",
+      "source": "通行两派",
+      "track_id": "T070",
+      "test_ref": "test_workbench_06.py::test_registered_path_receipt"
+    },
+    {
+      "id": "T071",
+      "name": "本地 JSON API（chart/fly/patterns/scan/graph）",
+      "school": "engine",
+      "status": "implemented",
+      "module": "api.dispatch",
+      "source": "stdlib http.server",
+      "track_id": "T071",
+      "test_ref": "test_workbench_06.py::test_registered_path_receipt"
+    },
+    {
+      "id": "T072",
+      "name": "飞化有向图导出（可视化数据接口）",
+      "school": "engine",
+      "status": "implemented",
+      "module": "feixing.FlyingGraph.export_graph",
+      "source": "48 边+节点+自化标记",
+      "track_id": "T072",
+      "test_ref": "test_api.py::test_fly_and_graph"
+    },
+    {
+      "id": "T073",
+      "name": "杂曜补遗（天伤/天使/年解/天巫）",
+      "school": "通用",
+      "status": "implemented",
+      "module": "chart.build_chart",
+      "source": "宫职定位+年支/生月诀",
+      "track_id": "T073",
+      "test_ref": "test_workbench_06.py::test_registered_path_receipt"
+    },
+    {
+      "id": "T074",
+      "name": "大限流曜（禄羊陀马魁钺昌曲+博士十二神）",
+      "school": "通用",
+      "status": "implemented",
+      "module": "pipeline.Pipeline._decadal_stars",
+      "source": "博士十二神起法",
+      "track_id": "T074",
+      "test_ref": "test_layers.py::test_layer_stars_present"
+    },
+    {
+      "id": "T075",
+      "name": "小限×大限互涉",
+      "school": "engine",
+      "status": "implemented",
+      "module": "pipeline.Pipeline._minor_limit",
+      "source": "小限宫/大限宫职/关系",
+      "track_id": "T075",
+      "test_ref": "test_layers.py::test_minor_limit_mutagen"
+    },
+    {
+      "id": "T076",
+      "name": "统一规则执行引擎（条件/破格/证明路径/测试映射）",
+      "school": "engine",
+      "status": "implemented",
+      "module": "rule_engine.RuleEngine",
+      "source": "任务书第六阶段",
+      "track_id": "T076",
+      "test_ref": "test_xiang.py::test_rule_engine"
+    },
+    {
+      "id": "T077",
+      "name": "80年快速预计算（农历月表+日干支算术+O(1)日索引）",
+      "school": "engine",
+      "status": "implemented",
+      "module": "fastscan.FastScan",
+      "source": "实测 0.22s/80年",
+      "track_id": "T077",
+      "test_ref": "test_workbench_06.py::test_registered_path_receipt"
+    },
+    {
+      "id": "T078",
+      "name": "本地 Web 工作台（命盘/飞化/时间轴/证据/规则）",
+      "school": "engine",
+      "status": "implemented",
+      "module": "api.dispatch",
+      "source": "web/index.html 离线单页",
+      "track_id": "T078",
+      "test_ref": "test_workbench_06.py::test_registered_path_receipt"
+    },
+    {
+      "id": "T079",
+      "name": "388 盘差分测试（闰月/年界/早晚子时/十干十二时覆盖）",
+      "school": "engine",
+      "status": "implemented",
+      "module": "tools/xcheck.py",
+      "source": "与 iztro 逐字段 0 不一致",
+      "track_id": "T079",
+      "test_ref": "test_workbench_06.py::test_registered_path_receipt"
+    },
+    {
+      "id": "T080",
+      "name": "流月三种定位",
+      "school": "通用",
+      "status": "implemented",
+      "module": "pipeline.Pipeline.layer_facts",
+      "source": "流月三法：斗君/流年支正月/梁氏寅方定正月（hot_117577）",
+      "track_id": "T080",
+      "test_ref": "test_workbench_06.py::test_registered_path_receipt"
+    },
+    {
+      "id": "T081",
+      "name": "流月/流日/流时流曜 + 小限四化",
+      "school": "通用",
+      "status": "implemented",
+      "module": "pipeline.Pipeline._short_stars",
+      "source": "各层干起禄羊陀马魁钺昌曲；小限宫干四化",
+      "track_id": "T081",
+      "test_ref": "test_layers.py::test_layer_stars_present"
+    },
+    {
+      "id": "T082",
+      "name": "每日规则 D01 引动生年四化",
+      "school": "engine",
+      "status": "implemented",
+      "module": "daily.Static.evaluate",
+      "source": "daily.py D01；强度按 04 §1 分级，附证明路径",
+      "track_id": "D01",
+      "test_ref": "test_fullscan.py::test_rules_have_proof_and_conditions"
+    },
+    {
+      "id": "T083",
+      "name": "每日规则 D02 同位忌",
+      "school": "engine",
+      "status": "implemented",
+      "module": "daily.Static.evaluate",
+      "source": "daily.py D02；强度按 04 §1 分级，附证明路径",
+      "track_id": "D02",
+      "test_ref": "test_reference_rules.py::test_reference_d02_same_position_ji"
+    },
+    {
+      "id": "T084",
+      "name": "每日规则 D03 多层同星共振",
+      "school": "engine",
+      "status": "implemented",
+      "module": "daily.Static.evaluate",
+      "source": "daily.py D03；强度按 04 §1 分级，附证明路径",
+      "track_id": "D03",
+      "test_ref": "test_fullscan.py::test_rules_have_proof_and_conditions"
+    },
+    {
+      "id": "T085",
+      "name": "每日规则 D04 忌入交会忌宫",
+      "school": "engine",
+      "status": "implemented",
+      "module": "daily.Static.evaluate",
+      "source": "daily.py D04；强度按 04 §1 分级，附证明路径",
+      "track_id": "D04",
+      "test_ref": "test_fullscan.py::test_rules_have_proof_and_conditions"
+    },
+    {
+      "id": "T086",
+      "name": "每日规则 D05 忌冲生年忌坐宫",
+      "school": "engine",
+      "status": "implemented",
+      "module": "daily.Static.evaluate",
+      "source": "daily.py D05；强度按 04 §1 分级，附证明路径",
+      "track_id": "D05",
+      "test_ref": "test_reference_rules.py::test_reference_level_l4_chong_birth_ji"
+    },
+    {
+      "id": "T087",
+      "name": "每日规则 D06 飞化位应期",
+      "school": "engine",
+      "status": "implemented",
+      "module": "daily.Static.evaluate",
+      "source": "daily.py D06；强度按 04 §1 分级，附证明路径",
+      "track_id": "D06",
+      "test_ref": "test_reference_rules.py::test_reference_d06_yingqi_position"
+    },
+    {
+      "id": "T088",
+      "name": "每日规则 D07 流羊陀会流日忌",
+      "school": "engine",
+      "status": "implemented",
+      "module": "daily.Static.evaluate",
+      "source": "daily.py D07；强度按 04 §1 分级，附证明路径",
+      "track_id": "D07",
+      "test_ref": "test_fullscan.py::test_rules_have_proof_and_conditions"
+    },
+    {
+      "id": "T089",
+      "name": "每日规则 D08 交易象逢自化象(日层)",
+      "school": "engine",
+      "status": "implemented",
+      "module": "daily.Static.evaluate",
+      "source": "daily.py D08；强度按 04 §1 分级，附证明路径",
+      "track_id": "D08",
+      "test_ref": "test_fullscan.py::test_rules_have_proof_and_conditions"
+    },
+    {
+      "id": "T090",
+      "name": "每日规则 D09 交易象逢伏象(日层)",
+      "school": "engine",
+      "status": "implemented",
+      "module": "daily.Static.evaluate",
+      "source": "daily.py D09；强度按 04 §1 分级，附证明路径",
+      "track_id": "D09",
+      "test_ref": "test_fullscan.py::test_rules_have_proof_and_conditions"
+    },
+    {
+      "id": "T091",
+      "name": "每日规则 D10 各层忌冲本命命宫",
+      "school": "engine",
+      "status": "implemented",
+      "module": "daily.Static.evaluate",
+      "source": "daily.py D10；强度按 04 §1 分级，附证明路径",
+      "track_id": "D10",
+      "test_ref": "test_fullscan.py::test_rules_have_proof_and_conditions"
+    },
+    {
+      "id": "T092",
+      "name": "每日规则 D11 大限同名宫冲本命(常驻)",
+      "school": "engine",
+      "status": "implemented",
+      "module": "daily.Static.evaluate",
+      "source": "daily.py D11；强度按 04 §1 分级，附证明路径",
+      "track_id": "D11",
+      "test_ref": "test_fullscan.py::test_rules_have_proof_and_conditions"
+    },
+    {
+      "id": "T093",
+      "name": "每日规则 D12 应期漏斗·月日同指",
+      "school": "engine",
+      "status": "implemented",
+      "module": "daily.Static.evaluate",
+      "source": "daily.py D12；强度按 04 §1 分级，附证明路径",
+      "track_id": "D12",
+      "test_ref": "test_fullscan.py::test_diff_fastscan_echo_equals_fullscan_formed"
+    },
+    {
+      "id": "T094",
+      "name": "每日规则 D13 日命冲核心宫",
+      "school": "engine",
+      "status": "implemented",
+      "module": "daily.Static.evaluate",
+      "source": "daily.py D13；强度按 04 §1 分级，附证明路径",
+      "track_id": "D13",
+      "test_ref": "test_fullscan.py::test_rules_have_proof_and_conditions"
+    },
+    {
+      "id": "T095",
+      "name": "全量时间域推演（80年逐日+流式逐时辰）",
+      "school": "engine",
+      "status": "implemented",
+      "module": "horizon.Horizon.compute",
+      "source": "每日执行全部规则+事件链+可回溯查询",
+      "track_id": "T095",
+      "test_ref": "test_workbench_06.py::test_registered_path_receipt"
+    },
+    {
+      "id": "T096",
+      "name": "全时间域反查（规则/星/宫位）与前后关联",
+      "school": "engine",
+      "status": "implemented",
+      "module": "horizon.Horizon.search",
+      "source": "SQLite 位掩码索引；同一 D06 边的期间继承和重现",
+      "track_id": "T096",
+      "test_ref": "test_workbench_06.py::test_registered_path_receipt"
+    },
+    {
+      "id": "T097",
+      "name": "王亭之三盘重排（以身宫/福德宫为命宫从头安星）",
+      "school": "zhongzhou",
+      "status": "implemented",
+      "module": "chart.rebase_chart",
+      "source": "五行局按新命宫纳音重算→紫微重定位→主星重安",
+      "track_id": "T097",
+      "test_ref": "test_workbench_06.py::test_registered_path_receipt"
+    },
+    {
+      "id": "T098",
+      "name": "四化表自定义覆盖（登记未定之争，如中州庚科）",
+      "school": "engine",
+      "status": "implemented",
+      "module": "constants.sihua_table",
+      "source": "两源冲突并列，缓存键隔离",
+      "track_id": "T098",
+      "test_ref": "test_workbench_06.py::test_registered_path_receipt"
+    },
+    {
+      "id": "T099",
+      "name": "高阶组合推理（类型化证据与依赖）",
+      "school": "engine",
+      "status": "implemented",
+      "module": "compose.evaluate",
+      "source": "第四轮新增",
+      "track_id": "T099",
+      "test_ref": "test_workbench_regression.py::test_compositions_require_structured_premises"
+    },
+    {
+      "id": "T100",
+      "name": "十段式纯算法叙述",
+      "school": "engine",
+      "status": "implemented",
+      "module": "narrative.build",
+      "source": "第四轮新增",
+      "track_id": "T100",
+      "test_ref": "test_narrative.py::test_narrative_ten_sections"
+    },
+    {
+      "id": "T101",
+      "name": "全书/中州星曜结构格局（独立流派层）",
+      "school": "engine",
+      "status": "implemented",
+      "module": "patterns_quanshu.evaluate",
+      "source": "第四轮新增",
+      "track_id": "T101",
+      "test_ref": "test_workbench_06.py::test_registered_path_receipt"
+    },
+    {
+      "id": "T102",
+      "name": "每日规则 D14 流日忌追链",
+      "school": "engine",
+      "status": "implemented",
+      "module": "daily.Static.evaluate",
+      "source": "第四轮集成追化/交会到批量推演",
+      "track_id": "D14",
+      "test_ref": "test_fullscan.py::test_rules_have_proof_and_conditions"
+    },
+    {
+      "id": "T103",
+      "name": "每日规则 D15 禄忌交会",
+      "school": "engine",
+      "status": "implemented",
+      "module": "daily.Static.evaluate",
+      "source": "第四轮集成追化/交会到批量推演",
+      "track_id": "D15",
+      "test_ref": "test_fullscan.py::test_rules_have_proof_and_conditions"
+    },
+    {
+      "id": "T104",
+      "name": "每日规则 D16 流日禄转忌",
+      "school": "engine",
+      "status": "implemented",
+      "module": "daily.Static.evaluate",
+      "source": "第五轮集成进统一执行链",
+      "track_id": "D16",
+      "test_ref": "test_fullscan.py::test_rules_have_proof_and_conditions"
+    },
+    {
+      "id": "T105",
+      "name": "每日规则 D17 流日追禄（同星口径可配置）",
+      "school": "engine",
+      "status": "implemented",
+      "module": "daily.Static.evaluate",
+      "source": "第五轮集成进统一执行链",
+      "track_id": "D17",
+      "test_ref": "test_fullscan.py::test_rules_have_proof_and_conditions"
+    },
+    {
+      "id": "T106",
+      "name": "每日规则 D18 向心自化（流日落宫）",
+      "school": "engine",
+      "status": "implemented",
+      "module": "daily.Static.evaluate",
+      "source": "第五轮集成进统一执行链",
+      "track_id": "D18",
+      "test_ref": "test_fullscan.py::test_rules_have_proof_and_conditions"
+    },
+    {
+      "id": "T107",
+      "name": "每日规则 D19 同宫双象结构（流日层）",
+      "school": "engine",
+      "status": "implemented",
+      "module": "daily.Static.evaluate",
+      "source": "第五轮集成进统一执行链",
+      "track_id": "D19",
+      "test_ref": "test_fullscan.py::test_rules_have_proof_and_conditions"
+    },
+    {
+      "id": "T108",
+      "name": "主题透镜：选题立太极、中太极与体用宫归类",
+      "school": "engine",
+      "status": "implemented",
+      "module": "topics.resolve_topic",
+      "source": "qintian 02-taiji；verified-supplements §四；梁 hot_195757",
+      "track_id": "TOPIC",
+      "test_ref": "test_topic_lens.py::test_resolve_wealth_taiji_and_body_use"
+    },
+    {
+      "id": "T109",
+      "name": "主题约束多路径推理：独立来源/去重/对宫/反向聚合/续转终止",
+      "school": "liang",
+      "status": "implemented",
+      "module": "topic_reason.TopicReasoner",
+      "source": "梁若瑜 hot_195757（十二字訣/串连四型/忌出/停止条件）",
+      "track_id": "TOPIC_PATH",
+      "test_ref": "test_topic_reason.py::test_relevant_hops_dedup_and_in_domain"
+    },
+    {
+      "id": "T110",
+      "name": "符号核：类型化证据超边、兼容组合、反证与正反证明",
+      "school": "engine",
+      "status": "implemented",
+      "module": "kernel.KernelBuilder",
+      "source": "梁 hot_195757；qintian 09-dual-symbol；流派隔离 config.permits",
+      "track_id": "KERNEL",
+      "test_ref": "test_kernel.py::test_positive_proofs_carry_premises_paths_sources"
+    },
+    {
+      "id": "T111",
+      "name": "时序家族分类与主题定向时间线（前向/后向）",
+      "school": "engine",
+      "status": "implemented",
+      "module": "temporal/horizon.topic_timeline",
+      "source": "既有 D06/D12 教材；本任务家族分类（不新增未证因果）",
+      "track_id": "TOPIC_TIME",
+      "test_ref": "test_topic_temporal.py::test_topic_timeline_forward_and_backward"
+    },
+    {
+      "id": "T112",
+      "name": "主题引擎：本命不变量缓存与时序事实增量激活",
+      "school": "engine",
+      "status": "implemented",
+      "module": "topic_engine.TopicEngine",
+      "source": "本命透镜/多路径/符号核按主题缓存；当期信号只做主题域激活匹配，不重算本命图",
+      "track_id": "TOPIC_ENGINE",
+      "test_ref": "test_workbench_09.py::test_topic_record_activation_and_persistent_conditions"
+    },
+    {
+      "id": "T113",
+      "name": "主题区间查询：分页、时辰锚点与精确区间约束",
+      "school": "engine",
+      "status": "implemented",
+      "module": "horizon.Horizon.topic_query",
+      "source": "SQLite 位掩码索引；offset/limit 分页；索引命中标注为主题激活，不等同完整时序推断",
+      "track_id": "TOPIC_QUERY",
+      "test_ref": "test_workbench_09.py::test_topic_query_pagination_and_range_constraints"
+    },
+    {
+      "id": "T114",
+      "name": "主题能力接入 API / CLI / Web 入口",
+      "school": "engine",
+      "status": "implemented",
+      "module": "api.Workbench.handle / cli / web/app.js",
+      "source": "/workbench/topics、/workbench/topic、/workbench/topic_query；CLI topics/topic；Web 主题面板",
+      "track_id": "TOPIC_ENTRY",
+      "test_ref": "test_workbench_09.py::test_workbench_api_topic_routes"
+    }
+  ]
+}

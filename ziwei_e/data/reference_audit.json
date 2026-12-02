@@ -1,0 +1,1367 @@
+{
+  "book": {
+    "note": "梁氏公开教材按 576 项宫干四化（含自化）加 48 项生年四化，共 624 项。每项附公开专条或示例；有条件的示例依其前件查阅。印本逐页校对待补。",
+    "sources": [
+      {
+        "title": "独门心法第四节 · 四化象义组合数",
+        "url": "https://www.transtar-csft-liang.url.tw/hot_117787.html"
+      },
+      {
+        "title": "梁氏网站的原书介绍",
+        "url": "https://www.transtar-csft-liang.url.tw/product_cg215560.html"
+      },
+      {
+        "title": "增注版目录和书目",
+        "url": "https://www.ncc.com.tw/books/goods.php?id=2764&to_cn=1"
+      }
+    ],
+    "title": "十二宫六七二象"
+  },
+  "calendars": [
+    {
+      "dates": [
+        {
+          "date": "2017-01-28",
+          "day_soul": "寅",
+          "month_role": "田宅",
+          "month_soul": "丑"
+        },
+        {
+          "date": "2018-02-16",
+          "day_soul": "卯",
+          "month_role": "官禄",
+          "month_soul": "寅"
+        },
+        {
+          "date": "2019-02-05",
+          "day_soul": "辰",
+          "month_role": "仆役",
+          "month_soul": "卯"
+        }
+      ],
+      "gender": "女",
+      "id": "LIANG-P182",
+      "sample": "2000-06-15 16:00",
+      "title": "梁氏正月与流日合成复算",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_239585.html"
+    },
+    {
+      "dates": [
+        {
+          "date": "2025-07-24",
+          "day_soul": "申",
+          "effective_month": 6,
+          "is_leap": false,
+          "lunar_day": 30,
+          "lunar_month": 6,
+          "month_soul": "寅"
+        },
+        {
+          "date": "2025-07-25",
+          "day_soul": "卯",
+          "effective_month": 6,
+          "is_leap": true,
+          "lunar_day": 1,
+          "lunar_month": 6,
+          "month_soul": "寅"
+        },
+        {
+          "date": "2025-08-08",
+          "day_soul": "巳",
+          "effective_month": 6,
+          "is_leap": true,
+          "lunar_day": 15,
+          "lunar_month": 6,
+          "month_soul": "寅"
+        },
+        {
+          "date": "2025-08-09",
+          "day_soul": "未",
+          "effective_month": 7,
+          "is_leap": true,
+          "lunar_day": 16,
+          "lunar_month": 6,
+          "month_soul": "卯"
+        },
+        {
+          "date": "2025-08-22",
+          "day_soul": "申",
+          "effective_month": 7,
+          "is_leap": true,
+          "lunar_day": 29,
+          "lunar_month": 6,
+          "month_soul": "卯"
+        },
+        {
+          "date": "2025-08-23",
+          "day_soul": "辰",
+          "effective_month": 7,
+          "is_leap": false,
+          "lunar_day": 1,
+          "lunar_month": 7,
+          "month_soul": "卯"
+        }
+      ],
+      "gender": "女",
+      "id": "HKO-2025-LEAP",
+      "note": "农历字段对照香港天文台。有效月和命宫是工作台既有的十五／十六日约定及梁氏月日公式输出。",
+      "sample": "2000-06-15 16:00",
+      "title": "2025 闰六月历表校验",
+      "url": "https://www.hko.gov.hk/en/gts/time/calendar/pdf/files/2025e.pdf"
+    }
+  ],
+  "cases": [
+    {
+      "note": "目前没有同时满足盘参数可复算、月日有独立事件记录、方法明确，并能说明负例覆盖的公开样本。",
+      "status": "待补",
+      "title": "独立、可按月日评分的飞星命例"
+    },
+    {
+      "note": "提到某日某时，原文未给可复算的起盘参数和事件日期。",
+      "status": "不可评分",
+      "title": "文集 P21 · 月日故事",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_158942-cn.html"
+    },
+    {
+      "note": "帖子日期用于定位原文；当事人回顾没有独立的日级核验记录。",
+      "status": "不可评分",
+      "title": "文集 P114 · 回顾与问答",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_224855.html"
+    },
+    {
+      "note": "原文有年月和起盘资料。事件源自转述，且梁若瑜未确认例证的推演路径与结果。",
+      "status": "不可评分",
+      "title": "文集 P134 · 具年月的转述",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_244005.html"
+    },
+    {
+      "note": "用合成盘复算三个连续流年的正月宫职，以及初一、初二顺进。原段落没有日期事件标签。",
+      "status": "结构可复算",
+      "title": "文集 P182 · 流月、流日教学例",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_239585.html"
+    },
+    {
+      "note": "原版案例库保留；用于排盘字段或竞赛标签对照，同源复用不增加独立样本量。",
+      "status": "竞赛对照",
+      "title": "fate-bench／MingLi-Bench",
+      "url": "https://github.com/shunshi-ai/fate-bench"
+    }
+  ],
+  "headings": {
+    "birth::仆役:忌": "132706",
+    "birth::仆役:权": "132700",
+    "birth::仆役:禄": "132292",
+    "birth::仆役:科": "132712",
+    "birth::兄弟:忌": "132706",
+    "birth::兄弟:权": "132700",
+    "birth::兄弟:禄": "132292",
+    "birth::兄弟:科": "132712",
+    "birth::命宫:忌": "132706",
+    "birth::命宫:权": "132700",
+    "birth::命宫:禄": "251925",
+    "birth::命宫:科": "132712",
+    "birth::夫妻:忌": "132706",
+    "birth::夫妻:权": "132700",
+    "birth::夫妻:禄": "132292",
+    "birth::夫妻:科": "132712",
+    "birth::子女:忌": "132706",
+    "birth::子女:权": "132700",
+    "birth::子女:禄": "132292",
+    "birth::子女:科": "132712",
+    "birth::官禄:忌": "132706",
+    "birth::官禄:权": "132700",
+    "birth::官禄:禄": "132292",
+    "birth::官禄:科": "132712",
+    "birth::父母:忌": "132706",
+    "birth::父母:权": "132700",
+    "birth::父母:禄": "132292",
+    "birth::父母:科": "132712",
+    "birth::田宅:忌": "132706",
+    "birth::田宅:权": "132700",
+    "birth::田宅:禄": "132292",
+    "birth::田宅:科": "132712",
+    "birth::疾厄:忌": "132706",
+    "birth::疾厄:权": "132700",
+    "birth::疾厄:禄": "132292",
+    "birth::疾厄:科": "132712",
+    "birth::福德:忌": "132706",
+    "birth::福德:权": "132700",
+    "birth::福德:禄": "132292",
+    "birth::福德:科": "132712",
+    "birth::财帛:忌": "132706",
+    "birth::财帛:权": "132700",
+    "birth::财帛:禄": "132292",
+    "birth::财帛:科": "132712",
+    "birth::迁移:忌": "132706",
+    "birth::迁移:权": "132700",
+    "birth::迁移:禄": "132292",
+    "birth::迁移:科": "132712",
+    "flight:仆役:兄弟:忌": "167867",
+    "flight:仆役:兄弟:权": "120965",
+    "flight:仆役:兄弟:禄": "167273",
+    "flight:仆役:兄弟:科": "120990",
+    "flight:仆役:命宫:忌": "167867",
+    "flight:仆役:命宫:权": "120965",
+    "flight:仆役:命宫:禄": "167273",
+    "flight:仆役:命宫:科": "120990",
+    "flight:仆役:夫妻:忌": "167867",
+    "flight:仆役:夫妻:权": "120965",
+    "flight:仆役:夫妻:禄": "167273",
+    "flight:仆役:夫妻:科": "120990",
+    "flight:仆役:子女:忌": "167867",
+    "flight:仆役:子女:权": "120965",
+    "flight:仆役:子女:禄": "167273",
+    "flight:仆役:子女:科": "120990",
+    "flight:仆役:官禄:忌": "167867",
+    "flight:仆役:官禄:权": "120965",
+    "flight:仆役:官禄:禄": "167273",
+    "flight:仆役:官禄:科": "120990",
+    "flight:仆役:父母:忌": "167867",
+    "flight:仆役:父母:权": "120965",
+    "flight:仆役:父母:禄": "167273",
+    "flight:仆役:父母:科": "120990",
+    "flight:仆役:田宅:忌": "167867",
+    "flight:仆役:田宅:权": "120965",
+    "flight:仆役:田宅:禄": "167273",
+    "flight:仆役:田宅:科": "120990",
+    "flight:仆役:疾厄:忌": "167867",
+    "flight:仆役:疾厄:权": "120965",
+    "flight:仆役:疾厄:禄": "167273",
+    "flight:仆役:疾厄:科": "120990",
+    "flight:仆役:福德:忌": "167867",
+    "flight:仆役:福德:权": "120965",
+    "flight:仆役:福德:禄": "167273",
+    "flight:仆役:福德:科": "120990",
+    "flight:仆役:财帛:忌": "167867",
+    "flight:仆役:财帛:权": "120965",
+    "flight:仆役:财帛:禄": "167273",
+    "flight:仆役:财帛:科": "120990",
+    "flight:仆役:迁移:忌": "167867",
+    "flight:仆役:迁移:权": "120965",
+    "flight:仆役:迁移:禄": "167273",
+    "flight:仆役:迁移:科": "120990",
+    "flight:兄弟:仆役:忌": "164476",
+    "flight:兄弟:仆役:权": "126516",
+    "flight:兄弟:仆役:禄": "164315",
+    "flight:兄弟:仆役:科": "126538",
+    "flight:兄弟:命宫:忌": "164476",
+    "flight:兄弟:命宫:权": "126516",
+    "flight:兄弟:命宫:禄": "164315",
+    "flight:兄弟:命宫:科": "126538",
+    "flight:兄弟:夫妻:忌": "164476",
+    "flight:兄弟:夫妻:权": "126516",
+    "flight:兄弟:夫妻:禄": "164315",
+    "flight:兄弟:夫妻:科": "126538",
+    "flight:兄弟:子女:忌": "164476",
+    "flight:兄弟:子女:权": "126516",
+    "flight:兄弟:子女:禄": "164315",
+    "flight:兄弟:子女:科": "126538",
+    "flight:兄弟:官禄:忌": "164476",
+    "flight:兄弟:官禄:权": "126516",
+    "flight:兄弟:官禄:禄": "164315",
+    "flight:兄弟:官禄:科": "126538",
+    "flight:兄弟:父母:忌": "164476",
+    "flight:兄弟:父母:权": "126516",
+    "flight:兄弟:父母:禄": "164315",
+    "flight:兄弟:父母:科": "126538",
+    "flight:兄弟:田宅:忌": "164476",
+    "flight:兄弟:田宅:权": "126516",
+    "flight:兄弟:田宅:禄": "164315",
+    "flight:兄弟:田宅:科": "126538",
+    "flight:兄弟:疾厄:忌": "164476",
+    "flight:兄弟:疾厄:权": "126516",
+    "flight:兄弟:疾厄:禄": "164315",
+    "flight:兄弟:疾厄:科": "126538",
+    "flight:兄弟:福德:忌": "164476",
+    "flight:兄弟:福德:权": "126516",
+    "flight:兄弟:福德:禄": "164315",
+    "flight:兄弟:福德:科": "126538",
+    "flight:兄弟:财帛:忌": "164476",
+    "flight:兄弟:财帛:权": "126516",
+    "flight:兄弟:财帛:禄": "164315",
+    "flight:兄弟:财帛:科": "126538",
+    "flight:兄弟:迁移:忌": "164476",
+    "flight:兄弟:迁移:权": "126516",
+    "flight:兄弟:迁移:禄": "164315",
+    "flight:兄弟:迁移:科": "126538",
+    "flight:命宫:仆役:忌": "133695",
+    "flight:命宫:仆役:权": "124436",
+    "flight:命宫:仆役:禄": "132986",
+    "flight:命宫:仆役:科": "118540",
+    "flight:命宫:兄弟:忌": "133695",
+    "flight:命宫:兄弟:权": "124436",
+    "flight:命宫:兄弟:禄": "132986",
+    "flight:命宫:兄弟:科": "118540",
+    "flight:命宫:夫妻:忌": "133695",
+    "flight:命宫:夫妻:权": "124436",
+    "flight:命宫:夫妻:禄": "132986",
+    "flight:命宫:夫妻:科": "118540",
+    "flight:命宫:子女:忌": "133695",
+    "flight:命宫:子女:权": "124436",
+    "flight:命宫:子女:禄": "132986",
+    "flight:命宫:子女:科": "118540",
+    "flight:命宫:官禄:忌": "133695",
+    "flight:命宫:官禄:权": "124436",
+    "flight:命宫:官禄:禄": "132986",
+    "flight:命宫:官禄:科": "118540",
+    "flight:命宫:父母:忌": "133695",
+    "flight:命宫:父母:权": "124436",
+    "flight:命宫:父母:禄": "132986",
+    "flight:命宫:父母:科": "118540",
+    "flight:命宫:田宅:忌": "133695",
+    "flight:命宫:田宅:权": "124436",
+    "flight:命宫:田宅:禄": "132986",
+    "flight:命宫:田宅:科": "118540",
+    "flight:命宫:疾厄:忌": "133695",
+    "flight:命宫:疾厄:权": "124436",
+    "flight:命宫:疾厄:禄": "132986",
+    "flight:命宫:疾厄:科": "118540",
+    "flight:命宫:福德:忌": "133695",
+    "flight:命宫:福德:权": "124436",
+    "flight:命宫:福德:禄": "132986",
+    "flight:命宫:福德:科": "118540",
+    "flight:命宫:财帛:忌": "133695",
+    "flight:命宫:财帛:权": "124436",
+    "flight:命宫:财帛:禄": "132986",
+    "flight:命宫:财帛:科": "118540",
+    "flight:命宫:迁移:忌": "133695",
+    "flight:命宫:迁移:权": "124436",
+    "flight:命宫:迁移:禄": "132986",
+    "flight:命宫:迁移:科": "118540",
+    "flight:夫妻:仆役:忌": "166224",
+    "flight:夫妻:仆役:权": "119856",
+    "flight:夫妻:仆役:禄": "165521",
+    "flight:夫妻:仆役:科": "120162",
+    "flight:夫妻:兄弟:忌": "166224",
+    "flight:夫妻:兄弟:权": "119856",
+    "flight:夫妻:兄弟:禄": "165521",
+    "flight:夫妻:兄弟:科": "120162",
+    "flight:夫妻:命宫:忌": "166224",
+    "flight:夫妻:命宫:权": "119856",
+    "flight:夫妻:命宫:禄": "165521",
+    "flight:夫妻:命宫:科": "120162",
+    "flight:夫妻:子女:忌": "166224",
+    "flight:夫妻:子女:权": "119856",
+    "flight:夫妻:子女:禄": "165521",
+    "flight:夫妻:子女:科": "120162",
+    "flight:夫妻:官禄:忌": "166224",
+    "flight:夫妻:官禄:权": "119856",
+    "flight:夫妻:官禄:禄": "165521",
+    "flight:夫妻:官禄:科": "120162",
+    "flight:夫妻:父母:忌": "166224",
+    "flight:夫妻:父母:权": "119856",
+    "flight:夫妻:父母:禄": "165521",
+    "flight:夫妻:父母:科": "120162",
+    "flight:夫妻:田宅:忌": "166224",
+    "flight:夫妻:田宅:权": "119856",
+    "flight:夫妻:田宅:禄": "165521",
+    "flight:夫妻:田宅:科": "120162",
+    "flight:夫妻:疾厄:忌": "166224",
+    "flight:夫妻:疾厄:权": "119856",
+    "flight:夫妻:疾厄:禄": "165521",
+    "flight:夫妻:疾厄:科": "120162",
+    "flight:夫妻:福德:忌": "166224",
+    "flight:夫妻:福德:权": "119856",
+    "flight:夫妻:福德:禄": "165521",
+    "flight:夫妻:福德:科": "120162",
+    "flight:夫妻:财帛:忌": "166224",
+    "flight:夫妻:财帛:权": "119856",
+    "flight:夫妻:财帛:禄": "165521",
+    "flight:夫妻:财帛:科": "120162",
+    "flight:夫妻:迁移:忌": "166224",
+    "flight:夫妻:迁移:权": "119856",
+    "flight:夫妻:迁移:禄": "165521",
+    "flight:夫妻:迁移:科": "120162",
+    "flight:子女:仆役:忌": "173335",
+    "flight:子女:仆役:权": "171780",
+    "flight:子女:仆役:禄": "170707",
+    "flight:子女:仆役:科": "172544",
+    "flight:子女:兄弟:忌": "173335",
+    "flight:子女:兄弟:权": "171780",
+    "flight:子女:兄弟:禄": "170707",
+    "flight:子女:兄弟:科": "172544",
+    "flight:子女:命宫:忌": "173335",
+    "flight:子女:命宫:权": "171780",
+    "flight:子女:命宫:禄": "170707",
+    "flight:子女:命宫:科": "172544",
+    "flight:子女:夫妻:忌": "173335",
+    "flight:子女:夫妻:权": "171780",
+    "flight:子女:夫妻:禄": "170707",
+    "flight:子女:夫妻:科": "172544",
+    "flight:子女:官禄:忌": "173335",
+    "flight:子女:官禄:权": "171780",
+    "flight:子女:官禄:禄": "170707",
+    "flight:子女:官禄:科": "172544",
+    "flight:子女:父母:忌": "173335",
+    "flight:子女:父母:权": "171780",
+    "flight:子女:父母:禄": "170707",
+    "flight:子女:父母:科": "172544",
+    "flight:子女:田宅:忌": "173335",
+    "flight:子女:田宅:权": "171780",
+    "flight:子女:田宅:禄": "170707",
+    "flight:子女:田宅:科": "172544",
+    "flight:子女:疾厄:忌": "173335",
+    "flight:子女:疾厄:权": "171780",
+    "flight:子女:疾厄:禄": "170707",
+    "flight:子女:疾厄:科": "172544",
+    "flight:子女:福德:忌": "173335",
+    "flight:子女:福德:权": "171780",
+    "flight:子女:福德:禄": "170707",
+    "flight:子女:福德:科": "172544",
+    "flight:子女:财帛:忌": "173335",
+    "flight:子女:财帛:权": "171780",
+    "flight:子女:财帛:禄": "170707",
+    "flight:子女:财帛:科": "172544",
+    "flight:子女:迁移:忌": "173335",
+    "flight:子女:迁移:权": "171780",
+    "flight:子女:迁移:禄": "170707",
+    "flight:子女:迁移:科": "172544",
+    "flight:官禄:仆役:忌": "163604",
+    "flight:官禄:仆役:权": "125101",
+    "flight:官禄:仆役:禄": "162461",
+    "flight:官禄:仆役:科": "124300",
+    "flight:官禄:兄弟:忌": "163604",
+    "flight:官禄:兄弟:权": "125101",
+    "flight:官禄:兄弟:禄": "162461",
+    "flight:官禄:兄弟:科": "124300",
+    "flight:官禄:命宫:忌": "163604",
+    "flight:官禄:命宫:权": "125101",
+    "flight:官禄:命宫:禄": "162461",
+    "flight:官禄:命宫:科": "124300",
+    "flight:官禄:夫妻:忌": "163604",
+    "flight:官禄:夫妻:权": "125101",
+    "flight:官禄:夫妻:禄": "162461",
+    "flight:官禄:夫妻:科": "124300",
+    "flight:官禄:子女:忌": "163604",
+    "flight:官禄:子女:权": "125101",
+    "flight:官禄:子女:禄": "162461",
+    "flight:官禄:子女:科": "124300",
+    "flight:官禄:父母:忌": "163604",
+    "flight:官禄:父母:权": "125101",
+    "flight:官禄:父母:禄": "162461",
+    "flight:官禄:父母:科": "124300",
+    "flight:官禄:田宅:忌": "163604",
+    "flight:官禄:田宅:权": "125101",
+    "flight:官禄:田宅:禄": "162461",
+    "flight:官禄:田宅:科": "124300",
+    "flight:官禄:疾厄:忌": "163604",
+    "flight:官禄:疾厄:权": "125101",
+    "flight:官禄:疾厄:禄": "162461",
+    "flight:官禄:疾厄:科": "124300",
+    "flight:官禄:福德:忌": "163604",
+    "flight:官禄:福德:权": "125101",
+    "flight:官禄:福德:禄": "162461",
+    "flight:官禄:福德:科": "124300",
+    "flight:官禄:财帛:忌": "163604",
+    "flight:官禄:财帛:权": "125101",
+    "flight:官禄:财帛:禄": "162461",
+    "flight:官禄:财帛:科": "124300",
+    "flight:官禄:迁移:忌": "163604",
+    "flight:官禄:迁移:权": "125101",
+    "flight:官禄:迁移:禄": "162461",
+    "flight:官禄:迁移:科": "124300",
+    "flight:父母:仆役:忌": "168921",
+    "flight:父母:仆役:权": "170116",
+    "flight:父母:仆役:禄": "170112",
+    "flight:父母:仆役:科": "170156",
+    "flight:父母:兄弟:忌": "168921",
+    "flight:父母:兄弟:权": "170116",
+    "flight:父母:兄弟:禄": "170112",
+    "flight:父母:兄弟:科": "170156",
+    "flight:父母:命宫:忌": "168921",
+    "flight:父母:命宫:权": "170116",
+    "flight:父母:命宫:禄": "170112",
+    "flight:父母:命宫:科": "170156",
+    "flight:父母:夫妻:忌": "168921",
+    "flight:父母:夫妻:权": "170116",
+    "flight:父母:夫妻:禄": "170112",
+    "flight:父母:夫妻:科": "170156",
+    "flight:父母:子女:忌": "168921",
+    "flight:父母:子女:权": "170116",
+    "flight:父母:子女:禄": "170112",
+    "flight:父母:子女:科": "170156",
+    "flight:父母:官禄:忌": "168921",
+    "flight:父母:官禄:权": "170116",
+    "flight:父母:官禄:禄": "170112",
+    "flight:父母:官禄:科": "170156",
+    "flight:父母:田宅:忌": "168921",
+    "flight:父母:田宅:权": "170116",
+    "flight:父母:田宅:禄": "170112",
+    "flight:父母:田宅:科": "170156",
+    "flight:父母:疾厄:忌": "168921",
+    "flight:父母:疾厄:权": "170116",
+    "flight:父母:疾厄:禄": "170112",
+    "flight:父母:疾厄:科": "170156",
+    "flight:父母:福德:忌": "168921",
+    "flight:父母:福德:权": "170116",
+    "flight:父母:福德:禄": "170112",
+    "flight:父母:福德:科": "170156",
+    "flight:父母:财帛:忌": "168921",
+    "flight:父母:财帛:权": "170116",
+    "flight:父母:财帛:禄": "170112",
+    "flight:父母:财帛:科": "170156",
+    "flight:父母:迁移:忌": "168921",
+    "flight:父母:迁移:权": "170116",
+    "flight:父母:迁移:禄": "170112",
+    "flight:父母:迁移:科": "170156",
+    "flight:田宅:仆役:忌": "146091",
+    "flight:田宅:仆役:权": "118648",
+    "flight:田宅:仆役:禄": "149963",
+    "flight:田宅:仆役:科": "119122",
+    "flight:田宅:兄弟:忌": "146091",
+    "flight:田宅:兄弟:权": "118648",
+    "flight:田宅:兄弟:禄": "149963",
+    "flight:田宅:兄弟:科": "119122",
+    "flight:田宅:命宫:忌": "146091",
+    "flight:田宅:命宫:权": "118648",
+    "flight:田宅:命宫:禄": "149963",
+    "flight:田宅:命宫:科": "119122",
+    "flight:田宅:夫妻:忌": "146091",
+    "flight:田宅:夫妻:权": "118648",
+    "flight:田宅:夫妻:禄": "149963",
+    "flight:田宅:夫妻:科": "119122",
+    "flight:田宅:子女:忌": "146091",
+    "flight:田宅:子女:权": "118648",
+    "flight:田宅:子女:禄": "149963",
+    "flight:田宅:子女:科": "119122",
+    "flight:田宅:官禄:忌": "146091",
+    "flight:田宅:官禄:权": "118648",
+    "flight:田宅:官禄:禄": "149963",
+    "flight:田宅:官禄:科": "119122",
+    "flight:田宅:父母:忌": "146091",
+    "flight:田宅:父母:权": "118648",
+    "flight:田宅:父母:禄": "149963",
+    "flight:田宅:父母:科": "119122",
+    "flight:田宅:疾厄:忌": "146091",
+    "flight:田宅:疾厄:权": "118648",
+    "flight:田宅:疾厄:禄": "149963",
+    "flight:田宅:疾厄:科": "119122",
+    "flight:田宅:福德:忌": "146091",
+    "flight:田宅:福德:权": "118648",
+    "flight:田宅:福德:禄": "149963",
+    "flight:田宅:福德:科": "119122",
+    "flight:田宅:财帛:忌": "146091",
+    "flight:田宅:财帛:权": "118648",
+    "flight:田宅:财帛:禄": "149963",
+    "flight:田宅:财帛:科": "119122",
+    "flight:田宅:迁移:忌": "146091",
+    "flight:田宅:迁移:权": "118648",
+    "flight:田宅:迁移:禄": "149963",
+    "flight:田宅:迁移:科": "119122",
+    "flight:疾厄:仆役:忌": "139396",
+    "flight:疾厄:仆役:权": "139674",
+    "flight:疾厄:仆役:禄": "136264",
+    "flight:疾厄:仆役:科": "140738",
+    "flight:疾厄:兄弟:忌": "139396",
+    "flight:疾厄:兄弟:权": "139674",
+    "flight:疾厄:兄弟:禄": "136264",
+    "flight:疾厄:兄弟:科": "140738",
+    "flight:疾厄:命宫:忌": "139396",
+    "flight:疾厄:命宫:权": "139674",
+    "flight:疾厄:命宫:禄": "136264",
+    "flight:疾厄:命宫:科": "140738",
+    "flight:疾厄:夫妻:忌": "139396",
+    "flight:疾厄:夫妻:权": "139674",
+    "flight:疾厄:夫妻:禄": "136264",
+    "flight:疾厄:夫妻:科": "140738",
+    "flight:疾厄:子女:忌": "139396",
+    "flight:疾厄:子女:权": "139674",
+    "flight:疾厄:子女:禄": "136264",
+    "flight:疾厄:子女:科": "140738",
+    "flight:疾厄:官禄:忌": "139396",
+    "flight:疾厄:官禄:权": "139674",
+    "flight:疾厄:官禄:禄": "136264",
+    "flight:疾厄:官禄:科": "140738",
+    "flight:疾厄:父母:忌": "139396",
+    "flight:疾厄:父母:权": "139674",
+    "flight:疾厄:父母:禄": "136264",
+    "flight:疾厄:父母:科": "140738",
+    "flight:疾厄:田宅:忌": "139396",
+    "flight:疾厄:田宅:权": "139674",
+    "flight:疾厄:田宅:禄": "136264",
+    "flight:疾厄:田宅:科": "140738",
+    "flight:疾厄:福德:忌": "139396",
+    "flight:疾厄:福德:权": "139674",
+    "flight:疾厄:福德:禄": "136264",
+    "flight:疾厄:福德:科": "140738",
+    "flight:疾厄:财帛:忌": "139396",
+    "flight:疾厄:财帛:权": "139674",
+    "flight:疾厄:财帛:禄": "136264",
+    "flight:疾厄:财帛:科": "140738",
+    "flight:疾厄:迁移:忌": "139396",
+    "flight:疾厄:迁移:权": "139674",
+    "flight:疾厄:迁移:禄": "136264",
+    "flight:疾厄:迁移:科": "140738",
+    "flight:福德:仆役:忌": "134391",
+    "flight:福德:仆役:权": "134503",
+    "flight:福德:仆役:禄": "134376",
+    "flight:福德:仆役:科": "135262",
+    "flight:福德:兄弟:忌": "134391",
+    "flight:福德:兄弟:权": "134503",
+    "flight:福德:兄弟:禄": "134376",
+    "flight:福德:兄弟:科": "135262",
+    "flight:福德:命宫:忌": "134391",
+    "flight:福德:命宫:权": "134503",
+    "flight:福德:命宫:禄": "134376",
+    "flight:福德:命宫:科": "135262",
+    "flight:福德:夫妻:忌": "134391",
+    "flight:福德:夫妻:权": "134503",
+    "flight:福德:夫妻:禄": "134376",
+    "flight:福德:夫妻:科": "135262",
+    "flight:福德:子女:忌": "134391",
+    "flight:福德:子女:权": "134503",
+    "flight:福德:子女:禄": "134376",
+    "flight:福德:子女:科": "135262",
+    "flight:福德:官禄:忌": "134391",
+    "flight:福德:官禄:权": "134503",
+    "flight:福德:官禄:禄": "134376",
+    "flight:福德:官禄:科": "135262",
+    "flight:福德:父母:忌": "134391",
+    "flight:福德:父母:权": "134503",
+    "flight:福德:父母:禄": "134376",
+    "flight:福德:父母:科": "135262",
+    "flight:福德:田宅:忌": "134391",
+    "flight:福德:田宅:权": "134503",
+    "flight:福德:田宅:禄": "134376",
+    "flight:福德:田宅:科": "135262",
+    "flight:福德:疾厄:忌": "134391",
+    "flight:福德:疾厄:权": "134503",
+    "flight:福德:疾厄:禄": "134376",
+    "flight:福德:疾厄:科": "135262",
+    "flight:福德:财帛:忌": "134391",
+    "flight:福德:财帛:权": "134503",
+    "flight:福德:财帛:禄": "134376",
+    "flight:福德:财帛:科": "135262",
+    "flight:福德:迁移:忌": "134391",
+    "flight:福德:迁移:权": "134503",
+    "flight:福德:迁移:禄": "134376",
+    "flight:福德:迁移:科": "135262",
+    "flight:财帛:仆役:忌": "157731",
+    "flight:财帛:仆役:权": "123816",
+    "flight:财帛:仆役:禄": "155481",
+    "flight:财帛:仆役:科": "123848",
+    "flight:财帛:兄弟:忌": "157731",
+    "flight:财帛:兄弟:权": "123816",
+    "flight:财帛:兄弟:禄": "155481",
+    "flight:财帛:兄弟:科": "123848",
+    "flight:财帛:命宫:忌": "157731",
+    "flight:财帛:命宫:权": "123816",
+    "flight:财帛:命宫:禄": "155481",
+    "flight:财帛:命宫:科": "123848",
+    "flight:财帛:夫妻:忌": "157731",
+    "flight:财帛:夫妻:权": "123816",
+    "flight:财帛:夫妻:禄": "155481",
+    "flight:财帛:夫妻:科": "123848",
+    "flight:财帛:子女:忌": "157731",
+    "flight:财帛:子女:权": "123816",
+    "flight:财帛:子女:禄": "155481",
+    "flight:财帛:子女:科": "123848",
+    "flight:财帛:官禄:忌": "157731",
+    "flight:财帛:官禄:权": "123816",
+    "flight:财帛:官禄:禄": "155481",
+    "flight:财帛:官禄:科": "123848",
+    "flight:财帛:父母:忌": "157731",
+    "flight:财帛:父母:权": "123816",
+    "flight:财帛:父母:禄": "155481",
+    "flight:财帛:父母:科": "123848",
+    "flight:财帛:田宅:忌": "157731",
+    "flight:财帛:田宅:权": "123816",
+    "flight:财帛:田宅:禄": "155481",
+    "flight:财帛:田宅:科": "123848",
+    "flight:财帛:疾厄:忌": "157731",
+    "flight:财帛:疾厄:权": "123816",
+    "flight:财帛:疾厄:禄": "155481",
+    "flight:财帛:疾厄:科": "123848",
+    "flight:财帛:福德:忌": "157731",
+    "flight:财帛:福德:权": "123816",
+    "flight:财帛:福德:禄": "155481",
+    "flight:财帛:福德:科": "123848",
+    "flight:财帛:迁移:忌": "157731",
+    "flight:财帛:迁移:权": "123816",
+    "flight:财帛:迁移:禄": "155481",
+    "flight:财帛:迁移:科": "123848",
+    "flight:迁移:仆役:忌": "146897",
+    "flight:迁移:仆役:权": "148291",
+    "flight:迁移:仆役:禄": "144750",
+    "flight:迁移:仆役:科": "175515",
+    "flight:迁移:兄弟:忌": "146897",
+    "flight:迁移:兄弟:权": "148291",
+    "flight:迁移:兄弟:禄": "144750",
+    "flight:迁移:兄弟:科": "175515",
+    "flight:迁移:命宫:忌": "146897",
+    "flight:迁移:命宫:权": "148291",
+    "flight:迁移:命宫:禄": "144750",
+    "flight:迁移:命宫:科": "175515",
+    "flight:迁移:夫妻:忌": "146897",
+    "flight:迁移:夫妻:权": "148291",
+    "flight:迁移:夫妻:禄": "144750",
+    "flight:迁移:夫妻:科": "175515",
+    "flight:迁移:子女:忌": "146897",
+    "flight:迁移:子女:权": "148291",
+    "flight:迁移:子女:禄": "144750",
+    "flight:迁移:子女:科": "175515",
+    "flight:迁移:官禄:忌": "146897",
+    "flight:迁移:官禄:权": "148291",
+    "flight:迁移:官禄:禄": "144750",
+    "flight:迁移:官禄:科": "175515",
+    "flight:迁移:父母:忌": "146897",
+    "flight:迁移:父母:权": "148291",
+    "flight:迁移:父母:禄": "144750",
+    "flight:迁移:父母:科": "175515",
+    "flight:迁移:田宅:忌": "146897",
+    "flight:迁移:田宅:权": "148291",
+    "flight:迁移:田宅:禄": "144750",
+    "flight:迁移:田宅:科": "175515",
+    "flight:迁移:疾厄:忌": "146897",
+    "flight:迁移:疾厄:权": "148291",
+    "flight:迁移:疾厄:禄": "144750",
+    "flight:迁移:疾厄:科": "175515",
+    "flight:迁移:福德:忌": "146897",
+    "flight:迁移:福德:权": "148291",
+    "flight:迁移:福德:禄": "144750",
+    "flight:迁移:福德:科": "175515",
+    "flight:迁移:财帛:忌": "146897",
+    "flight:迁移:财帛:权": "148291",
+    "flight:迁移:财帛:禄": "144750",
+    "flight:迁移:财帛:科": "175515",
+    "self:仆役:仆役:忌": "212500",
+    "self:仆役:仆役:权": "120965",
+    "self:仆役:仆役:禄": "120674",
+    "self:仆役:仆役:科": "120990",
+    "self:兄弟:兄弟:忌": "164476",
+    "self:兄弟:兄弟:权": "126516",
+    "self:兄弟:兄弟:禄": "164315",
+    "self:兄弟:兄弟:科": "126538",
+    "self:命宫:命宫:忌": "117575",
+    "self:命宫:命宫:权": "124436",
+    "self:命宫:命宫:禄": "252006",
+    "self:命宫:命宫:科": "118540",
+    "self:夫妻:夫妻:忌": "117575",
+    "self:夫妻:夫妻:权": "119856",
+    "self:夫妻:夫妻:禄": "165521",
+    "self:夫妻:夫妻:科": "120162",
+    "self:子女:子女:忌": "173335",
+    "self:子女:子女:权": "171780",
+    "self:子女:子女:禄": "170707",
+    "self:子女:子女:科": "172544",
+    "self:官禄:官禄:忌": "163604",
+    "self:官禄:官禄:权": "125101",
+    "self:官禄:官禄:禄": "162461",
+    "self:官禄:官禄:科": "124300",
+    "self:父母:父母:忌": "168921",
+    "self:父母:父母:权": "170116",
+    "self:父母:父母:禄": "170112",
+    "self:父母:父母:科": "170156",
+    "self:田宅:田宅:忌": "146091",
+    "self:田宅:田宅:权": "118648",
+    "self:田宅:田宅:禄": "149963",
+    "self:田宅:田宅:科": "119122",
+    "self:疾厄:疾厄:忌": "139396",
+    "self:疾厄:疾厄:权": "139674",
+    "self:疾厄:疾厄:禄": "136264",
+    "self:疾厄:疾厄:科": "140738",
+    "self:福德:福德:忌": "134391",
+    "self:福德:福德:权": "134503",
+    "self:福德:福德:禄": "134376",
+    "self:福德:福德:科": "135262",
+    "self:财帛:财帛:忌": "157731",
+    "self:财帛:财帛:权": "123816",
+    "self:财帛:财帛:禄": "155481",
+    "self:财帛:财帛:科": "123848",
+    "self:迁移:迁移:忌": "146897",
+    "self:迁移:迁移:权": "148291",
+    "self:迁移:迁移:禄": "144750",
+    "self:迁移:迁移:科": "175515"
+  },
+  "lessons": {
+    "117575": {
+      "title": "斗数一得 3 · 忌出的结构及举例",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_117575.html"
+    },
+    "117787": {
+      "title": "独门心法第四节 · 四化象义组合数",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_117787.html"
+    },
+    "118540": {
+      "title": "04-3命宫化科入12宫",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_118540.html"
+    },
+    "118648": {
+      "title": "08-2田宅化权入12宫",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_118648.html"
+    },
+    "119122": {
+      "title": "08-3田宅化科入12宫",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_119122.html"
+    },
+    "119856": {
+      "title": "12-2夫妻化权入12宫",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_119856.html"
+    },
+    "120162": {
+      "title": "12-3夫妻化科入12宫",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_120162.html"
+    },
+    "120674": {
+      "title": "斗数一得 7 · 第四条例征",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_120674.html"
+    },
+    "120965": {
+      "title": "13-2交友化权入12宫",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_120965.html"
+    },
+    "120990": {
+      "title": "13-3交友化科入12宫",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_120990.html"
+    },
+    "123816": {
+      "title": "10-2财帛化权入12宫",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_123816.html"
+    },
+    "123848": {
+      "title": "10-3财帛化科入12宫",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_123848.html"
+    },
+    "124300": {
+      "title": "11-3事业化科入12宫",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_124300.html"
+    },
+    "124436": {
+      "title": "04-2命宫化权入12宫",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_124436.html"
+    },
+    "125101": {
+      "title": "11-2事业化权入12宫",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_125101.html"
+    },
+    "126516": {
+      "title": "09-2兄弟化权入12宫",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_126516.html"
+    },
+    "126538": {
+      "title": "09-3兄弟化科入12宫",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_126538.html"
+    },
+    "132292": {
+      "title": "03-1生年禄坐12宫",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_132292.html"
+    },
+    "132700": {
+      "title": "03-2生年权坐12宫",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_132700.html"
+    },
+    "132706": {
+      "title": "03-4生年忌坐12宫",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_132706.html"
+    },
+    "132712": {
+      "title": "03-3生年科坐12宫",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_132712.html"
+    },
+    "132986": {
+      "title": "04-1命宫化禄入12宫",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_132986.html"
+    },
+    "133695": {
+      "title": "04-4命宫化忌入12宫",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_133695.html"
+    },
+    "134376": {
+      "title": "05-1福德化禄入12宫",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_134376.html"
+    },
+    "134391": {
+      "title": "05-4福德化忌入12宫",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_134391.html"
+    },
+    "134503": {
+      "title": "05-2福德化权入12宫",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_134503.html"
+    },
+    "135262": {
+      "title": "05-3福德化科入12宫",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_135262.html"
+    },
+    "136264": {
+      "title": "06-1疾厄化禄入12宫",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_136264.html"
+    },
+    "139396": {
+      "title": "06-4疾厄化忌入12宫",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_139396.html"
+    },
+    "139674": {
+      "title": "06-2疾厄化权入12宫",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_139674.html"
+    },
+    "140738": {
+      "title": "06-3疾厄化科入12宫",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_140738.html"
+    },
+    "144750": {
+      "title": "07-1迁移化禄入12宫",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_144750.html"
+    },
+    "146091": {
+      "title": "08-4田宅化忌入12宫",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_146091.html"
+    },
+    "146897": {
+      "title": "07-4迁移化忌入12宫",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_146897.html"
+    },
+    "148291": {
+      "title": "07-2迁移化权入12宫",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_148291.html"
+    },
+    "149963": {
+      "title": "08-1田宅化禄入12宫",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_149963.html"
+    },
+    "155481": {
+      "title": "10-1财帛化禄入12宫",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_155481.html"
+    },
+    "157731": {
+      "title": "10-4财帛化忌入12宫",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_157731.html"
+    },
+    "162461": {
+      "title": "11-1事业化禄入12宫",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_162461.html"
+    },
+    "163604": {
+      "title": "11-4事业化忌入12宫",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_163604.html"
+    },
+    "164315": {
+      "title": "09-1兄弟化禄入12宫",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_164315.html"
+    },
+    "164476": {
+      "title": "09-4兄弟化忌入12宫",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_164476.html"
+    },
+    "165521": {
+      "title": "12-1夫妻化禄入12宫",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_165521.html"
+    },
+    "166224": {
+      "title": "12-4夫妻化忌入12宫",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_166224.html"
+    },
+    "167273": {
+      "title": "13-1交友化禄入12宫",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_167273.html"
+    },
+    "167867": {
+      "title": "13-4交友化忌入12宫",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_167867.html"
+    },
+    "168921": {
+      "title": "14-4父母化忌入12宫",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_168921.html"
+    },
+    "170112": {
+      "title": "14-1父母化禄入12宫",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_170112.html"
+    },
+    "170116": {
+      "title": "14-2父母化权入12宫",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_170116.html"
+    },
+    "170156": {
+      "title": "14-3父母化科入12宫",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_170156.html"
+    },
+    "170707": {
+      "title": "15-1子女化禄入12宫",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_170707.html"
+    },
+    "171780": {
+      "title": "15-2子女化权入12宫",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_171780.html"
+    },
+    "172544": {
+      "title": "15-3子女化科入12宫",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_172544.html"
+    },
+    "173335": {
+      "title": "15-4子女化忌入12宫",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_173335.html"
+    },
+    "175515": {
+      "title": "07-3迁移化科入12宫",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_175515.html"
+    },
+    "212500": {
+      "title": "文集 P99 · 本宫自化忌与同星会入",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_212500.html"
+    },
+    "251925": {
+      "title": "《六七二象》P50 生年禄坐命宫",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_251925.html"
+    },
+    "252006": {
+      "title": "《六七二象》P96 命宫自化禄出",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_252006.html"
+    },
+    "self_definition": {
+      "title": "精修班 · 本宫自化的通用定义",
+      "url": "https://www.transtar-csft-liang.url.tw/hot_cg14919.html"
+    }
+  },
+  "qipu": [
+    {
+      "note": "书目确认有此名。旧卡结构可查；原条文、救应前件和优先级待核。",
+      "title": "T047 · 绝命忌",
+      "url": "https://www.nccsoft.com/books/goods.php?id=6207"
+    },
+    {
+      "note": "书目列在独立小节。旧卡仅作结构候选；原条文、分类和例外次序待核。",
+      "title": "T048 · 一气生死诀",
+      "url": "https://www.nccsoft.com/books/goods.php?id=6207"
+    },
+    {
+      "note": "目录列十二种忌与案例，分类顺序与旧规则卡有别。未据书目合并规则。",
+      "title": "《紫微论堂》棋谱线索",
+      "url": "https://www.ncc.to/books/goods.php?id=16251"
+    }
+  ],
+  "readings": {
+    "birth::兄弟:权": {
+      "lesson": "126516",
+      "meaning": "从手足的主见、主动性及兄弟宫的成就义参看。",
+      "topics": [
+        "siblings"
+      ]
+    },
+    "birth::子女:禄": {
+      "lesson": "170707",
+      "meaning": "与小辈、姻亲、合作往来的亲和及互惠取象。",
+      "topics": [
+        "children"
+      ]
+    },
+    "birth::子女:科": {
+      "lesson": "172544",
+      "meaning": "子女相处取有礼、理性与温和。",
+      "topics": [
+        "children"
+      ]
+    },
+    "flight:兄弟:仆役:权": {
+      "meaning": "手足在人际间的主导，或成就宫经由人际往来发挥。",
+      "topics": [
+        "siblings",
+        "friends"
+      ]
+    },
+    "flight:兄弟:命宫:权": {
+      "meaning": "手足的行动力对自身形成带动或主导。",
+      "topics": [
+        "siblings",
+        "self"
+      ]
+    },
+    "flight:兄弟:夫妻:权": {
+      "meaning": "从手足参与伴侣事务所形成的助力或介入查看。",
+      "topics": [
+        "siblings",
+        "marriage"
+      ]
+    },
+    "flight:兄弟:子女:权": {
+      "meaning": "从手足的管教态度，以及经济对子女或合伙的投入取象。",
+      "topics": [
+        "siblings",
+        "children"
+      ]
+    },
+    "flight:兄弟:官禄:权": {
+      "meaning": "从手足合作、专业或资源对事业推进的作用取象。",
+      "topics": [
+        "siblings",
+        "career"
+      ]
+    },
+    "flight:兄弟:父母:权": {
+      "meaning": "从手足和长辈的互动、表达和求学一面取象。",
+      "topics": [
+        "siblings",
+        "elders"
+      ]
+    },
+    "flight:兄弟:田宅:权": {
+      "meaning": "从手足在家务中的主导，及成就宫对家庭资源的投入取象。",
+      "topics": [
+        "siblings",
+        "home"
+      ]
+    },
+    "flight:兄弟:疾厄:权": {
+      "meaning": "课文在工作层取实作负荷和行动投入。",
+      "topics": [
+        "siblings",
+        "career"
+      ]
+    },
+    "flight:兄弟:福德:权": {
+      "meaning": "从手足的求胜、重体面与家庭资源取象。",
+      "topics": [
+        "siblings",
+        "spirit"
+      ]
+    },
+    "flight:兄弟:财帛:权": {
+      "meaning": "从兄弟宫的经济能力与财帛收支幅度合参。",
+      "topics": [
+        "siblings",
+        "wealth"
+      ]
+    },
+    "flight:兄弟:迁移:权": {
+      "meaning": "手足或成就宫的行动力在外部环境中呈现。",
+      "topics": [
+        "siblings",
+        "travel"
+      ]
+    },
+    "flight:命宫:兄弟:忌": {
+      "meaning": "命宫飞忌入兄弟，取对手足事务较在意，也愿意为此投入。",
+      "topics": [
+        "siblings"
+      ]
+    },
+    "flight:命宫:官禄:忌": {
+      "meaning": "命宫飞忌入官禄，取专注工作与愿意承担，也可从夫妻对宫查看精力分配。",
+      "topics": [
+        "career"
+      ]
+    },
+    "flight:命宫:田宅:忌": {
+      "meaning": "命宫飞忌入田宅，取重视家宅、愿为家里投入。",
+      "topics": [
+        "home"
+      ]
+    },
+    "flight:子女:仆役:禄": {
+      "meaning": "子女与交友圈的往来，合作也需辨别实际贡献。",
+      "topics": [
+        "children",
+        "friends"
+      ]
+    },
+    "flight:子女:仆役:科": {
+      "meaning": "从子女与友人之间温和、有礼的来往取象。",
+      "topics": [
+        "children",
+        "friends"
+      ]
+    },
+    "flight:子女:兄弟:禄": {
+      "meaning": "子女与手足之间的交往，或把兄弟宫作合作收入的参照。",
+      "topics": [
+        "children",
+        "siblings"
+      ]
+    },
+    "flight:子女:兄弟:科": {
+      "meaning": "子女与手足的往来取礼貌、和缓的一面。",
+      "topics": [
+        "children",
+        "siblings"
+      ]
+    },
+    "flight:子女:命宫:禄": {
+      "meaning": "子女或小辈与命宫的亲近及互惠。",
+      "topics": [
+        "children",
+        "self"
+      ]
+    },
+    "flight:子女:命宫:科": {
+      "meaning": "课文从小辈对命宫的礼貌和温和相处取象。",
+      "topics": [
+        "children",
+        "self"
+      ]
+    },
+    "flight:子女:夫妻:禄": {
+      "meaning": "围绕子女和伴侣之间的亲近、子女与姻亲的往来取象。",
+      "topics": [
+        "children",
+        "marriage"
+      ]
+    },
+    "flight:子女:夫妻:科": {
+      "meaning": "子女对伴侣一方的往来以礼貌取象。",
+      "topics": [
+        "children",
+        "marriage"
+      ]
+    },
+    "flight:子女:官禄:禄": {
+      "meaning": "小辈、面向子女的工作及合作事务对事业的协助。",
+      "topics": [
+        "children",
+        "career"
+      ]
+    },
+    "flight:子女:官禄:科": {
+      "meaning": "从小辈对工作的小幅协助或文教事务的平稳取象。",
+      "topics": [
+        "children",
+        "career"
+      ]
+    },
+    "flight:子女:父母:禄": {
+      "meaning": "子女与长辈之间的往来，也可从师长关系观察。",
+      "topics": [
+        "children",
+        "elders"
+      ]
+    },
+    "flight:子女:父母:科": {
+      "meaning": "以敬待长辈、在外形象与礼仪参看。",
+      "topics": [
+        "children",
+        "elders"
+      ]
+    },
+    "flight:子女:田宅:禄": {
+      "meaning": "家庭共同生活、照应和亲戚往来。",
+      "topics": [
+        "children",
+        "home"
+      ]
+    },
+    "flight:子女:田宅:科": {
+      "meaning": "家庭相处的礼貌与开支节制。",
+      "topics": [
+        "children",
+        "home"
+      ]
+    },
+    "flight:子女:疾厄:禄": {
+      "meaning": "课文在相处层取小辈的亲近与依赖。",
+      "topics": [
+        "children"
+      ]
+    },
+    "flight:子女:疾厄:科": {
+      "meaning": "课文从日常相处的疏密取象。",
+      "topics": [
+        "children"
+      ]
+    },
+    "flight:子女:福德:禄": {
+      "meaning": "从家庭相处带来的精神愉悦取象，也可参照财帛对宫。",
+      "topics": [
+        "children",
+        "spirit"
+      ]
+    },
+    "flight:子女:福德:科": {
+      "meaning": "从子女重视精神生活及双方理解取象。",
+      "topics": [
+        "children",
+        "spirit"
+      ]
+    },
+    "flight:子女:财帛:禄": {
+      "meaning": "子女、面向小辈的事务或合作与财帛宫的往来。",
+      "topics": [
+        "children",
+        "wealth"
+      ]
+    },
+    "flight:子女:财帛:科": {
+      "meaning": "面向小辈的文教事务和逐步累积的财帛关系。",
+      "topics": [
+        "children",
+        "wealth"
+      ]
+    },
+    "flight:子女:迁移:禄": {
+      "meaning": "子女、小辈、部属或合作的一面，通过外部交往观察。",
+      "topics": [
+        "children",
+        "travel"
+      ]
+    },
+    "flight:子女:迁移:科": {
+      "meaning": "从子女在外的礼仪、教养与名声取象。",
+      "topics": [
+        "children",
+        "travel"
+      ]
+    },
+    "flight:福德:官禄:忌": {
+      "meaning": "从福德宫的重视与投入看官禄事务，课文提到亲力亲为及其耗费。",
+      "topics": [
+        "career",
+        "spirit"
+      ]
+    },
+    "flight:财帛:官禄:忌": {
+      "meaning": "财帛飞忌入官禄，课文以工作或事业所需的支出与投入作参照。",
+      "topics": [
+        "career",
+        "wealth"
+      ]
+    },
+    "flight:财帛:田宅:忌": {
+      "meaning": "财帛飞忌入田宅，课文以储蓄、守成和家庭开支的取舍为线索。",
+      "topics": [
+        "wealth",
+        "home"
+      ]
+    },
+    "self:兄弟:兄弟:权": {
+      "meaning": "兄弟宫自化权出，课文留意各有主张、意见分散。",
+      "topics": [
+        "siblings"
+      ]
+    },
+    "self:命宫:命宫:禄": {
+      "id": "T056-P096",
+      "meaning": "命宫自化禄出，教材取思路活络、容易通融，也留意兴趣转移和决定反复。",
+      "same_star_ji": {
+        "meaning": "他宫忌与命宫自化禄落在命宫同一星曜，教材以两者同时成立时的迁就与牵绊合参。",
+        "subrule": "T056-P096-SAME-STAR-JI"
+      },
+      "topics": [
+        "self"
+      ]
+    },
+    "self:夫妻:夫妻:忌": {
+      "meaning": "本宫自化忌出，教材在本宫层取直率、情绪容易表现于外。课文另述叠忌须额外查证。",
+      "topics": [
+        "marriage"
+      ]
+    },
+    "self:子女:子女:禄": {
+      "meaning": "子女宫自化禄出，课文留意表面的和气与各自独立。",
+      "topics": [
+        "children"
+      ]
+    },
+    "self:子女:子女:科": {
+      "meaning": "本宫自化科出，教材以相处较淡、态度平和来看。",
+      "topics": [
+        "children"
+      ]
+    },
+    "self:财帛:财帛:忌": {
+      "meaning": "本宫自化忌出，课文从收支留存与支出习惯取象。",
+      "topics": [
+        "wealth"
+      ]
+    }
+  },
+  "source_scopes": {
+    "self:仆役:仆役:忌": "原例同时见疾厄坐生年天机忌、疾厄飞太阳忌入交友和交友太阳自化忌。",
+    "self:仆役:仆役:禄": "原文举例限廉贞、贪狼本宫自化禄。"
+  }
+}

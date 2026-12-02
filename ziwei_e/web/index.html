@@ -1,0 +1,492 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>紫微飞星工作台 · 梁派飞星紫微斗数确定性专家系统 v1.0.0</title>
+  <link rel="stylesheet" href="/app.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand-wrap">
+      <span class="brand-seal">紫微</span>
+      <div>
+        <strong class="brand-title">紫微飞星工作台</strong>
+        <span class="brand-sub">梁派飞星紫微斗数确定性命理直断系统 · v1.0.0</span>
+      </div>
+    </div>
+    <div class="topbar-status">
+      <div class="topbar-obs-date" title="切换大限/流年/流月/流日/断大事所观察的目标公历日期（默认今天，不影响左侧先天出生排盘）">
+        <span class="obs-label">运限观察日</span>
+        <input id="inp-ref-date" type="date" value="2026-12-02" aria-label="运限观察目标日期" required>
+        <button id="btn-ref-today" type="button" class="btn-mini" title="一键回到今天">今日</button>
+      </div>
+      <span id="status-completeness" class="badge badge-ok">本地离线权威内核 · 零Token</span>
+      <span id="status-rust-telemetry" class="badge badge-rust" title="Rust 多核零分配一生全量因果引擎实时遥测">Rust多核引擎待命</span>
+      <span id="status-perf" class="badge badge-muted">就绪</span>
+      <button id="btn-export-master-md" type="button" class="btn-primary" title="Rust极速生成：本命18模块 + 六大分类一生因果剧本 + 85年编年K线 + 奇点应期总账 (.md)">导出终极命书(.md)</button>
+      <button id="btn-export-master-html" type="button" class="btn-ghost" title="导出独立可打印典藏排版网页版终极命书 (.html)">典藏网页版(.html)</button>
+      <button id="btn-export-md" type="button" class="btn-ghost" title="仅导出梁派本命18模块报告 (Markdown)">本命18模块</button>
+      <button id="btn-export-json" type="button" class="btn-ghost" title="导出完整结构化推理结果 (JSON)">导出JSON</button>
+      <button id="quit" type="button" class="btn-danger-outline">退出</button>
+    </div>
+  </header>
+
+  <div class="app-layout">
+    <!-- 左侧：排盘输入栏 + 17页完整导航 -->
+    <aside class="left-rail">
+      <section class="rail-card">
+        <div class="card-head">
+          <h2>命造输入与档案</h2>
+          <select id="saved-profiles-select" aria-label="选择已存命盘">
+            <option value="">— 新建 / 经典命例 —</option>
+          </select>
+        </div>
+        <form id="birth-form" class="compact-form">
+          <div class="grid-2">
+            <label>命造姓名
+              <input id="inp-label" type="text" value="命造 2008-12-05 未时男" maxlength="60" required>
+            </label>
+            <label>性别
+              <select id="inp-gender">
+                <option value="男" selected>乾造（男）</option>
+                <option value="女">坤造（女）</option>
+              </select>
+            </label>
+          </div>
+          <div class="grid-2">
+            <label>出生历法
+              <select id="inp-cal-mode">
+                <option value="solar" selected>公历生辰换算</option>
+                <option value="lunar">农历生辰直排</option>
+              </select>
+            </label>
+            <label class="chk-inline">
+              <input id="inp-leap" type="checkbox"> 出生月为农历闰月
+            </label>
+          </div>
+          <div class="grid-3">
+            <label>出生年
+              <input id="inp-year" type="number" min="1901" max="2099" value="2008" required>
+            </label>
+            <label>出生月
+              <input id="inp-month" type="number" min="1" max="12" value="12" required>
+            </label>
+            <label>出生日
+              <input id="inp-day" type="number" min="1" max="31" value="5" required>
+            </label>
+          </div>
+          <div class="grid-2">
+            <label>出生时（0-23点）
+              <input id="inp-hour" type="number" min="0" max="23" value="14" required>
+            </label>
+            <label>出生分（0-59分）
+              <input id="inp-minute" type="number" min="0" max="59" value="0" required>
+            </label>
+          </div>
+          <details class="adv-details">
+            <summary>真太阳时 · 历史夏令时 · 子时分界</summary>
+            <div class="grid-2">
+              <label>子时换日
+                <select id="inp-day-boundary">
+                  <option value="zi23" selected>23:00换日（梁派早子）</option>
+                  <option value="zi00">00:00换日（分早晚子）</option>
+                </select>
+              </label>
+              <label>换年界限
+                <select id="inp-year-divide">
+                  <option value="lunar" selected>农历正月初一</option>
+                  <option value="lichun">立春节气</option>
+                </select>
+              </label>
+            </div>
+            <div class="grid-2">
+              <label>历史时区
+                <select id="inp-tz">
+                  <option value="Asia/Shanghai" selected>中国大陆 (Asia/Shanghai)</option>
+                  <option value="Asia/Taipei">台湾 (Asia/Taipei)</option>
+                  <option value="Asia/Hong_Kong">香港 (Asia/Hong_Kong)</option>
+                  <option value="UTC">UTC</option>
+                </select>
+              </label>
+              <label>历史夏令时
+                <select id="inp-dst">
+                  <option value="off" selected>关闭（按钟表直排）</option>
+                  <option value="iana">自动扣减历史夏令时</option>
+                  <option value="prc_1988_apr10">1988-04-10大陆修订</option>
+                  <option value="manual_minus_60">手动减60分钟</option>
+                </select>
+              </label>
+            </div>
+            <div class="grid-2">
+              <label>出生地东经
+                <input id="inp-lon" type="number" step="0.01" min="-180" max="180" placeholder="如 121.5">
+              </label>
+              <label class="chk-inline">
+                <input id="inp-true-solar" type="checkbox"> 启用真太阳时
+              </label>
+            </div>
+          </details>
+          <div class="btn-row">
+            <button type="submit" class="btn-primary">排盘并穷尽直断</button>
+            <button id="btn-save-profile" type="button" class="btn-secondary">保存命盘</button>
+          </div>
+        </form>
+      </section>
+
+      <nav id="page-nav" class="rail-nav" aria-label="十七大功能页导航">
+        <div class="nav-group-label">盘面、一生全传与运限</div>
+        <button type="button" data-page="workbench" class="nav-btn active">1. 命盘工作台</button>
+        <button type="button" data-page="natal" class="nav-btn">2. 本命直断</button>
+        <button type="button" data-page="chronicle" class="nav-btn nav-btn-highlight">★ 一生全传（感情·财富）</button>
+        <button type="button" data-page="decadal" class="nav-btn">3. 大限与断大事</button>
+        <button type="button" data-page="annual" class="nav-btn">4. 流年全景</button>
+        <button type="button" data-page="monthly" class="nav-btn">5. 流月全景</button>
+        <button type="button" data-page="daily" class="nav-btn">6. 流日与吉时</button>
+        <button type="button" data-page="hourly" class="nav-btn">7. 流时扫描</button>
+        <div class="nav-group-label">飞化图论与专论</div>
+        <button type="button" data-page="graph" class="nav-btn">8. 飞化关系图</button>
+        <button type="button" data-page="topics" class="nav-btn">9. 专题推演</button>
+        <button type="button" data-page="timeline" class="nav-btn">10. 时间轴</button>
+        <button type="button" data-page="rules" class="nav-btn">11. 规则证据</button>
+        <button type="button" data-page="cases" class="nav-btn">12. 命例验证</button>
+        <div class="nav-group-label">工程校验与系统</div>
+        <button type="button" data-page="schools" class="nav-btn">13. 门派配置</button>
+        <button type="button" data-page="verify" class="nav-btn">14. 排盘校验</button>
+        <button type="button" data-page="mcp" class="nav-btn">15. AI/MCP连接</button>
+        <button type="button" data-page="perf" class="nav-btn">16. 性能与审计</button>
+        <button type="button" data-page="settings" class="nav-btn">17. Settings</button>
+      </nav>
+    </aside>
+
+    <!-- 主工作区：17个完整独立视图 -->
+    <main class="main-stage">
+      <div id="global-error" class="alert-error" role="alert" hidden></div>
+
+      <!-- 1. 命盘工作台 -->
+      <section id="page-workbench" class="page-view">
+        <div class="workbench-toolbar">
+          <div class="layer-pills" id="wb-layer-pills" role="tablist" aria-label="时间层切换">
+            <button type="button" data-layer="natal" class="pill active">本命盘</button>
+            <button type="button" data-layer="decadal" class="pill">大限盘</button>
+            <button type="button" data-layer="annual" class="pill">流年盘</button>
+            <button type="button" data-layer="monthly" class="pill">流月盘</button>
+            <button type="button" data-layer="daily" class="pill">流日盘</button>
+            <button type="button" data-layer="hourly" class="pill">流时盘</button>
+          </div>
+          <div class="arrow-filters">
+            <label class="chk-pill"><input type="checkbox" id="chk-show-palace-4" checked> 选中宫四化飞线</label>
+            <label class="chk-pill"><input type="checkbox" id="chk-show-sanfang" checked> 三方四正与对宫线</label>
+            <label class="chk-pill"><input type="checkbox" id="chk-show-lu-chain"> 追禄追权链</label>
+            <label class="chk-pill"><input type="checkbox" id="chk-show-ji-chain"> 凶化转忌/连通管</label>
+            <select id="wb-tiyong-overlay" aria-label="体用高亮主题">
+              <option value="">体用高亮：无</option>
+              <option value="family">家道（田宅体）</option>
+              <option value="wealth">财产（田宅体）</option>
+              <option value="career">事业（兄弟体）</option>
+              <option value="health">疾厄健康（疾厄体）</option>
+              <option value="longevity">福德寿元（福德体）</option>
+              <option value="education">读书学历（父母体）</option>
+              <option value="marriage">婚姻感情（夫妻体）</option>
+            </select>
+            <div class="zoom-controls">
+              <button type="button" id="btn-zoom-out" class="btn-mini" title="缩小盘面">−</button>
+              <span id="zoom-label" class="zoom-readout">100%</span>
+              <button type="button" id="btn-zoom-in" class="btn-mini" title="放大盘面">+</button>
+              <button type="button" id="btn-zoom-reset" class="btn-mini" title="复位视图">复位</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="workbench-split">
+          <!-- 左侧：传统4x4十二宫盘 + 矢量贝塞尔飞星线叠层 -->
+          <div class="chart-viewport" id="chart-viewport">
+            <div class="chart-stage" id="chart-stage">
+              <div class="zw-grid" id="zw-grid" role="grid" aria-label="紫微斗数传统4x4十二宫盘"></div>
+              <svg id="chart-svg" class="chart-svg-overlay" viewBox="0 0 800 680" preserveAspectRatio="none" aria-hidden="true"></svg>
+            </div>
+            <div class="chart-legend">
+              <span class="leg-item leg-lu">● 飞禄（少阳木·因缘福泽）</span>
+              <span class="leg-item leg-quan">● 飞权（老阳火·掌控壮盛）</span>
+              <span class="leg-item leg-ke">● 飞科（少阴金·文质缓厄）</span>
+              <span class="leg-item leg-ji">● 飞忌（老阴水·执著果报）</span>
+              <span class="leg-item leg-sanfang">┄ 三方四正/对宫冲照</span>
+              <span class="leg-item">快捷键：←/→ 顺逆切宫 · 1-6 切时间层</span>
+            </div>
+          </div>
+
+          <!-- 右侧：Windada式即点即出深度命理直断检视器 -->
+          <aside class="inspector-pane" id="palace-inspector" aria-live="polite">
+            <div class="inspector-empty">正在载入命盘与穷尽推理结果…</div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- 2. 本命直断（18模块全量报告） -->
+      <section id="page-natal" class="page-view" hidden>
+        <div class="section-header">
+          <h1>本命直断 · 梁派十八模块全书级推演</h1>
+          <p class="muted">完全由本地符号引擎根据《独门心法》《精修624象》《十八星性》《忌的串连》确定性生成。</p>
+        </div>
+        <div id="natal-report-container" class="stack-lg"></div>
+      </section>
+
+      <!-- ★ 一生因果全传全景工作台（Rust 多核 85年 · 1053流月 · 31047流日 · 372564流时） -->
+      <section id="page-chronicle" class="page-view" hidden>
+        <div class="section-header">
+          <div>
+            <h1>一生因果全传工作台 · 六大分类深度剧本 &amp; 85年五级编年下钻</h1>
+            <p class="muted">由内置 Rust 多核零分配引擎一次算透一生 85 年 · 1,050+ 流月 · 31,000+ 流日 · 372,000+ 流时：完整呈现每段大事的【①起因 → ②经过转折 → ③结果与落槌日时 + 九步硬核证据链】。</p>
+          </div>
+          <div class="inline-controls">
+            <label>全景视角切换
+              <select id="chr-view-mode">
+                <option value="storyboard" selected>视角A：六大分类一生深度因果剧本（起因→经过→结果）</option>
+                <option value="kline">视角B：85年人生K线 · 五级编年下钻（大限→流年→流月→流日→时辰）</option>
+                <option value="singularity">视角C：一生奇点应期日历 &amp; 85年任意单日十二时辰时光机</option>
+                <option value="multischool">视角D：正缘6维画像 · 搞钱说明书 · 钦天自化 · 中州60星系 · 破格检视</option>
+              </select>
+            </label>
+            <label>剧本分类筛选
+              <select id="chr-cat-filter">
+                <option value="all" selected>全部六大分类全传</option>
+                <option value="romance">一、婚恋正缘与情感纠葛全传</option>
+                <option value="wealth">二、财富搞钱与资产锁库全传</option>
+                <option value="career">三、事业官禄、创业与学业考运全传</option>
+                <option value="health">四、疾厄健康、脏腑病灶与灾煞防险全传</option>
+                <option value="relatives_legal">五、六亲家族、人际贵人与官非诉讼全传</option>
+                <option value="residence">六、家宅迁徙、买房置业与阳宅风水全传</option>
+              </select>
+            </label>
+          </div>
+        </div>
+        <div id="chronicle-container" class="stack-lg"></div>
+      </section>
+
+      <!-- 3. 大限分析 -->
+      <section id="page-decadal" class="page-view" hidden>
+        <div class="section-header">
+          <h1>大限与少小限分析（十年气运基调 · 归回太极）</h1>
+          <p class="muted">梁派铁律：大限盘为用、本命盘为体；未入第二大限前（1岁至局数+9岁）兼参【少小限寄夫妻宫】。</p>
+        </div>
+        <div id="decadal-container" class="stack-lg"></div>
+      </section>
+
+      <!-- 4. 流年分析 -->
+      <section id="page-annual" class="page-view" hidden>
+        <div class="section-header">
+          <h1>流年太岁踏盘分析（原命盘宫干飞化）</h1>
+          <div class="inline-controls">
+            <label>起始公历年 <input id="ann-start-year" type="number" value="2020" min="1901" max="2090"></label>
+            <label>结束公历年 <input id="ann-end-year" type="number" value="2035" min="1901" max="2099"></label>
+            <button type="button" id="btn-run-annual" class="btn-primary">推演流年序列</button>
+          </div>
+        </div>
+        <div id="annual-container" class="stack-lg"></div>
+      </section>
+
+      <!-- 5. 流月分析 -->
+      <section id="page-monthly" class="page-view" hidden>
+        <div class="section-header">
+          <h1>流月分析（梁派寅方法 vs 斗君法对照）</h1>
+          <div class="inline-controls">
+            <label>公历年份 <input id="mon-year" type="number" value="2026" min="1901" max="2099"></label>
+            <label>流月法
+              <select id="mon-method">
+                <option value="yinfang" selected>梁派寅方法（原盘寅宫宫职为正月）</option>
+                <option value="doujun">传统斗君法对照</option>
+              </select>
+            </label>
+            <label>闰月动盘
+              <select id="mon-leap-mode">
+                <option value="strict_liang_unsupported" selected>严格原典留白（UNKNOWN）</option>
+                <option value="split_15">前15日当月 / 后15日下月</option>
+                <option value="as_current">全归当月</option>
+                <option value="as_next">全归下月</option>
+              </select>
+            </label>
+            <button type="button" id="btn-run-monthly" class="btn-primary">推演全年流月</button>
+          </div>
+        </div>
+        <div id="monthly-container" class="stack-lg"></div>
+      </section>
+
+      <!-- 6. 流日分析 -->
+      <section id="page-daily" class="page-view" hidden>
+        <div class="section-header">
+          <h1>流日分析（月为君日为臣 · 初一落流月顺时针下一宫）</h1>
+          <div class="inline-controls">
+            <label>区间开始 <input id="day-start" type="date" value="2026-12-01"></label>
+            <label>区间结束 <input id="day-end" type="date" value="2026-12-31"></label>
+            <label>流日定位
+              <select id="day-method">
+                <option value="liang_from_month" selected>梁派P130（初一落流月顺进一宫）</option>
+                <option value="iztro_from_month">通行同宫起初一法</option>
+                <option value="zhi">日支定位法</option>
+              </select>
+            </label>
+            <button type="button" id="btn-run-daily" class="btn-primary">推演流日区间</button>
+            <button type="button" id="btn-run-year-daily" class="btn-secondary">扫描全年365日（≤1s）</button>
+          </div>
+        </div>
+        <div id="daily-container" class="stack-lg"></div>
+      </section>
+
+      <!-- 7. 流时分析 -->
+      <section id="page-hourly" class="page-view" hidden>
+        <div class="section-header">
+          <h1>流时分析（流日宫起子时顺行 · 全年8,760小时高速扫描）</h1>
+          <div class="inline-controls">
+            <label>推算日期 <input id="hr-date" type="date" value="2026-12-01"></label>
+            <button type="button" id="btn-run-day-hours" class="btn-primary">推演当日十二时辰</button>
+            <label>全年扫描年份 <input id="hr-year" type="number" value="2026" min="1901" max="2099"></label>
+            <button type="button" id="btn-run-year-hourly" class="btn-secondary">扫描全年8,760小时（≤5s）</button>
+          </div>
+        </div>
+        <div id="hourly-container" class="stack-lg"></div>
+      </section>
+
+      <!-- 8. 飞化关系图 -->
+      <section id="page-graph" class="page-view" hidden>
+        <div class="section-header">
+          <h1>十二宫飞化有向多重图 · 强连通分量（Tarjan SCC）与环路分析</h1>
+          <div class="inline-controls">
+            <label>过滤四化
+              <select id="graph-filter-hua">
+                <option value="ALL" selected>全部四化（52边）</option>
+                <option value="禄">仅飞禄</option>
+                <option value="权">仅飞权</option>
+                <option value="科">仅飞科</option>
+                <option value="忌">仅飞忌（含SCC环路）</option>
+              </select>
+            </label>
+            <label>起点串连检视
+              <select id="graph-chain-origin">
+                <option value="birth" selected>生年四化起点</option>
+                <option value="palace:命宫">命宫起点</option>
+                <option value="palace:兄弟">兄弟宫起点</option>
+                <option value="palace:夫妻">夫妻宫起点</option>
+                <option value="palace:子女">子女宫起点</option>
+                <option value="palace:财帛">财帛宫起点</option>
+                <option value="palace:疾厄">疾厄宫起点</option>
+                <option value="palace:迁移">迁移宫起点</option>
+                <option value="palace:仆役">交友宫起点</option>
+                <option value="palace:官禄">事业宫起点</option>
+                <option value="palace:田宅">田宅宫起点</option>
+                <option value="palace:福德">福德宫起点</option>
+                <option value="palace:父母">父母宫起点</option>
+              </select>
+            </label>
+          </div>
+        </div>
+        <div id="graph-page-container" class="stack-lg"></div>
+      </section>
+
+      <!-- 9. 专题推演 -->
+      <section id="page-topics" class="page-view" hidden>
+        <div class="section-header">
+          <h1>十大格局体用推演与十一项问事选宫直断</h1>
+          <div class="inline-controls">
+            <label>选择核心格局
+              <select id="topic-page-select"></select>
+            </label>
+          </div>
+        </div>
+        <div id="topics-page-container" class="stack-lg"></div>
+      </section>
+
+      <!-- 10. 时间轴 -->
+      <section id="page-timeline" class="page-view" hidden>
+        <div class="section-header">
+          <h1>八十年大限流年全景时间轴与年度模式分段（涌现 / 消退 / 复现）</h1>
+          <div class="inline-controls">
+            <label>模式分段年份 <input id="tl-year" type="number" value="2026" min="1901" max="2099"></label>
+            <button type="button" id="btn-run-timeline" class="btn-primary">生成全景时间轴与年度分段</button>
+          </div>
+        </div>
+        <div id="timeline-page-container" class="stack-lg"></div>
+      </section>
+
+      <!-- 11. 规则证据（含 #reference-audit 兼容锚点） -->
+      <section id="page-rules" class="page-view" hidden>
+        <div class="section-header">
+          <h1>声明式规则库（LR-001..LR-064）· 文献溯源（80源）· 证明树检验</h1>
+          <div class="inline-controls">
+            <input id="rule-search-input" type="search" placeholder="检索规则、星性、棋逢敌手、两头见忌、Q01..Q35…">
+            <button type="button" id="btn-rule-search" class="btn-primary">本地FTS5检索</button>
+          </div>
+        </div>
+        <div id="reference-audit" class="stack-lg"></div>
+      </section>
+
+      <!-- 12. 命例验证 -->
+      <section id="page-cases" class="page-view" hidden>
+        <div class="section-header">
+          <h1>原典命例复现（Tier B 16例）与历史竞赛评估（Tier C HKJFMA 335题）</h1>
+          <div class="inline-controls">
+            <button type="button" id="btn-run-tier-b" class="btn-primary">实时执行梁氏16例复现核验</button>
+            <button type="button" id="btn-run-tier-c" class="btn-secondary">实时执行 HKJFMA 335题留出集评估</button>
+          </div>
+        </div>
+        <div id="cases-page-container" class="stack-lg"></div>
+      </section>
+
+      <!-- 13. 门派配置 -->
+      <section id="page-schools" class="page-view" hidden>
+        <div class="section-header">
+          <h1>门派四化与运限口径显式配置（变更自动触发缓存失效）</h1>
+        </div>
+        <div id="schools-page-container" class="stack-lg"></div>
+      </section>
+
+      <!-- 14. 排盘校验 -->
+      <section id="page-verify" class="page-view" hidden>
+        <div class="section-header">
+          <h1>排盘几何不变量 · 后向证明校验 · 跨引擎对拍（iztro / x-iztro / HKO）</h1>
+          <div class="inline-controls">
+            <button type="button" id="btn-run-tier-a" class="btn-primary">实时执行 Tier A 跨引擎黄金盘核验</button>
+          </div>
+        </div>
+        <div id="verify-page-container" class="stack-lg"></div>
+      </section>
+
+      <!-- 15. AI/MCP连接 -->
+      <section id="page-mcp" class="page-view" hidden>
+        <div class="section-header">
+          <h1>本地只读 MCP 接口与 Codex / AI 客户端连接中心</h1>
+        </div>
+        <div id="mcp-page-container" class="stack-lg"></div>
+      </section>
+
+      <!-- 16. 性能与审计 -->
+      <section id="page-perf" class="page-view" hidden>
+        <div class="section-header">
+          <h1>Apple Silicon M4 性能遥测、缓存命中率与实时微基准测试</h1>
+          <div class="inline-controls">
+            <button type="button" id="btn-run-microbench" class="btn-primary">运行实时性能基准测试</button>
+          </div>
+        </div>
+        <div id="perf-page-container" class="stack-lg"></div>
+      </section>
+
+      <!-- 17. Settings -->
+      <section id="page-settings" class="page-view" hidden>
+        <div class="section-header">
+          <h1>Settings · 命盘档案库、SHA-256备份恢复与缓存管理</h1>
+        </div>
+        <div id="settings-page-container" class="stack-lg"></div>
+      </section>
+    </main>
+  </div>
+
+  <!-- 证明链与624象详情抽屉弹窗 -->
+  <dialog id="proof-modal" class="proof-dialog">
+    <div class="modal-head">
+      <strong id="proof-modal-title">规则证明链与一手文献溯源</strong>
+      <button type="button" id="btn-close-modal" class="btn-mini">关闭 ✕</button>
+    </div>
+    <div id="proof-modal-body" class="modal-body"></div>
+  </dialog>
+</body>
+</html>

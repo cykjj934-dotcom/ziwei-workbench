@@ -1,0 +1,23 @@
+[package]
+name = "ziwei-rust-core"
+version = "1.0.0"
+edition = "2021"
+description = "Ultra-high-performance zero-LLM-token Rust Native Full-Life Causal Script Engine (85y / 1051m / 31046d / 372552h)"
+license = "MIT"
+
+[lib]
+name = "ziwei_rust_core"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+once_cell = "1.20"
+rayon = "1.10"
+rusqlite = { version = "0.32", features = ["bundled"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tyme4rs = "1.5.1"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1

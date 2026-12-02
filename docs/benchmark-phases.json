@@ -1,0 +1,36 @@
+{
+  "days": 365,
+  "slots": 4745,
+  "timings": {
+    "json_serialization": {
+      "seconds": 0.4607713368459372,
+      "calls": 4747
+    },
+    "atomic_rules": {
+      "seconds": 0.3756569900433533,
+      "calls": 4745
+    },
+    "compositions": {
+      "seconds": 0.1742714404099388,
+      "calls": 4745
+    },
+    "structured_explanation": {
+      "seconds": 0.07202526490436867,
+      "calls": 4745
+    },
+    "narrative": {
+      "seconds": 0.05138929751410615,
+      "calls": 4745
+    },
+    "proof": {
+      "seconds": 0.2548282458737958,
+      "calls": 4745
+    },
+    "slot_total_includes_phases": {
+      "seconds": 1.2960161688242806,
+      "calls": 4745
+    }
+  },
+  "elapsed_with_store_seconds": 2.4235128330037696,
+  "serialization_compression_and_storage_seconds": 1.127496664179489
+}

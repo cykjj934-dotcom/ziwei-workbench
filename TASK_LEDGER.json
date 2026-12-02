@@ -1,0 +1,141 @@
+{
+  "release": "0.10.0",
+  "ruleset": "2026.11.29.1",
+  "result_store_format": 3,
+  "immutable_baseline_sha256": "4c849e50d2a4e6c7ac65006d15e5f5f50fa1f358bd1b65fd65572ff5d2e097ba",
+  "baseline_release": "0.7.1",
+  "validated": [
+    "independent daily and hourly D14/D16/D17 proofs",
+    "per-hop continuation premises and typed termination",
+    "orthogonal chart, transformation, positioning and interpretive settings",
+    "typed D06 period-bound inheritance and structural recurrence",
+    "21 declared legacy paths audited including 388 synthetic differential cases",
+    "historical and new regression identifiers retained with synthetic inputs",
+    "Horizon.related chronological date+slot ordering for same-day earlier/later hours; cross-day and cross-period indexing preserved",
+    "zhui_lu_same_star scope audited: specialized pursuit trace only; deterministic D16/D17 transfer premises fixed and toggle-independent",
+    "rule-family registry distinguishing shared, school-specific and combined rules",
+    "D12 month-day funnel dependency family bound to one lunar month; structural recurrence kept distinct from actual inheritance",
+    "T057 abstract person/matter/object candidate slots; T056 palace-domain wordlist emission tracked",
+    "D12 month-day funnel dependencies decoupled from precomputed D06 keys, persisted to reverse index and retrievable after reopen; period report splits recurrence, inheritance and funnel",
+    "typed topic lens: per-topic primary taiji, natal+topic middle taiji, body/use and inner/outer roles",
+    "topic-constrained multi-path reasoning: independent origins, overlap dedup, opposite-palace mirror, backward aggregation, typed termination",
+    "symbolic kernel: typed evidence nodes, multi-premise hyperedges, corroboration/combo gates, positive and negative proofs, school isolation",
+    "temporal family taxonomy: recurrence, inheritance, funnel, topic activation, persistent condition, missing prerequisite; no causal claim from coincidence",
+    "on-demand topic timeline forward/backward queries over existing SQLite index; 80-year range scan",
+    "palace identity separated: branch physical identity, natal job name, contextual role label, body/use classification serialized independently",
+    "exhaustive school isolation: E3 corroboration and E4 combo gated; all nodes/edges/proofs/premises/combos audited against permits; xu-only scan yields zero liang-positive structures",
+    "evidence hypergraph integrity: every derived edge bound to real nodes and exact premise identities; dangling/single-origin structures rejected to unresolved; executable why_not conditions",
+    "multi-path reasoning: no silent default depth budget; caller-limited paths marked truncated/caller_limit; lu corroboration grouped by same-star subgroup; independent origins >=2",
+    "topic engine integrated into Horizon/API/CLI/Web: cached natal invariants, incremental slot activation, paginated range queries with slot anchors, persistence and reopen",
+    "event ontology: first-level topics bound to second-level events with palaces, rule refs, precision and blocked/partial status",
+    "structured result protocol: empty-value skeleton, evidence/counterevidence attachment, alternatives, unresolved conditions, consistency violations",
+    "tool registry: 24 tool specs with params, precision, school scope, implementation status and limits",
+    "orchestrator aggregates natal kernel, slot activation, prior causes, forward windows, pros/cons and alternatives into one protocol result",
+    "local markdown report and verify_result consistency check; no external LLM in this build",
+    "offline case library: fate-bench 274 cases imported (252 output / 22 reference_only, 56 boundary-excluded), doctrine search over local rule tables",
+    "LLM three-mode policy: algorithm-only default, controlled polish reserved, hybrid falls back to algorithm-only; llm_used_for_reasoning stays false",
+    "conservative event recognition: hint validation, keyword/label mapping within topic, no cross-topic forcing; unresolved note when no match",
+    "benchmark chart concordance: 269 computable cases, soul/body/five-element ju all 100% under lichun year divide; the four Spring-Festival-adjacent mismatches were caused by lunar-new-year vs lichun year convention",
+    "workbench analysis and case/doctrine panels wired end to end: analysis->verify->local markdown report; alternatives carry clean school/label/note, no raw dict in UI",
+    "registry handler layer: all 24 registered tools mapped to local kernel/case-library/report handlers under /workbench/tool; unknown tool rejected",
+    "recognition synonyms expanded within topic bounds; blocked events (e.g. study_abroad) recognized then short-circuited; ontology KB refs resolve to local rule tables",
+    "benchmark re-import: 274 kept / 61 excluded; concordance soul/body/ju all 100% under lichun year divide",
+    "case-library traceability audit: 61 excluded records have zero id overlap with indexed cases; output cases all carry source/provenance/source_url; doctrine hits carry rule_ref/heading/snippet; regression assertions added",
+    "ontology refs fixed: single-element refs no longer split into characters; _ev normalizes str refs/palaces; RC-xu3-ch6-15 property rule distilled into 财运事业.md; KB/RC refs all resolve to shipped local tables",
+    "recognition invariants: every keyword target exists in ontology; no topic-local keyword maps to two events; cross-topic synonyms allowed and filtered by topic. Full baseline 258 passed; test-collected/test-results regenerated",
+    "enrollment/promotion lifted blocked->partial: distilled RC-xu3-ch1-09 升学功名条件 and RC-xu3-ch1-08/RC-vA04-05 升迁化权 rules into 分领域 KB tables; 5 events remain blocked (major_direction, study_abroad, interest, goal, personal_choice)",
+    "analyze_profile lifted stub->partial: returns natal/body palace major-star traditional traits parsed from KB/04_星曜本义.md; appearance and future-person symbols stay empty with non-identification disclaimer",
+    "outcome 结构倾向层：按本命正反证（排除流派未放行 N-school 门控登记）与六内/六外落点归并 favorable/unfavorable/mixed/undetermined；附正反证计数、落点与自用启发式强度/粗估成局区间（非统计概率、非定论）",
+    "option_match 选项归类排序：关键词反查 recognition 二级事件、正负极性词表、健康寿元 blocked 词表、年份干支标签；结合 outcome lean 与候选窗口年份打分排序并标首选项；健康/寿元选项不参与正向加分",
+    "本地规则表并入：01_宫位与体用.md 补 A8 三合三方四正对照与对宫张力读法（LOC-SKILL gongwei.md），流派异说（河洛宫数/六冲六合）登记不并入主表；04_星曜本义.md 补亮度等级庙旺利陷定义（LOC-SKILL xingyao.md）",
+    "外部来源登记 WEB-QS-06 书格明刻本版本考、WEB-QS-07 续道藏三卷本点校汇编 PDF、WEB-QS-08 全集馆藏目录；全集开放可读全文底本仍未定位，付费/会员/现代影印商品不摘正文",
+    "事件识别补词：income 金錢/獲財，expense 呃錢/被騙，career_change 辭職/失業/失去工作；选项极性补「得到」",
+    "基准选项对错自动校验脚本仍未建；option_ranking 为相对契合度排序，不代表官方答案命中",
+    "复核 5 类 blocked 事件本地证据：除太阳巨门迁移会昌曲主外语/涉外（非留学逐条断法）外，兴趣/志向/专业方向/个人选择在飞星/钦天/三合本地卡中无可核逐条规则；5 类维持 blocked，study_abroad 备注补涉外信号指针",
+    "健康/寿元传统符号层开放：新增 symptom_tendency（体质症状取象）、longevity_risk（奴疾田+福德禄出科出重大劫数结构）、injury_accident（命迁疾子女外伤）三事件 partial；本体/识别/主题透镜同步放开门禁",
+    "规则表健康表扩写：§一附寿元/重大劫数结构（RC-xu3-ch4-02/04/15/16、RC-xu3-ch5-17、ch4-12/17、ch5-03）；§四并入飞星 vB 十四主星体质取象与 LOC-SKILL 三合/中州疾厄取象对照",
+    "选项排序健康标签由 blocked 改为 health_tag：健康/外伤/寿元项照常按类别与极性参与契合度排序，标注传统取象、非诊断、不定死亡时间",
+    "边界口径更新：健康/寿元不作医学诊断、不推定死亡年月；星曜身体取象不等于确诊部位或病种；剩余 blocked 仍为 major_direction/study_abroad/interest/goal/personal_choice"
+  ],
+  "known_failing_tests": [],
+  "remaining": [
+    {
+      "items": [
+        "T047",
+        "T048",
+        "T055",
+        "T056",
+        "T057",
+        "T059",
+        "T060",
+        "T061",
+        "T062"
+      ],
+      "next": "Obtain usable original passages for the remaining conditions in docs/SOURCE_PROVENANCE.md."
+    },
+    {
+      "items": [
+        "calendar reference coverage"
+      ],
+      "next": "Compare additional independent annual calendar tables and historical time conventions."
+    }
+  ],
+  "reproduce": {
+    "tests": ".venv/bin/python -m pytest -o addopts='' -q",
+    "full_daily": ".venv/bin/python tools/bench_horizon.py daily",
+    "full_hourly": ".venv/bin/python tools/bench_horizon.py hourly",
+    "coverage": ".venv/bin/python tools/coverage_report.py",
+    "examples": ".venv/bin/python tools/generate_audit_examples.py",
+    "source_package": ".venv/bin/python tools/package_source.py OUTPUT.zip",
+    "charts": ".venv/bin/python tools/gen_charts.py",
+    "topic_workload": ".venv/bin/python tools/bench_topic.py",
+    "import_benchmark": ".venv/bin/python tools/import_fate_bench.py --source ../04_第三方源码库_repos/fate-bench/data",
+    "sync_kb": ".venv/bin/python tools/sync_kb.py",
+    "benchmark_cases": ".venv/bin/python tools/bench_cases.py"
+  },
+  "baseline": "0.6.0",
+  "release_evidence": {
+    "archived_tests": 233,
+    "historical_tests": 127,
+    "targeted_legacy_entries": 21,
+    "independent_differential_cases": 388,
+    "benchmarked_slots": 379860,
+    "daily_core_seconds": 7.237,
+    "hourly_persistence_seconds": 208.748,
+    "hourly_persistence_change_percent": 0.04,
+    "phase_sample_seconds": 1.277,
+    "offline_verified_platform": "macOS ARM64, CPython 3.13.14",
+    "topic_natal_kernel_p50_ms": 0.000605,
+    "topic_slot_activation_p50_ms": 5.225,
+    "topic_range_query_p50_ms": 14.312,
+    "source_package_091": "Ziwei-Workbench-0.9.1.zip"
+  },
+  "workbench_010": {
+    "verified": [
+      "canonical topic record through report and evidence endpoints",
+      "run/profile and event/topic binding",
+      "lunar month and day refinements",
+      "Liang natal-Yin annual palace correction",
+      "D06/D12 proof-backed topic windows",
+      "P050 and Lu+Quan corroboration",
+      "Python wheel assets and native version alignment"
+    ],
+    "study_sources": "ziwei_e/data/source_catalog.json",
+    "benchmarks": [
+      "docs/benchmark-cases.json",
+      "docs/benchmark-answers.json",
+      "ziwei_e/data/benchmark/source-audit.json"
+    ],
+    "remaining": "docs/ACCURACY_010.md",
+    "tests": 270,
+    "mac_smoke": {
+      "slots": 52,
+      "restarted": true,
+      "gzip_roundtrip": true
+    },
+    "wheel": {
+      "knowledge_docs": 10,
+      "public_cases": 274
+    }
+  }
+}

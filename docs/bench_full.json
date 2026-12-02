@@ -1,0 +1,96 @@
+{
+  "env": {
+    "device": "macOS-26.7.1-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "python": "3.13.12",
+    "cpu_count": 10,
+    "lunar_python": "1.4.9"
+  },
+  "measurements": {
+    "A_cold_start": {
+      "chart_ms": 6.67,
+      "pipeline_init_ms": 5.36,
+      "peak_mb": 34.3,
+      "wall_s": 0.152,
+      "desc": "冷启动 + 命盘初始化 + Pipeline 初始化"
+    },
+    "B_layer_facts": {
+      "days": 29220,
+      "seconds": 10.288,
+      "peak_mb": 475.0,
+      "wall_s": 11.203,
+      "desc": "六层运限事实 × 29220 天"
+    },
+    "C_atom_rules": {
+      "days": 29220,
+      "rule_hits": 319886,
+      "seconds": 12.178,
+      "peak_mb": 475.6,
+      "wall_s": 12.868,
+      "desc": "原子规则 D01–D19 × 29220 天"
+    },
+    "D_composites": {
+      "days": 29220,
+      "combos": 18407,
+      "seconds": 13.037,
+      "peak_mb": 476.2,
+      "wall_s": 13.827,
+      "desc": "高阶组合推理 × 29220 天"
+    },
+    "E_time_proof": {
+      "days": 29220,
+      "proof_nodes": 2358489,
+      "seconds": 17.745,
+      "peak_mb": 476.4,
+      "wall_s": 18.548,
+      "desc": "时序关系 + 证明图 × 29220 天"
+    },
+    "F_interpretation": {
+      "days": 29220,
+      "seconds": 18.362,
+      "peak_mb": 476.3,
+      "wall_s": 19.172,
+      "desc": "结构化象义（十段式）流式 × 29220 天"
+    },
+    "F2_resident_all": {
+      "days": 29220,
+      "seconds": 24.747,
+      "peak_mb": 2935.6,
+      "note": "全驻留：供交互式短区间使用，80 年会超 1GB",
+      "wall_s": 28.875,
+      "desc": "结构化象义全驻留（代价记录，非推荐用法）"
+    },
+    "G_persist": {
+      "bytes": 27619132,
+      "mb": 26.34,
+      "days": 29220,
+      "seconds": 28.466,
+      "peak_mb": 476.9,
+      "wall_s": 29.386,
+      "desc": "序列化与持久化（gzip）"
+    },
+    "H_restore_query": {
+      "load_s": 3.956,
+      "query_us": 219.001,
+      "days": 0,
+      "peak_mb": 67.8,
+      "wall_s": 4.368,
+      "desc": "从磁盘恢复并查询（1000 次）"
+    },
+    "I_narrative": {
+      "seconds_for_1000": 0.0448,
+      "chars": 3267,
+      "peak_mb": 35.5,
+      "wall_s": 0.232,
+      "desc": "完整十段式报告生成（单日 ×1000）"
+    },
+    "J_hourly_80y": {
+      "hours": 350640,
+      "seconds": 78.06,
+      "mb": 61.63,
+      "peak_mb": 478.0,
+      "wall_s": 79.162,
+      "desc": "80 年逐时辰完整结构化输出（流式）"
+    }
+  }
+}

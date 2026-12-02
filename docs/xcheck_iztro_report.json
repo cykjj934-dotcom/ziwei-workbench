@@ -1,0 +1,16 @@
+{
+  "engine": "ziwei-engine 1.0.0",
+  "reference": "iztro (MIT) bySolar",
+  "cases": 388,
+  "checked": 388,
+  "tags": {
+    "random": 200,
+    "coverage": 120,
+    "leap": 24,
+    "boundary": 24,
+    "zi_early": 10,
+    "zi_late": 10
+  },
+  "mismatch_count": 0,
+  "mismatches": []
+}

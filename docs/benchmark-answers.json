@@ -1,0 +1,495 @@
+{
+  "source_sha256": "0b944ae3ddc92fbdf8ad1bf7d9a7a6c18a9b65302f552f611b38f935b8bd2d86",
+  "scope": "已导入的官方题目标签；含混合赛题，使用本命结构和选项文本；无日期标签、未作为独立盲测。",
+  "eligible": 53,
+  "attempted": 4,
+  "abstained": 49,
+  "correct": 0,
+  "attempted_accuracy": 0.0,
+  "all_case_exact_match": 0.0,
+  "excluded": {
+    "no_specific_event_label": 141,
+    "outside_official_output": 78,
+    "missing_options_or_abstract_only": 1,
+    "unusable_chart_input": 1
+  },
+  "results": [
+    {
+      "question_id": "hkjfma_2010_08",
+      "topic": "marriage",
+      "event_type": "relationship_establishment",
+      "choices": 5,
+      "answer": "A",
+      "baseline_choice": null,
+      "correct": null
+    },
+    {
+      "question_id": "hkjfma_2011_03",
+      "topic": "marriage",
+      "event_type": "relationship_establishment",
+      "choices": 5,
+      "answer": "C",
+      "baseline_choice": null,
+      "correct": null
+    },
+    {
+      "question_id": "hkjfma_2011_06",
+      "topic": "career",
+      "event_type": "study_state",
+      "choices": 5,
+      "answer": "E",
+      "baseline_choice": null,
+      "correct": null
+    },
+    {
+      "question_id": "hkjfma_2012_02",
+      "topic": "career",
+      "event_type": "study_state",
+      "choices": 4,
+      "answer": "B",
+      "baseline_choice": null,
+      "correct": null
+    },
+    {
+      "question_id": "hkjfma_2012_03",
+      "topic": "marriage",
+      "event_type": "relationship_change",
+      "choices": 4,
+      "answer": "C",
+      "baseline_choice": null,
+      "correct": null
+    },
+    {
+      "question_id": "hkjfma_2012_04",
+      "topic": "wealth",
+      "event_type": "income",
+      "choices": 4,
+      "answer": "B",
+      "baseline_choice": null,
+      "correct": null
+    },
+    {
+      "question_id": "hkjfma_2012_08",
+      "topic": "career",
+      "event_type": "study_state",
+      "choices": 4,
+      "answer": "A",
+      "baseline_choice": null,
+      "correct": null
+    },
+    {
+      "question_id": "hkjfma_2012_15",
+      "topic": "marriage",
+      "event_type": "relationship_change",
+      "choices": 4,
+      "answer": "D",
+      "baseline_choice": null,
+      "correct": null
+    },
+    {
+      "question_id": "hkjfma_2013_02",
+      "topic": "career",
+      "event_type": "study_state",
+      "choices": 4,
+      "answer": "A",
+      "baseline_choice": null,
+      "correct": null
+    },
+    {
+      "question_id": "hkjfma_2018_06",
+      "topic": "wealth",
+      "event_type": "income",
+      "choices": 4,
+      "answer": "D",
+      "baseline_choice": null,
+      "correct": null
+    },
+    {
+      "question_id": "hkjfma_2018_16",
+      "topic": "career",
+      "event_type": "study_state",
+      "choices": 4,
+      "answer": "B",
+      "baseline_choice": null,
+      "correct": null
+    },
+    {
+      "question_id": "hkjfma_2018_27",
+      "topic": "career",
+      "event_type": "study_state",
+      "choices": 4,
+      "answer": "B",
+      "baseline_choice": null,
+      "correct": null
+    },
+    {
+      "question_id": "hkjfma_2018_33",
+      "topic": "career",
+      "event_type": "study_state",
+      "choices": 4,
+      "answer": "A",
+      "baseline_choice": null,
+      "correct": null
+    },
+    {
+      "question_id": "hkjfma_2026_01",
+      "topic": "career",
+      "event_type": "study_state",
+      "choices": 4,
+      "answer": "B",
+      "baseline_choice": "D",
+      "correct": false
+    },
+    {
+      "question_id": "hkjfma_2026_06",
+      "topic": "marriage",
+      "event_type": "relationship_change",
+      "choices": 4,
+      "answer": "C",
+      "baseline_choice": null,
+      "correct": null
+    },
+    {
+      "question_id": "hkjfma_2026_07",
+      "topic": "marriage",
+      "event_type": "relationship_change",
+      "choices": 4,
+      "answer": "C",
+      "baseline_choice": null,
+      "correct": null
+    },
+    {
+      "question_id": "hkjfma_2026_08",
+      "topic": "career",
+      "event_type": "study_state",
+      "choices": 4,
+      "answer": "A",
+      "baseline_choice": null,
+      "correct": null
+    },
+    {
+      "question_id": "hkjfma_2026_23",
+      "topic": "marriage",
+      "event_type": "relationship_establishment",
+      "choices": 4,
+      "answer": "A",
+      "baseline_choice": null,
+      "correct": null
+    },
+    {
+      "question_id": "hkjfma_2026_25",
+      "topic": "career",
+      "event_type": "study_state",
+      "choices": 4,
+      "answer": "D",
+      "baseline_choice": null,
+      "correct": null
+    },
+    {
+      "question_id": "hkjfma_2026_26",
+      "topic": "marriage",
+      "event_type": "relationship_establishment",
+      "choices": 4,
+      "answer": "B",
+      "baseline_choice": null,
+      "correct": null
+    },
+    {
+      "question_id": "hkjfma_2026_28",
+      "topic": "wealth",
+      "event_type": "income",
+      "choices": 4,
+      "answer": "B",
+      "baseline_choice": null,
+      "correct": null
+    },
+    {
+      "question_id": "hkjfma_2026_34",
+      "topic": "career",
+      "event_type": "study_state",
+      "choices": 4,
+      "answer": "C",
+      "baseline_choice": null,
+      "correct": null
+    },
+    {
+      "question_id": "hkjfma_2026_37",
+      "topic": "marriage",
+      "event_type": "relationship_change",
+      "choices": 4,
+      "answer": "A",
+      "baseline_choice": null,
+      "correct": null
+    },
+    {
+      "question_id": "mlb_ftb_0002",
+      "topic": "marriage",
+      "event_type": "relationship_establishment",
+      "choices": 4,
+      "answer": "C",
+      "baseline_choice": null,
+      "correct": null
+    },
+    {
+      "question_id": "mlb_ftb_0006",
+      "topic": "career",
+      "event_type": "study_state",
+      "choices": 4,
+      "answer": "B",
+      "baseline_choice": null,
+      "correct": null
+    },
+    {
+      "question_id": "mlb_ftb_0007",
+      "topic": "marriage",
+      "event_type": "relationship_establishment",
+      "choices": 4,
+      "answer": "B",
+      "baseline_choice": null,
+      "correct": null
+    },
+    {
+      "question_id": "mlb_ftb_0018",
+      "topic": "marriage",
+      "event_type": "relationship_change",
+      "choices": 4,
+      "answer": "B",
+      "baseline_choice": null,
+      "correct": null
+    },
+    {
+      "question_id": "mlb_ftb_0022",
+      "topic": "marriage",
+      "event_type": "relationship_establishment",
+      "choices": 4,
+      "answer": "B",
+      "baseline_choice": null,
+      "correct": null
+    },
+    {
+      "question_id": "mlb_ftb_0025",
+      "topic": "career",
+      "event_type": "study_state",
+      "choices": 4,
+      "answer": "B",
+      "baseline_choice": null,
+      "correct": null
+    },
+    {
+      "question_id": "mlb_ftb_0027",
+      "topic": "career",
+      "event_type": "study_state",
+      "choices": 4,
+      "answer": "D",
+      "baseline_choice": null,
+      "correct": null
+    },
+    {
+      "question_id": "mlb_ftb_0034",
+      "topic": "marriage",
+      "event_type": "relationship_establishment",
+      "choices": 4,
+      "answer": "C",
+      "baseline_choice": null,
+      "correct": null
+    },
+    {
+      "question_id": "mlb_ftb_0051",
+      "topic": "marriage",
+      "event_type": "relationship_establishment",
+      "choices": 4,
+      "answer": "D",
+      "baseline_choice": null,
+      "correct": null
+    },
+    {
+      "question_id": "mlb_ftb_0053",
+      "topic": "wealth",
+      "event_type": "income",
+      "choices": 4,
+      "answer": "C",
+      "baseline_choice": null,
+      "correct": null
+    },
+    {
+      "question_id": "mlb_ftb_0057",
+      "topic": "career",
+      "event_type": "study_state",
+      "choices": 4,
+      "answer": "A",
+      "baseline_choice": null,
+      "correct": null
+    },
+    {
+      "question_id": "mlb_ftb_0063",
+      "topic": "marriage",
+      "event_type": "relationship_establishment",
+      "choices": 4,
+      "answer": "C",
+      "baseline_choice": null,
+      "correct": null
+    },
+    {
+      "question_id": "mlb_ftb_0067",
+      "topic": "wealth",
+      "event_type": "asset",
+      "choices": 4,
+      "answer": "A",
+      "baseline_choice": null,
+      "correct": null
+    },
+    {
+      "question_id": "mlb_ftb_0068",
+      "topic": "career",
+      "event_type": "employment",
+      "choices": 4,
+      "answer": "C",
+      "baseline_choice": null,
+      "correct": null
+    },
+    {
+      "question_id": "mlb_ftb_0069",
+      "topic": "wealth",
+      "event_type": "asset",
+      "choices": 4,
+      "answer": "C",
+      "baseline_choice": null,
+      "correct": null
+    },
+    {
+      "question_id": "mlb_ftb_0072",
+      "topic": "career",
+      "event_type": "study_state",
+      "choices": 4,
+      "answer": "D",
+      "baseline_choice": null,
+      "correct": null
+    },
+    {
+      "question_id": "mlb_ftb_0073",
+      "topic": "marriage",
+      "event_type": "contact",
+      "choices": 4,
+      "answer": "C",
+      "baseline_choice": null,
+      "correct": null
+    },
+    {
+      "question_id": "mlb_ftb_0076",
+      "topic": "marriage",
+      "event_type": "relationship_establishment",
+      "choices": 4,
+      "answer": "C",
+      "baseline_choice": null,
+      "correct": null
+    },
+    {
+      "question_id": "mlb_ftb_0077",
+      "topic": "marriage",
+      "event_type": "relationship_establishment",
+      "choices": 4,
+      "answer": "C",
+      "baseline_choice": null,
+      "correct": null
+    },
+    {
+      "question_id": "mlb_ftb_0092",
+      "topic": "marriage",
+      "event_type": "relationship_establishment",
+      "choices": 4,
+      "answer": "A",
+      "baseline_choice": "D",
+      "correct": false
+    },
+    {
+      "question_id": "mlb_ftb_0095",
+      "topic": "wealth",
+      "event_type": "expense",
+      "choices": 4,
+      "answer": "C",
+      "baseline_choice": null,
+      "correct": null
+    },
+    {
+      "question_id": "mlb_ftb_0097",
+      "topic": "marriage",
+      "event_type": "relationship_establishment",
+      "choices": 4,
+      "answer": "A",
+      "baseline_choice": null,
+      "correct": null
+    },
+    {
+      "question_id": "mlb_ftb_0101",
+      "topic": "marriage",
+      "event_type": "relationship_establishment",
+      "choices": 4,
+      "answer": "B",
+      "baseline_choice": null,
+      "correct": null
+    },
+    {
+      "question_id": "mlb_ftb_0102",
+      "topic": "marriage",
+      "event_type": "relationship_establishment",
+      "choices": 4,
+      "answer": "A",
+      "baseline_choice": "D",
+      "correct": false
+    },
+    {
+      "question_id": "mlb_ftb_0104",
+      "topic": "wealth",
+      "event_type": "asset",
+      "choices": 4,
+      "answer": "B",
+      "baseline_choice": "D",
+      "correct": false
+    },
+    {
+      "question_id": "mlb_ftb_0106",
+      "topic": "marriage",
+      "event_type": "relationship_change",
+      "choices": 4,
+      "answer": "B",
+      "baseline_choice": null,
+      "correct": null
+    },
+    {
+      "question_id": "mlb_ftb_0107",
+      "topic": "marriage",
+      "event_type": "relationship_change",
+      "choices": 4,
+      "answer": "A",
+      "baseline_choice": null,
+      "correct": null
+    },
+    {
+      "question_id": "mlb_ftb_0108",
+      "topic": "marriage",
+      "event_type": "meet",
+      "choices": 4,
+      "answer": "B",
+      "baseline_choice": null,
+      "correct": null
+    },
+    {
+      "question_id": "mlb_ftb_0110",
+      "topic": "marriage",
+      "event_type": "relationship_change",
+      "choices": 4,
+      "answer": "B",
+      "baseline_choice": null,
+      "correct": null
+    },
+    {
+      "question_id": "mlb_ftb_0115",
+      "topic": "career",
+      "event_type": "study_state",
+      "choices": 4,
+      "answer": "D",
+      "baseline_choice": null,
+      "correct": null
+    }
+  ]
+}

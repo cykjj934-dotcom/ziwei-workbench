@@ -1,0 +1,5134 @@
+{
+  "profile": "synthetic",
+  "note": "符号核为确定性证据结构；输出是象义候选与条件，不是现实事件断言。",
+  "topics": [
+    {
+      "topic_id": "wealth",
+      "lens": {
+        "topic_id": "wealth",
+        "label": "财运",
+        "primary": {
+          "branch": "丑",
+          "job": "财帛"
+        },
+        "secondary_taiji": [
+          {
+            "branch": "巳",
+            "job": "命宫",
+            "roles": [
+              "体宫",
+              "六内",
+              "六亲"
+            ]
+          },
+          {
+            "branch": "丑",
+            "job": "财帛",
+            "roles": [
+              "用宫",
+              "六内",
+              "六事"
+            ]
+          }
+        ],
+        "use_palaces": [
+          {
+            "branch": "申",
+            "job": "田宅",
+            "roles": [
+              "体宫",
+              "六内",
+              "六事"
+            ]
+          },
+          {
+            "branch": "未",
+            "job": "福德",
+            "roles": [
+              "体宫",
+              "六内",
+              "六事"
+            ]
+          },
+          {
+            "branch": "巳",
+            "job": "命宫",
+            "roles": [
+              "体宫",
+              "六内",
+              "六亲"
+            ]
+          }
+        ],
+        "paired_palaces": [],
+        "palace_names": {
+          "巳": "命宫",
+          "辰": "兄弟",
+          "卯": "夫妻",
+          "寅": "子女",
+          "丑": "财帛",
+          "子": "疾厄",
+          "亥": "迁移",
+          "戌": "仆役",
+          "酉": "官禄",
+          "申": "田宅",
+          "未": "福德",
+          "午": "父母"
+        },
+        "contextual_roles": {
+          "子": [
+            "体宫",
+            "六内",
+            "六事"
+          ],
+          "丑": [
+            "用宫",
+            "六内",
+            "六事"
+          ],
+          "寅": [
+            "用宫",
+            "六外",
+            "六亲"
+          ],
+          "卯": [
+            "体宫",
+            "六外",
+            "六亲"
+          ],
+          "辰": [
+            "用宫",
+            "六外",
+            "六亲"
+          ],
+          "巳": [
+            "体宫",
+            "六内",
+            "六亲"
+          ],
+          "午": [
+            "体宫",
+            "六外",
+            "六亲"
+          ],
+          "未": [
+            "体宫",
+            "六内",
+            "六事"
+          ],
+          "申": [
+            "体宫",
+            "六内",
+            "六事"
+          ],
+          "酉": [
+            "用宫",
+            "六内",
+            "六事"
+          ],
+          "戌": [
+            "用宫",
+            "六外",
+            "六亲"
+          ],
+          "亥": [
+            "用宫",
+            "六外",
+            "六事"
+          ]
+        },
+        "applicable_school": "shared",
+        "supporting_doctrine": [
+          "qintian 02-taiji（A01/A03 f02 立太极/中太极）",
+          "qintian verified-supplements §四（六体/六用/六亲/六事分组）"
+        ],
+        "excluded": [
+          "忌入内/外宫的收藏解须按六内六外口径，不单列吉凶分数。"
+        ]
+      },
+      "counts": {
+        "科": 7,
+        "禄": 5,
+        "权": 5,
+        "忌": 6,
+        "distinct_paths": 12,
+        "detached_use_links": 9
+      },
+      "count_basis": "仅统计主题域内独立起飞宫与路径条数；路径重叠同一关系不重复计；不换算为概率或轻重等级。",
+      "positive_proofs": [
+        {
+          "structure_id": "E1-0",
+          "title": "用歸於體",
+          "why_applies": "用宮之象回到主太極體宮，符合「用歸於體」的梁氏前提。",
+          "premises": [
+            {
+              "node_id": "flight-12",
+              "hop": {
+                "source": "未",
+                "stem": "己",
+                "hua": "禄",
+                "star": "武曲",
+                "target": "丑",
+                "self": false,
+                "vis_self": true,
+                "role": "use",
+                "source_job": "福德",
+                "target_job": "财帛",
+                "opposite": "未"
+              },
+              "role": "use→body"
+            }
+          ],
+          "relevant_paths": [
+            {
+              "kind": "追禄",
+              "start": "未",
+              "start_job": "福德",
+              "linkage": "use_to_body",
+              "path": [
+                "未",
+                "丑"
+              ],
+              "stars": [
+                "武曲"
+              ],
+              "steps": [
+                {
+                  "source": "未",
+                  "stem": "己",
+                  "hua": "禄",
+                  "star": "武曲",
+                  "target": "丑",
+                  "self": false,
+                  "vis_self": true
+                }
+              ],
+              "termination": "断链（无符合条件的续化）",
+              "note": "",
+              "termination_code": "no_matching_hop",
+              "truncated": false,
+              "requested_degree": null,
+              "degree_reached": false
+            }
+          ],
+          "excluded_paths": [
+            "禄转忌@财帛（主题域外，排除）",
+            "追忌@财帛（主题域外，排除）",
+            "追禄@财帛（主题域外，排除）",
+            "禄转忌@田宅（主题域外，排除）",
+            "追忌@田宅（主题域外，排除）",
+            "追禄@田宅（主题域外，排除）",
+            "禄转忌@命宫（主题域外，排除）",
+            "追忌@命宫（主题域外，排除）",
+            "追禄@命宫（主题域外，排除）"
+          ],
+          "exceptions": [],
+          "missing_conditions": [
+            "追权续转未取得可核前提，本结构不含追权链。"
+          ],
+          "why_not": [
+            {
+              "condition": "liang_family_permitted",
+              "satisfied": true,
+              "detail": "配置放行 liang 家族"
+            },
+            {
+              "condition": "hop_node_bound",
+              "satisfied": true,
+              "detail": "用宮飞化节点已绑定"
+            }
+          ],
+          "sources": [
+            "梁若瑜 hot_195757（用歸於體）"
+          ]
+        },
+        {
+          "structure_id": "E1-1",
+          "title": "用歸於體",
+          "why_applies": "用宮之象回到主太極體宮，符合「用歸於體」的梁氏前提。",
+          "premises": [
+            {
+              "node_id": "flight-13",
+              "hop": {
+                "source": "未",
+                "stem": "己",
+                "hua": "权",
+                "star": "贪狼",
+                "target": "丑",
+                "self": false,
+                "vis_self": true,
+                "role": "use",
+                "source_job": "福德",
+                "target_job": "财帛",
+                "opposite": "未"
+              },
+              "role": "use→body"
+            }
+          ],
+          "relevant_paths": [
+            {
+              "kind": "追禄",
+              "start": "未",
+              "start_job": "福德",
+              "linkage": "use_to_body",
+              "path": [
+                "未",
+                "丑"
+              ],
+              "stars": [
+                "武曲"
+              ],
+              "steps": [
+                {
+                  "source": "未",
+                  "stem": "己",
+                  "hua": "禄",
+                  "star": "武曲",
+                  "target": "丑",
+                  "self": false,
+                  "vis_self": true
+                }
+              ],
+              "termination": "断链（无符合条件的续化）",
+              "note": "",
+              "termination_code": "no_matching_hop",
+              "truncated": false,
+              "requested_degree": null,
+              "degree_reached": false
+            }
+          ],
+          "excluded_paths": [
+            "禄转忌@财帛（主题域外，排除）",
+            "追忌@财帛（主题域外，排除）",
+            "追禄@财帛（主题域外，排除）",
+            "禄转忌@田宅（主题域外，排除）",
+            "追忌@田宅（主题域外，排除）",
+            "追禄@田宅（主题域外，排除）",
+            "禄转忌@命宫（主题域外，排除）",
+            "追忌@命宫（主题域外，排除）",
+            "追禄@命宫（主题域外，排除）"
+          ],
+          "exceptions": [],
+          "missing_conditions": [
+            "追权续转未取得可核前提，本结构不含追权链。"
+          ],
+          "why_not": [
+            {
+              "condition": "liang_family_permitted",
+              "satisfied": true,
+              "detail": "配置放行 liang 家族"
+            },
+            {
+              "condition": "hop_node_bound",
+              "satisfied": true,
+              "detail": "用宮飞化节点已绑定"
+            }
+          ],
+          "sources": [
+            "梁若瑜 hot_195757（用歸於體）"
+          ]
+        },
+        {
+          "structure_id": "E1-2",
+          "title": "用歸於體",
+          "why_applies": "用宮之象回到主太極體宮，符合「用歸於體」的梁氏前提。",
+          "premises": [
+            {
+              "node_id": "flight-17",
+              "hop": {
+                "source": "申",
+                "stem": "庚",
+                "hua": "权",
+                "star": "武曲",
+                "target": "丑",
+                "self": false,
+                "vis_self": false,
+                "role": "use",
+                "source_job": "田宅",
+                "target_job": "财帛",
+                "opposite": "未"
+              },
+              "role": "use→body"
+            }
+          ],
+          "relevant_paths": [
+            {
+              "kind": "追禄",
+              "start": "未",
+              "start_job": "福德",
+              "linkage": "use_to_body",
+              "path": [
+                "未",
+                "丑"
+              ],
+              "stars": [
+                "武曲"
+              ],
+              "steps": [
+                {
+                  "source": "未",
+                  "stem": "己",
+                  "hua": "禄",
+                  "star": "武曲",
+                  "target": "丑",
+                  "self": false,
+                  "vis_self": true
+                }
+              ],
+              "termination": "断链（无符合条件的续化）",
+              "note": "",
+              "termination_code": "no_matching_hop",
+              "truncated": false,
+              "requested_degree": null,
+              "degree_reached": false
+            }
+          ],
+          "excluded_paths": [
+            "禄转忌@财帛（主题域外，排除）",
+            "追忌@财帛（主题域外，排除）",
+            "追禄@财帛（主题域外，排除）",
+            "禄转忌@田宅（主题域外，排除）",
+            "追忌@田宅（主题域外，排除）",
+            "追禄@田宅（主题域外，排除）",
+            "禄转忌@命宫（主题域外，排除）",
+            "追忌@命宫（主题域外，排除）",
+            "追禄@命宫（主题域外，排除）"
+          ],
+          "exceptions": [],
+          "missing_conditions": [
+            "追权续转未取得可核前提，本结构不含追权链。"
+          ],
+          "why_not": [
+            {
+              "condition": "liang_family_permitted",
+              "satisfied": true,
+              "detail": "配置放行 liang 家族"
+            },
+            {
+              "condition": "hop_node_bound",
+              "satisfied": true,
+              "detail": "用宮飞化节点已绑定"
+            }
+          ],
+          "sources": [
+            "梁若瑜 hot_195757（用歸於體）"
+          ]
+        }
+      ],
+      "negative_proofs": [
+        {
+          "structure_id": "N-detach-巳-禄",
+          "title": "用離體（反证）",
+          "why_applies": "用宮飞化未回到主題太極，按「用不離體」不计入主題正向结构。",
+          "premises": [
+            {
+              "hop": {
+                "source": "巳",
+                "stem": "丁",
+                "hua": "禄",
+                "star": "太阴",
+                "target": "子",
+                "self": false,
+                "vis_self": false,
+                "role": "use",
+                "source_job": "命宫",
+                "target_job": "疾厄",
+                "opposite": "午"
+              }
+            }
+          ],
+          "relevant_paths": [],
+          "excluded_paths": [],
+          "exceptions": [],
+          "missing_conditions": [
+            "若该用宫在其他主题下成为体宫，需在该主题透镜下重新评估。"
+          ],
+          "why_not": [
+            {
+              "condition": "returns_to_body",
+              "satisfied": false,
+              "detail": "用宮落点不在主题太極域内"
+            }
+          ],
+          "sources": [
+            "梁若瑜 hot_195757（用不離體）"
+          ]
+        },
+        {
+          "structure_id": "N-detach-巳-权",
+          "title": "用離體（反证）",
+          "why_applies": "用宮飞化未回到主題太極，按「用不離體」不计入主題正向结构。",
+          "premises": [
+            {
+              "hop": {
+                "source": "巳",
+                "stem": "丁",
+                "hua": "权",
+                "star": "天同",
+                "target": "子",
+                "self": false,
+                "vis_self": false,
+                "role": "use",
+                "source_job": "命宫",
+                "target_job": "疾厄",
+                "opposite": "午"
+              }
+            }
+          ],
+          "relevant_paths": [],
+          "excluded_paths": [],
+          "exceptions": [],
+          "missing_conditions": [
+            "若该用宫在其他主题下成为体宫，需在该主题透镜下重新评估。"
+          ],
+          "why_not": [
+            {
+              "condition": "returns_to_body",
+              "satisfied": false,
+              "detail": "用宮落点不在主题太極域内"
+            }
+          ],
+          "sources": [
+            "梁若瑜 hot_195757（用不離體）"
+          ]
+        },
+        {
+          "structure_id": "N-detach-巳-科",
+          "title": "用離體（反证）",
+          "why_applies": "用宮飞化未回到主題太極，按「用不離體」不计入主題正向结构。",
+          "premises": [
+            {
+              "hop": {
+                "source": "巳",
+                "stem": "丁",
+                "hua": "科",
+                "star": "天机",
+                "target": "辰",
+                "self": false,
+                "vis_self": false,
+                "role": "use",
+                "source_job": "命宫",
+                "target_job": "兄弟",
+                "opposite": "戌"
+              }
+            }
+          ],
+          "relevant_paths": [],
+          "excluded_paths": [],
+          "exceptions": [],
+          "missing_conditions": [
+            "若该用宫在其他主题下成为体宫，需在该主题透镜下重新评估。"
+          ],
+          "why_not": [
+            {
+              "condition": "returns_to_body",
+              "satisfied": false,
+              "detail": "用宮落点不在主题太極域内"
+            }
+          ],
+          "sources": [
+            "梁若瑜 hot_195757（用不離體）"
+          ]
+        },
+        {
+          "structure_id": "N-detach-巳-忌",
+          "title": "用離體（反证）",
+          "why_applies": "用宮飞化未回到主題太極，按「用不離體」不计入主題正向结构。",
+          "premises": [
+            {
+              "hop": {
+                "source": "巳",
+                "stem": "丁",
+                "hua": "忌",
+                "star": "巨门",
+                "target": "寅",
+                "self": false,
+                "vis_self": false,
+                "role": "use",
+                "source_job": "命宫",
+                "target_job": "子女",
+                "opposite": "申"
+              }
+            }
+          ],
+          "relevant_paths": [],
+          "excluded_paths": [],
+          "exceptions": [],
+          "missing_conditions": [
+            "若该用宫在其他主题下成为体宫，需在该主题透镜下重新评估。"
+          ],
+          "why_not": [
+            {
+              "condition": "returns_to_body",
+              "satisfied": false,
+              "detail": "用宮落点不在主题太極域内"
+            }
+          ],
+          "sources": [
+            "梁若瑜 hot_195757（用不離體）"
+          ]
+        },
+        {
+          "structure_id": "N-detach-未-科",
+          "title": "用離體（反证）",
+          "why_applies": "用宮飞化未回到主題太極，按「用不離體」不计入主題正向结构。",
+          "premises": [
+            {
+              "hop": {
+                "source": "未",
+                "stem": "己",
+                "hua": "科",
+                "star": "天梁",
+                "target": "辰",
+                "self": false,
+                "vis_self": false,
+                "role": "use",
+                "source_job": "福德",
+                "target_job": "兄弟",
+                "opposite": "戌"
+              }
+            }
+          ],
+          "relevant_paths": [],
+          "excluded_paths": [],
+          "exceptions": [],
+          "missing_conditions": [
+            "若该用宫在其他主题下成为体宫，需在该主题透镜下重新评估。"
+          ],
+          "why_not": [
+            {
+              "condition": "returns_to_body",
+              "satisfied": false,
+              "detail": "用宮落点不在主题太極域内"
+            }
+          ],
+          "sources": [
+            "梁若瑜 hot_195757（用不離體）"
+          ]
+        },
+        {
+          "structure_id": "N-detach-未-忌",
+          "title": "用離體（反证）",
+          "why_applies": "用宮飞化未回到主題太極，按「用不離體」不计入主題正向结构。",
+          "premises": [
+            {
+              "hop": {
+                "source": "未",
+                "stem": "己",
+                "hua": "忌",
+                "star": "文曲",
+                "target": "亥",
+                "self": false,
+                "vis_self": false,
+                "role": "use",
+                "source_job": "福德",
+                "target_job": "迁移",
+                "opposite": "巳"
+              }
+            }
+          ],
+          "relevant_paths": [],
+          "excluded_paths": [],
+          "exceptions": [],
+          "missing_conditions": [
+            "若该用宫在其他主题下成为体宫，需在该主题透镜下重新评估。"
+          ],
+          "why_not": [
+            {
+              "condition": "returns_to_body",
+              "satisfied": false,
+              "detail": "用宮落点不在主题太極域内"
+            }
+          ],
+          "sources": [
+            "梁若瑜 hot_195757（用不離體）"
+          ]
+        },
+        {
+          "structure_id": "N-detach-申-禄",
+          "title": "用離體（反证）",
+          "why_applies": "用宮飞化未回到主題太極，按「用不離體」不计入主題正向结构。",
+          "premises": [
+            {
+              "hop": {
+                "source": "申",
+                "stem": "庚",
+                "hua": "禄",
+                "star": "太阳",
+                "target": "寅",
+                "self": false,
+                "vis_self": true,
+                "role": "use",
+                "source_job": "田宅",
+                "target_job": "子女",
+                "opposite": "申"
+              }
+            }
+          ],
+          "relevant_paths": [],
+          "excluded_paths": [],
+          "exceptions": [],
+          "missing_conditions": [
+            "若该用宫在其他主题下成为体宫，需在该主题透镜下重新评估。"
+          ],
+          "why_not": [
+            {
+              "condition": "returns_to_body",
+              "satisfied": false,
+              "detail": "用宮落点不在主题太極域内"
+            }
+          ],
+          "sources": [
+            "梁若瑜 hot_195757（用不離體）"
+          ]
+        },
+        {
+          "structure_id": "N-detach-申-科",
+          "title": "用離體（反证）",
+          "why_applies": "用宮飞化未回到主題太極，按「用不離體」不计入主題正向结构。",
+          "premises": [
+            {
+              "hop": {
+                "source": "申",
+                "stem": "庚",
+                "hua": "科",
+                "star": "太阴",
+                "target": "子",
+                "self": false,
+                "vis_self": false,
+                "role": "use",
+                "source_job": "田宅",
+                "target_job": "疾厄",
+                "opposite": "午"
+              }
+            }
+          ],
+          "relevant_paths": [],
+          "excluded_paths": [],
+          "exceptions": [],
+          "missing_conditions": [
+            "若该用宫在其他主题下成为体宫，需在该主题透镜下重新评估。"
+          ],
+          "why_not": [
+            {
+              "condition": "returns_to_body",
+              "satisfied": false,
+              "detail": "用宮落点不在主题太極域内"
+            }
+          ],
+          "sources": [
+            "梁若瑜 hot_195757（用不離體）"
+          ]
+        },
+        {
+          "structure_id": "N-detach-申-忌",
+          "title": "用離體（反证）",
+          "why_applies": "用宮飞化未回到主題太極，按「用不離體」不计入主題正向结构。",
+          "premises": [
+            {
+              "hop": {
+                "source": "申",
+                "stem": "庚",
+                "hua": "忌",
+                "star": "天同",
+                "target": "子",
+                "self": false,
+                "vis_self": false,
+                "role": "use",
+                "source_job": "田宅",
+                "target_job": "疾厄",
+                "opposite": "午"
+              }
+            }
+          ],
+          "relevant_paths": [],
+          "excluded_paths": [],
+          "exceptions": [],
+          "missing_conditions": [
+            "若该用宫在其他主题下成为体宫，需在该主题透镜下重新评估。"
+          ],
+          "why_not": [
+            {
+              "condition": "returns_to_body",
+              "satisfied": false,
+              "detail": "用宮落点不在主题太極域内"
+            }
+          ],
+          "sources": [
+            "梁若瑜 hot_195757（用不離體）"
+          ]
+        }
+      ],
+      "unresolved": [
+        {
+          "structure": "E3-辰-禄",
+          "reason": "single_origin",
+          "detail": "独立来源不足两个，不构成会同"
+        },
+        {
+          "structure": "E3-辰-权",
+          "reason": "single_origin",
+          "detail": "独立来源不足两个，不构成会同"
+        },
+        {
+          "structure": "E3-巳-权",
+          "reason": "single_origin",
+          "detail": "独立来源不足两个，不构成会同"
+        },
+        {
+          "structure": "E3-子-禄",
+          "reason": "single_origin",
+          "detail": "独立来源不足两个，不构成会同"
+        },
+        {
+          "structure": "E3-子-权",
+          "reason": "single_origin",
+          "detail": "独立来源不足两个，不构成会同"
+        },
+        {
+          "structure": "E3-子-科",
+          "reason": "single_origin",
+          "detail": "独立来源不足两个，不构成会同"
+        },
+        {
+          "structure": "E3-寅-忌",
+          "reason": "single_origin",
+          "detail": "独立来源不足两个，不构成会同"
+        },
+        {
+          "structure": "E3-寅-禄",
+          "reason": "single_origin",
+          "detail": "独立来源不足两个，不构成会同"
+        },
+        {
+          "structure": "E3-亥-忌",
+          "reason": "single_origin",
+          "detail": "独立来源不足两个，不构成会同"
+        },
+        {
+          "path": "追禄",
+          "code": "no_matching_hop",
+          "reason": "化星不在盘或无符合条件续化，链条终止"
+        },
+        {
+          "path": "追禄",
+          "code": "no_matching_hop",
+          "reason": "化星不在盘或无符合条件续化，链条终止"
+        },
+        {
+          "path": "追禄",
+          "code": "no_matching_hop",
+          "reason": "化星不在盘或无符合条件续化，链条终止"
+        },
+        {
+          "path": "追禄",
+          "code": "no_matching_hop",
+          "reason": "化星不在盘或无符合条件续化，链条终止"
+        }
+      ],
+      "school_audit": [
+        {
+          "family": "engine",
+          "kind": "shared",
+          "label": "共用结构（不随流派设置关闭）",
+          "permitted": true,
+          "note": ""
+        },
+        {
+          "family": "xu",
+          "kind": "school_specific",
+          "label": "徐氏飞宫专属",
+          "permitted": true,
+          "note": ""
+        },
+        {
+          "family": "liang",
+          "kind": "school_specific",
+          "label": "梁氏飞星专属",
+          "permitted": true,
+          "note": ""
+        },
+        {
+          "family": "qipu",
+          "kind": "school_specific",
+          "label": "忌星棋谱结构（二手资料可计算子集）",
+          "permitted": false,
+          "note": ""
+        },
+        {
+          "family": "cai",
+          "kind": "school_specific",
+          "label": "蔡氏钦天四化结构",
+          "permitted": false,
+          "note": "部分结构算子已实现（T049–T053）；高阶秘仪 T061 正文未取得，保持 blocked。"
+        },
+        {
+          "family": "he_luo",
+          "kind": "school_specific",
+          "label": "河洛理数结构（待证子集）",
+          "permitted": false,
+          "note": "待证子集（T059/T060 partial）；理数应用缺可核原典，不展开断法。"
+        },
+        {
+          "family": "zhongzhou",
+          "kind": "school_specific",
+          "label": "中州派排盘口径",
+          "permitted": false,
+          "note": ""
+        },
+        {
+          "family": "beipai",
+          "kind": "school_specific",
+          "label": "北派自化结构",
+          "permitted": false,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "topic_id": "marriage",
+      "lens": {
+        "topic_id": "marriage",
+        "label": "婚姻对待",
+        "primary": {
+          "branch": "卯",
+          "job": "夫妻"
+        },
+        "secondary_taiji": [
+          {
+            "branch": "巳",
+            "job": "命宫",
+            "roles": [
+              "体宫",
+              "六内",
+              "六亲"
+            ]
+          },
+          {
+            "branch": "卯",
+            "job": "夫妻",
+            "roles": [
+              "体宫",
+              "六外",
+              "六亲"
+            ]
+          }
+        ],
+        "use_palaces": [
+          {
+            "branch": "丑",
+            "job": "财帛",
+            "roles": [
+              "用宫",
+              "六内",
+              "六事"
+            ]
+          }
+        ],
+        "paired_palaces": [],
+        "palace_names": {
+          "巳": "命宫",
+          "辰": "兄弟",
+          "卯": "夫妻",
+          "寅": "子女",
+          "丑": "财帛",
+          "子": "疾厄",
+          "亥": "迁移",
+          "戌": "仆役",
+          "酉": "官禄",
+          "申": "田宅",
+          "未": "福德",
+          "午": "父母"
+        },
+        "contextual_roles": {
+          "子": [
+            "体宫",
+            "六内",
+            "六事"
+          ],
+          "丑": [
+            "用宫",
+            "六内",
+            "六事"
+          ],
+          "寅": [
+            "用宫",
+            "六外",
+            "六亲"
+          ],
+          "卯": [
+            "体宫",
+            "六外",
+            "六亲"
+          ],
+          "辰": [
+            "用宫",
+            "六外",
+            "六亲"
+          ],
+          "巳": [
+            "体宫",
+            "六内",
+            "六亲"
+          ],
+          "午": [
+            "体宫",
+            "六外",
+            "六亲"
+          ],
+          "未": [
+            "体宫",
+            "六内",
+            "六事"
+          ],
+          "申": [
+            "体宫",
+            "六内",
+            "六事"
+          ],
+          "酉": [
+            "用宫",
+            "六内",
+            "六事"
+          ],
+          "戌": [
+            "用宫",
+            "六外",
+            "六亲"
+          ],
+          "亥": [
+            "用宫",
+            "六外",
+            "六事"
+          ]
+        },
+        "applicable_school": "shared",
+        "supporting_doctrine": [
+          "qintian 07-hidden-palace（配宫与隐藏义）"
+        ],
+        "excluded": [
+          "配偶前提缺失时不论配偶之力；不推断成婚或离异。"
+        ]
+      },
+      "counts": {
+        "科": 6,
+        "禄": 5,
+        "权": 6,
+        "忌": 6,
+        "distinct_paths": 6,
+        "detached_use_links": 3
+      },
+      "count_basis": "仅统计主题域内独立起飞宫与路径条数；路径重叠同一关系不重复计；不换算为概率或轻重等级。",
+      "positive_proofs": [],
+      "negative_proofs": [
+        {
+          "structure_id": "N-detach-丑-禄",
+          "title": "用離體（反证）",
+          "why_applies": "用宮飞化未回到主題太極，按「用不離體」不计入主題正向结构。",
+          "premises": [
+            {
+              "hop": {
+                "source": "丑",
+                "stem": "乙",
+                "hua": "禄",
+                "star": "天机",
+                "target": "辰",
+                "self": false,
+                "vis_self": false,
+                "role": "use",
+                "source_job": "财帛",
+                "target_job": "兄弟",
+                "opposite": "戌"
+              }
+            }
+          ],
+          "relevant_paths": [],
+          "excluded_paths": [],
+          "exceptions": [],
+          "missing_conditions": [
+            "若该用宫在其他主题下成为体宫，需在该主题透镜下重新评估。"
+          ],
+          "why_not": [
+            {
+              "condition": "returns_to_body",
+              "satisfied": false,
+              "detail": "用宮落点不在主题太極域内"
+            }
+          ],
+          "sources": [
+            "梁若瑜 hot_195757（用不離體）"
+          ]
+        },
+        {
+          "structure_id": "N-detach-丑-权",
+          "title": "用離體（反证）",
+          "why_applies": "用宮飞化未回到主題太極，按「用不離體」不计入主題正向结构。",
+          "premises": [
+            {
+              "hop": {
+                "source": "丑",
+                "stem": "乙",
+                "hua": "权",
+                "star": "天梁",
+                "target": "辰",
+                "self": false,
+                "vis_self": false,
+                "role": "use",
+                "source_job": "财帛",
+                "target_job": "兄弟",
+                "opposite": "戌"
+              }
+            }
+          ],
+          "relevant_paths": [],
+          "excluded_paths": [],
+          "exceptions": [],
+          "missing_conditions": [
+            "若该用宫在其他主题下成为体宫，需在该主题透镜下重新评估。"
+          ],
+          "why_not": [
+            {
+              "condition": "returns_to_body",
+              "satisfied": false,
+              "detail": "用宮落点不在主题太極域内"
+            }
+          ],
+          "sources": [
+            "梁若瑜 hot_195757（用不離體）"
+          ]
+        },
+        {
+          "structure_id": "N-detach-丑-忌",
+          "title": "用離體（反证）",
+          "why_applies": "用宮飞化未回到主題太極，按「用不離體」不计入主題正向结构。",
+          "premises": [
+            {
+              "hop": {
+                "source": "丑",
+                "stem": "乙",
+                "hua": "忌",
+                "star": "太阴",
+                "target": "子",
+                "self": false,
+                "vis_self": false,
+                "role": "use",
+                "source_job": "财帛",
+                "target_job": "疾厄",
+                "opposite": "午"
+              }
+            }
+          ],
+          "relevant_paths": [],
+          "excluded_paths": [],
+          "exceptions": [],
+          "missing_conditions": [
+            "若该用宫在其他主题下成为体宫，需在该主题透镜下重新评估。"
+          ],
+          "why_not": [
+            {
+              "condition": "returns_to_body",
+              "satisfied": false,
+              "detail": "用宮落点不在主题太極域内"
+            }
+          ],
+          "sources": [
+            "梁若瑜 hot_195757（用不離體）"
+          ]
+        }
+      ],
+      "unresolved": [
+        {
+          "structure": "E3-辰-科",
+          "reason": "single_origin",
+          "detail": "独立来源不足两个，不构成会同"
+        },
+        {
+          "structure": "E3-巳-权",
+          "reason": "single_origin",
+          "detail": "独立来源不足两个，不构成会同"
+        },
+        {
+          "structure": "E3-子-禄",
+          "reason": "single_origin",
+          "detail": "独立来源不足两个，不构成会同"
+        },
+        {
+          "structure": "E3-子-权",
+          "reason": "single_origin",
+          "detail": "独立来源不足两个，不构成会同"
+        },
+        {
+          "structure": "E3-卯-科",
+          "reason": "single_origin",
+          "detail": "独立来源不足两个，不构成会同"
+        },
+        {
+          "structure": "E3-卯-忌",
+          "reason": "single_origin",
+          "detail": "独立来源不足两个，不构成会同"
+        },
+        {
+          "structure": "E3-寅-忌",
+          "reason": "single_origin",
+          "detail": "独立来源不足两个，不构成会同"
+        },
+        {
+          "path": "追禄",
+          "code": "no_matching_hop",
+          "reason": "化星不在盘或无符合条件续化，链条终止"
+        },
+        {
+          "path": "追禄",
+          "code": "no_matching_hop",
+          "reason": "化星不在盘或无符合条件续化，链条终止"
+        }
+      ],
+      "school_audit": [
+        {
+          "family": "engine",
+          "kind": "shared",
+          "label": "共用结构（不随流派设置关闭）",
+          "permitted": true,
+          "note": ""
+        },
+        {
+          "family": "xu",
+          "kind": "school_specific",
+          "label": "徐氏飞宫专属",
+          "permitted": true,
+          "note": ""
+        },
+        {
+          "family": "liang",
+          "kind": "school_specific",
+          "label": "梁氏飞星专属",
+          "permitted": true,
+          "note": ""
+        },
+        {
+          "family": "qipu",
+          "kind": "school_specific",
+          "label": "忌星棋谱结构（二手资料可计算子集）",
+          "permitted": false,
+          "note": ""
+        },
+        {
+          "family": "cai",
+          "kind": "school_specific",
+          "label": "蔡氏钦天四化结构",
+          "permitted": false,
+          "note": "部分结构算子已实现（T049–T053）；高阶秘仪 T061 正文未取得，保持 blocked。"
+        },
+        {
+          "family": "he_luo",
+          "kind": "school_specific",
+          "label": "河洛理数结构（待证子集）",
+          "permitted": false,
+          "note": "待证子集（T059/T060 partial）；理数应用缺可核原典，不展开断法。"
+        },
+        {
+          "family": "zhongzhou",
+          "kind": "school_specific",
+          "label": "中州派排盘口径",
+          "permitted": false,
+          "note": ""
+        },
+        {
+          "family": "beipai",
+          "kind": "school_specific",
+          "label": "北派自化结构",
+          "permitted": false,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "topic_id": "home",
+      "lens": {
+        "topic_id": "home",
+        "label": "家宅根基",
+        "primary": {
+          "branch": "申",
+          "job": "田宅"
+        },
+        "secondary_taiji": [
+          {
+            "branch": "巳",
+            "job": "命宫",
+            "roles": [
+              "体宫",
+              "六内",
+              "六亲"
+            ]
+          },
+          {
+            "branch": "申",
+            "job": "田宅",
+            "roles": [
+              "体宫",
+              "六内",
+              "六事"
+            ]
+          }
+        ],
+        "use_palaces": [
+          {
+            "branch": "巳",
+            "job": "命宫",
+            "roles": [
+              "体宫",
+              "六内",
+              "六亲"
+            ]
+          },
+          {
+            "branch": "未",
+            "job": "福德",
+            "roles": [
+              "体宫",
+              "六内",
+              "六事"
+            ]
+          },
+          {
+            "branch": "亥",
+            "job": "迁移",
+            "roles": [
+              "用宫",
+              "六外",
+              "六事"
+            ]
+          }
+        ],
+        "paired_palaces": [],
+        "palace_names": {
+          "巳": "命宫",
+          "辰": "兄弟",
+          "卯": "夫妻",
+          "寅": "子女",
+          "丑": "财帛",
+          "子": "疾厄",
+          "亥": "迁移",
+          "戌": "仆役",
+          "酉": "官禄",
+          "申": "田宅",
+          "未": "福德",
+          "午": "父母"
+        },
+        "contextual_roles": {
+          "子": [
+            "体宫",
+            "六内",
+            "六事"
+          ],
+          "丑": [
+            "用宫",
+            "六内",
+            "六事"
+          ],
+          "寅": [
+            "用宫",
+            "六外",
+            "六亲"
+          ],
+          "卯": [
+            "体宫",
+            "六外",
+            "六亲"
+          ],
+          "辰": [
+            "用宫",
+            "六外",
+            "六亲"
+          ],
+          "巳": [
+            "体宫",
+            "六内",
+            "六亲"
+          ],
+          "午": [
+            "体宫",
+            "六外",
+            "六亲"
+          ],
+          "未": [
+            "体宫",
+            "六内",
+            "六事"
+          ],
+          "申": [
+            "体宫",
+            "六内",
+            "六事"
+          ],
+          "酉": [
+            "用宫",
+            "六内",
+            "六事"
+          ],
+          "戌": [
+            "用宫",
+            "六外",
+            "六亲"
+          ],
+          "亥": [
+            "用宫",
+            "六外",
+            "六事"
+          ]
+        },
+        "applicable_school": "liang",
+        "supporting_doctrine": [
+          "梁若瑜 hot_195757（體宮/用宮、十二字訣）"
+        ],
+        "excluded": [
+          "梁氏家道例：田宅为体，命/福/迁为用。"
+        ]
+      },
+      "counts": {
+        "科": 7,
+        "禄": 4,
+        "权": 5,
+        "忌": 4,
+        "distinct_paths": 12,
+        "detached_use_links": 11
+      },
+      "count_basis": "仅统计主题域内独立起飞宫与路径条数；路径重叠同一关系不重复计；不换算为概率或轻重等级。",
+      "positive_proofs": [],
+      "negative_proofs": [
+        {
+          "structure_id": "N-detach-巳-禄",
+          "title": "用離體（反证）",
+          "why_applies": "用宮飞化未回到主題太極，按「用不離體」不计入主題正向结构。",
+          "premises": [
+            {
+              "hop": {
+                "source": "巳",
+                "stem": "丁",
+                "hua": "禄",
+                "star": "太阴",
+                "target": "子",
+                "self": false,
+                "vis_self": false,
+                "role": "use",
+                "source_job": "命宫",
+                "target_job": "疾厄",
+                "opposite": "午"
+              }
+            }
+          ],
+          "relevant_paths": [],
+          "excluded_paths": [],
+          "exceptions": [],
+          "missing_conditions": [
+            "若该用宫在其他主题下成为体宫，需在该主题透镜下重新评估。"
+          ],
+          "why_not": [
+            {
+              "condition": "returns_to_body",
+              "satisfied": false,
+              "detail": "用宮落点不在主题太極域内"
+            }
+          ],
+          "sources": [
+            "梁若瑜 hot_195757（用不離體）"
+          ]
+        },
+        {
+          "structure_id": "N-detach-巳-权",
+          "title": "用離體（反证）",
+          "why_applies": "用宮飞化未回到主題太極，按「用不離體」不计入主題正向结构。",
+          "premises": [
+            {
+              "hop": {
+                "source": "巳",
+                "stem": "丁",
+                "hua": "权",
+                "star": "天同",
+                "target": "子",
+                "self": false,
+                "vis_self": false,
+                "role": "use",
+                "source_job": "命宫",
+                "target_job": "疾厄",
+                "opposite": "午"
+              }
+            }
+          ],
+          "relevant_paths": [],
+          "excluded_paths": [],
+          "exceptions": [],
+          "missing_conditions": [
+            "若该用宫在其他主题下成为体宫，需在该主题透镜下重新评估。"
+          ],
+          "why_not": [
+            {
+              "condition": "returns_to_body",
+              "satisfied": false,
+              "detail": "用宮落点不在主题太極域内"
+            }
+          ],
+          "sources": [
+            "梁若瑜 hot_195757（用不離體）"
+          ]
+        },
+        {
+          "structure_id": "N-detach-巳-科",
+          "title": "用離體（反证）",
+          "why_applies": "用宮飞化未回到主題太極，按「用不離體」不计入主題正向结构。",
+          "premises": [
+            {
+              "hop": {
+                "source": "巳",
+                "stem": "丁",
+                "hua": "科",
+                "star": "天机",
+                "target": "辰",
+                "self": false,
+                "vis_self": false,
+                "role": "use",
+                "source_job": "命宫",
+                "target_job": "兄弟",
+                "opposite": "戌"
+              }
+            }
+          ],
+          "relevant_paths": [],
+          "excluded_paths": [],
+          "exceptions": [],
+          "missing_conditions": [
+            "若该用宫在其他主题下成为体宫，需在该主题透镜下重新评估。"
+          ],
+          "why_not": [
+            {
+              "condition": "returns_to_body",
+              "satisfied": false,
+              "detail": "用宮落点不在主题太極域内"
+            }
+          ],
+          "sources": [
+            "梁若瑜 hot_195757（用不離體）"
+          ]
+        },
+        {
+          "structure_id": "N-detach-巳-忌",
+          "title": "用離體（反证）",
+          "why_applies": "用宮飞化未回到主題太極，按「用不離體」不计入主題正向结构。",
+          "premises": [
+            {
+              "hop": {
+                "source": "巳",
+                "stem": "丁",
+                "hua": "忌",
+                "star": "巨门",
+                "target": "寅",
+                "self": false,
+                "vis_self": false,
+                "role": "use",
+                "source_job": "命宫",
+                "target_job": "子女",
+                "opposite": "申"
+              }
+            }
+          ],
+          "relevant_paths": [],
+          "excluded_paths": [],
+          "exceptions": [],
+          "missing_conditions": [
+            "若该用宫在其他主题下成为体宫，需在该主题透镜下重新评估。"
+          ],
+          "why_not": [
+            {
+              "condition": "returns_to_body",
+              "satisfied": false,
+              "detail": "用宮落点不在主题太極域内"
+            }
+          ],
+          "sources": [
+            "梁若瑜 hot_195757（用不離體）"
+          ]
+        },
+        {
+          "structure_id": "N-detach-未-禄",
+          "title": "用離體（反证）",
+          "why_applies": "用宮飞化未回到主題太極，按「用不離體」不计入主題正向结构。",
+          "premises": [
+            {
+              "hop": {
+                "source": "未",
+                "stem": "己",
+                "hua": "禄",
+                "star": "武曲",
+                "target": "丑",
+                "self": false,
+                "vis_self": true,
+                "role": "use",
+                "source_job": "福德",
+                "target_job": "财帛",
+                "opposite": "未"
+              }
+            }
+          ],
+          "relevant_paths": [],
+          "excluded_paths": [],
+          "exceptions": [],
+          "missing_conditions": [
+            "若该用宫在其他主题下成为体宫，需在该主题透镜下重新评估。"
+          ],
+          "why_not": [
+            {
+              "condition": "returns_to_body",
+              "satisfied": false,
+              "detail": "用宮落点不在主题太極域内"
+            }
+          ],
+          "sources": [
+            "梁若瑜 hot_195757（用不離體）"
+          ]
+        },
+        {
+          "structure_id": "N-detach-未-权",
+          "title": "用離體（反证）",
+          "why_applies": "用宮飞化未回到主題太極，按「用不離體」不计入主題正向结构。",
+          "premises": [
+            {
+              "hop": {
+                "source": "未",
+                "stem": "己",
+                "hua": "权",
+                "star": "贪狼",
+                "target": "丑",
+                "self": false,
+                "vis_self": true,
+                "role": "use",
+                "source_job": "福德",
+                "target_job": "财帛",
+                "opposite": "未"
+              }
+            }
+          ],
+          "relevant_paths": [],
+          "excluded_paths": [],
+          "exceptions": [],
+          "missing_conditions": [
+            "若该用宫在其他主题下成为体宫，需在该主题透镜下重新评估。"
+          ],
+          "why_not": [
+            {
+              "condition": "returns_to_body",
+              "satisfied": false,
+              "detail": "用宮落点不在主题太極域内"
+            }
+          ],
+          "sources": [
+            "梁若瑜 hot_195757（用不離體）"
+          ]
+        },
+        {
+          "structure_id": "N-detach-未-科",
+          "title": "用離體（反证）",
+          "why_applies": "用宮飞化未回到主題太極，按「用不離體」不计入主題正向结构。",
+          "premises": [
+            {
+              "hop": {
+                "source": "未",
+                "stem": "己",
+                "hua": "科",
+                "star": "天梁",
+                "target": "辰",
+                "self": false,
+                "vis_self": false,
+                "role": "use",
+                "source_job": "福德",
+                "target_job": "兄弟",
+                "opposite": "戌"
+              }
+            }
+          ],
+          "relevant_paths": [],
+          "excluded_paths": [],
+          "exceptions": [],
+          "missing_conditions": [
+            "若该用宫在其他主题下成为体宫，需在该主题透镜下重新评估。"
+          ],
+          "why_not": [
+            {
+              "condition": "returns_to_body",
+              "satisfied": false,
+              "detail": "用宮落点不在主题太極域内"
+            }
+          ],
+          "sources": [
+            "梁若瑜 hot_195757（用不離體）"
+          ]
+        },
+        {
+          "structure_id": "N-detach-亥-禄",
+          "title": "用離體（反证）",
+          "why_applies": "用宮飞化未回到主題太極，按「用不離體」不计入主題正向结构。",
+          "premises": [
+            {
+              "hop": {
+                "source": "亥",
+                "stem": "癸",
+                "hua": "禄",
+                "star": "破军",
+                "target": "酉",
+                "self": false,
+                "vis_self": false,
+                "role": "use",
+                "source_job": "迁移",
+                "target_job": "官禄",
+                "opposite": "卯"
+              }
+            }
+          ],
+          "relevant_paths": [],
+          "excluded_paths": [],
+          "exceptions": [],
+          "missing_conditions": [
+            "若该用宫在其他主题下成为体宫，需在该主题透镜下重新评估。"
+          ],
+          "why_not": [
+            {
+              "condition": "returns_to_body",
+              "satisfied": false,
+              "detail": "用宮落点不在主题太極域内"
+            }
+          ],
+          "sources": [
+            "梁若瑜 hot_195757（用不離體）"
+          ]
+        },
+        {
+          "structure_id": "N-detach-亥-权",
+          "title": "用離體（反证）",
+          "why_applies": "用宮飞化未回到主題太極，按「用不離體」不计入主題正向结构。",
+          "premises": [
+            {
+              "hop": {
+                "source": "亥",
+                "stem": "癸",
+                "hua": "权",
+                "star": "巨门",
+                "target": "寅",
+                "self": false,
+                "vis_self": false,
+                "role": "use",
+                "source_job": "迁移",
+                "target_job": "子女",
+                "opposite": "申"
+              }
+            }
+          ],
+          "relevant_paths": [],
+          "excluded_paths": [],
+          "exceptions": [],
+          "missing_conditions": [
+            "若该用宫在其他主题下成为体宫，需在该主题透镜下重新评估。"
+          ],
+          "why_not": [
+            {
+              "condition": "returns_to_body",
+              "satisfied": false,
+              "detail": "用宮落点不在主题太極域内"
+            }
+          ],
+          "sources": [
+            "梁若瑜 hot_195757（用不離體）"
+          ]
+        },
+        {
+          "structure_id": "N-detach-亥-科",
+          "title": "用離體（反证）",
+          "why_applies": "用宮飞化未回到主題太極，按「用不離體」不计入主題正向结构。",
+          "premises": [
+            {
+              "hop": {
+                "source": "亥",
+                "stem": "癸",
+                "hua": "科",
+                "star": "太阴",
+                "target": "子",
+                "self": false,
+                "vis_self": false,
+                "role": "use",
+                "source_job": "迁移",
+                "target_job": "疾厄",
+                "opposite": "午"
+              }
+            }
+          ],
+          "relevant_paths": [],
+          "excluded_paths": [],
+          "exceptions": [],
+          "missing_conditions": [
+            "若该用宫在其他主题下成为体宫，需在该主题透镜下重新评估。"
+          ],
+          "why_not": [
+            {
+              "condition": "returns_to_body",
+              "satisfied": false,
+              "detail": "用宮落点不在主题太極域内"
+            }
+          ],
+          "sources": [
+            "梁若瑜 hot_195757（用不離體）"
+          ]
+        },
+        {
+          "structure_id": "N-detach-亥-忌",
+          "title": "用離體（反证）",
+          "why_applies": "用宮飞化未回到主題太極，按「用不離體」不计入主題正向结构。",
+          "premises": [
+            {
+              "hop": {
+                "source": "亥",
+                "stem": "癸",
+                "hua": "忌",
+                "star": "贪狼",
+                "target": "丑",
+                "self": false,
+                "vis_self": false,
+                "role": "use",
+                "source_job": "迁移",
+                "target_job": "财帛",
+                "opposite": "未"
+              }
+            }
+          ],
+          "relevant_paths": [],
+          "excluded_paths": [],
+          "exceptions": [],
+          "missing_conditions": [
+            "若该用宫在其他主题下成为体宫，需在该主题透镜下重新评估。"
+          ],
+          "why_not": [
+            {
+              "condition": "returns_to_body",
+              "satisfied": false,
+              "detail": "用宮落点不在主题太極域内"
+            }
+          ],
+          "sources": [
+            "梁若瑜 hot_195757（用不離體）"
+          ]
+        }
+      ],
+      "unresolved": [
+        {
+          "structure": "E3-巳-权",
+          "reason": "single_origin",
+          "detail": "独立来源不足两个，不构成会同"
+        },
+        {
+          "structure": "E3-子-禄",
+          "reason": "single_origin",
+          "detail": "独立来源不足两个，不构成会同"
+        },
+        {
+          "structure": "E3-子-权",
+          "reason": "single_origin",
+          "detail": "独立来源不足两个，不构成会同"
+        },
+        {
+          "structure": "E3-子-忌",
+          "reason": "single_origin",
+          "detail": "独立来源不足两个，不构成会同"
+        },
+        {
+          "structure": "E3-寅-忌",
+          "reason": "single_origin",
+          "detail": "独立来源不足两个，不构成会同"
+        },
+        {
+          "structure": "E3-寅-禄",
+          "reason": "single_origin",
+          "detail": "独立来源不足两个，不构成会同"
+        },
+        {
+          "structure": "E3-寅-权",
+          "reason": "single_origin",
+          "detail": "独立来源不足两个，不构成会同"
+        },
+        {
+          "structure": "E3-丑-禄",
+          "reason": "single_origin",
+          "detail": "独立来源不足两个，不构成会同"
+        },
+        {
+          "structure": "E3-丑-忌",
+          "reason": "single_origin",
+          "detail": "独立来源不足两个，不构成会同"
+        },
+        {
+          "structure": "E3-亥-忌",
+          "reason": "single_origin",
+          "detail": "独立来源不足两个，不构成会同"
+        },
+        {
+          "structure": "E3-亥-科",
+          "reason": "single_origin",
+          "detail": "独立来源不足两个，不构成会同"
+        },
+        {
+          "structure": "E3-酉-禄",
+          "reason": "single_origin",
+          "detail": "独立来源不足两个，不构成会同"
+        },
+        {
+          "path": "追禄",
+          "code": "no_matching_hop",
+          "reason": "化星不在盘或无符合条件续化，链条终止"
+        },
+        {
+          "path": "追禄",
+          "code": "no_matching_hop",
+          "reason": "化星不在盘或无符合条件续化，链条终止"
+        },
+        {
+          "path": "追禄",
+          "code": "no_matching_hop",
+          "reason": "化星不在盘或无符合条件续化，链条终止"
+        },
+        {
+          "path": "追禄",
+          "code": "no_matching_hop",
+          "reason": "化星不在盘或无符合条件续化，链条终止"
+        }
+      ],
+      "school_audit": [
+        {
+          "family": "engine",
+          "kind": "shared",
+          "label": "共用结构（不随流派设置关闭）",
+          "permitted": true,
+          "note": ""
+        },
+        {
+          "family": "xu",
+          "kind": "school_specific",
+          "label": "徐氏飞宫专属",
+          "permitted": true,
+          "note": ""
+        },
+        {
+          "family": "liang",
+          "kind": "school_specific",
+          "label": "梁氏飞星专属",
+          "permitted": true,
+          "note": ""
+        },
+        {
+          "family": "qipu",
+          "kind": "school_specific",
+          "label": "忌星棋谱结构（二手资料可计算子集）",
+          "permitted": false,
+          "note": ""
+        },
+        {
+          "family": "cai",
+          "kind": "school_specific",
+          "label": "蔡氏钦天四化结构",
+          "permitted": false,
+          "note": "部分结构算子已实现（T049–T053）；高阶秘仪 T061 正文未取得，保持 blocked。"
+        },
+        {
+          "family": "he_luo",
+          "kind": "school_specific",
+          "label": "河洛理数结构（待证子集）",
+          "permitted": false,
+          "note": "待证子集（T059/T060 partial）；理数应用缺可核原典，不展开断法。"
+        },
+        {
+          "family": "zhongzhou",
+          "kind": "school_specific",
+          "label": "中州派排盘口径",
+          "permitted": false,
+          "note": ""
+        },
+        {
+          "family": "beipai",
+          "kind": "school_specific",
+          "label": "北派自化结构",
+          "permitted": false,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "topic_id": "health",
+      "lens": {
+        "topic_id": "health",
+        "label": "身心承载",
+        "primary": {
+          "branch": "子",
+          "job": "疾厄"
+        },
+        "secondary_taiji": [
+          {
+            "branch": "巳",
+            "job": "命宫",
+            "roles": [
+              "体宫",
+              "六内",
+              "六亲"
+            ]
+          },
+          {
+            "branch": "子",
+            "job": "疾厄",
+            "roles": [
+              "体宫",
+              "六内",
+              "六事"
+            ]
+          }
+        ],
+        "use_palaces": [
+          {
+            "branch": "申",
+            "job": "田宅",
+            "roles": [
+              "体宫",
+              "六内",
+              "六事"
+            ]
+          },
+          {
+            "branch": "午",
+            "job": "父母",
+            "roles": [
+              "体宫",
+              "六外",
+              "六亲"
+            ]
+          },
+          {
+            "branch": "戌",
+            "job": "仆役",
+            "roles": [
+              "用宫",
+              "六外",
+              "六亲"
+            ]
+          },
+          {
+            "branch": "未",
+            "job": "福德",
+            "roles": [
+              "体宫",
+              "六内",
+              "六事"
+            ]
+          }
+        ],
+        "paired_palaces": [],
+        "palace_names": {
+          "巳": "命宫",
+          "辰": "兄弟",
+          "卯": "夫妻",
+          "寅": "子女",
+          "丑": "财帛",
+          "子": "疾厄",
+          "亥": "迁移",
+          "戌": "仆役",
+          "酉": "官禄",
+          "申": "田宅",
+          "未": "福德",
+          "午": "父母"
+        },
+        "contextual_roles": {
+          "子": [
+            "体宫",
+            "六内",
+            "六事"
+          ],
+          "丑": [
+            "用宫",
+            "六内",
+            "六事"
+          ],
+          "寅": [
+            "用宫",
+            "六外",
+            "六亲"
+          ],
+          "卯": [
+            "体宫",
+            "六外",
+            "六亲"
+          ],
+          "辰": [
+            "用宫",
+            "六外",
+            "六亲"
+          ],
+          "巳": [
+            "体宫",
+            "六内",
+            "六亲"
+          ],
+          "午": [
+            "体宫",
+            "六外",
+            "六亲"
+          ],
+          "未": [
+            "体宫",
+            "六内",
+            "六事"
+          ],
+          "申": [
+            "体宫",
+            "六内",
+            "六事"
+          ],
+          "酉": [
+            "用宫",
+            "六内",
+            "六事"
+          ],
+          "戌": [
+            "用宫",
+            "六外",
+            "六亲"
+          ],
+          "亥": [
+            "用宫",
+            "六外",
+            "六事"
+          ]
+        },
+        "applicable_school": "shared",
+        "supporting_doctrine": [
+          "qintian verified-supplements §四（六体/六用/六亲/六事分组）"
+        ],
+        "excluded": [
+          "健康/寿元按传统符号结构呈现；不作医学诊断，不推定死亡年月。"
+        ]
+      },
+      "counts": {
+        "禄": 7,
+        "权": 6,
+        "科": 9,
+        "忌": 8,
+        "distinct_paths": 15,
+        "detached_use_links": 11
+      },
+      "count_basis": "仅统计主题域内独立起飞宫与路径条数；路径重叠同一关系不重复计；不换算为概率或轻重等级。",
+      "positive_proofs": [
+        {
+          "structure_id": "E1-0",
+          "title": "用歸於體",
+          "why_applies": "用宮之象回到主太極體宮，符合「用歸於體」的梁氏前提。",
+          "premises": [
+            {
+              "node_id": "flight-14",
+              "hop": {
+                "source": "午",
+                "stem": "戊",
+                "hua": "权",
+                "star": "太阴",
+                "target": "子",
+                "self": false,
+                "vis_self": true,
+                "role": "use",
+                "source_job": "父母",
+                "target_job": "疾厄",
+                "opposite": "午"
+              },
+              "role": "use→body"
+            }
+          ],
+          "relevant_paths": [
+            {
+              "kind": "禄转忌",
+              "start": "午",
+              "start_job": "父母",
+              "linkage": "use_to_body",
+              "path": [
+                "午",
+                "丑",
+                "子"
+              ],
+              "stars": [
+                "贪狼",
+                "太阴"
+              ],
+              "steps": [
+                {
+                  "source": "午",
+                  "stem": "戊",
+                  "hua": "禄",
+                  "star": "贪狼",
+                  "target": "丑",
+                  "self": false,
+                  "vis_self": false
+                },
+                {
+                  "source": "丑",
+                  "stem": "乙",
+                  "hua": "忌",
+                  "star": "太阴",
+                  "target": "子",
+                  "self": false,
+                  "vis_self": false
+                }
+              ],
+              "termination": "已到转忌落宫",
+              "note": "",
+              "termination_code": "first_turn_end",
+              "truncated": false,
+              "requested_degree": null,
+              "degree_reached": false
+            },
+            {
+              "kind": "禄转忌",
+              "start": "未",
+              "start_job": "福德",
+              "linkage": "use_to_body",
+              "path": [
+                "未",
+                "丑",
+                "子"
+              ],
+              "stars": [
+                "武曲",
+                "太阴"
+              ],
+              "steps": [
+                {
+                  "source": "未",
+                  "stem": "己",
+                  "hua": "禄",
+                  "star": "武曲",
+                  "target": "丑",
+                  "self": false,
+                  "vis_self": true
+                },
+                {
+                  "source": "丑",
+                  "stem": "乙",
+                  "hua": "忌",
+                  "star": "太阴",
+                  "target": "子",
+                  "self": false,
+                  "vis_self": false
+                }
+              ],
+              "termination": "已到转忌落宫",
+              "note": "",
+              "termination_code": "first_turn_end",
+              "truncated": false,
+              "requested_degree": null,
+              "degree_reached": false
+            }
+          ],
+          "excluded_paths": [
+            "禄转忌@疾厄（主题域外，排除）",
+            "追忌@疾厄（主题域外，排除）",
+            "追禄@疾厄（主题域外，排除）",
+            "禄转忌@田宅（主题域外，排除）",
+            "追禄@田宅（主题域外，排除）",
+            "追禄@父母（主题域外，排除）",
+            "禄转忌@仆役（主题域外，排除）",
+            "追禄@仆役（主题域外，排除）",
+            "追禄@福德（主题域外，排除）"
+          ],
+          "exceptions": [],
+          "missing_conditions": [
+            "追权续转未取得可核前提，本结构不含追权链。"
+          ],
+          "why_not": [
+            {
+              "condition": "liang_family_permitted",
+              "satisfied": true,
+              "detail": "配置放行 liang 家族"
+            },
+            {
+              "condition": "hop_node_bound",
+              "satisfied": true,
+              "detail": "用宮飞化节点已绑定"
+            }
+          ],
+          "sources": [
+            "梁若瑜 hot_195757（用歸於體）"
+          ]
+        },
+        {
+          "structure_id": "E1-1",
+          "title": "用歸於體",
+          "why_applies": "用宮之象回到主太極體宮，符合「用歸於體」的梁氏前提。",
+          "premises": [
+            {
+              "node_id": "flight-15",
+              "hop": {
+                "source": "午",
+                "stem": "戊",
+                "hua": "科",
+                "star": "右弼",
+                "target": "子",
+                "self": false,
+                "vis_self": true,
+                "role": "use",
+                "source_job": "父母",
+                "target_job": "疾厄",
+                "opposite": "午"
+              },
+              "role": "use→body"
+            }
+          ],
+          "relevant_paths": [
+            {
+              "kind": "禄转忌",
+              "start": "午",
+              "start_job": "父母",
+              "linkage": "use_to_body",
+              "path": [
+                "午",
+                "丑",
+                "子"
+              ],
+              "stars": [
+                "贪狼",
+                "太阴"
+              ],
+              "steps": [
+                {
+                  "source": "午",
+                  "stem": "戊",
+                  "hua": "禄",
+                  "star": "贪狼",
+                  "target": "丑",
+                  "self": false,
+                  "vis_self": false
+                },
+                {
+                  "source": "丑",
+                  "stem": "乙",
+                  "hua": "忌",
+                  "star": "太阴",
+                  "target": "子",
+                  "self": false,
+                  "vis_self": false
+                }
+              ],
+              "termination": "已到转忌落宫",
+              "note": "",
+              "termination_code": "first_turn_end",
+              "truncated": false,
+              "requested_degree": null,
+              "degree_reached": false
+            },
+            {
+              "kind": "禄转忌",
+              "start": "未",
+              "start_job": "福德",
+              "linkage": "use_to_body",
+              "path": [
+                "未",
+                "丑",
+                "子"
+              ],
+              "stars": [
+                "武曲",
+                "太阴"
+              ],
+              "steps": [
+                {
+                  "source": "未",
+                  "stem": "己",
+                  "hua": "禄",
+                  "star": "武曲",
+                  "target": "丑",
+                  "self": false,
+                  "vis_self": true
+                },
+                {
+                  "source": "丑",
+                  "stem": "乙",
+                  "hua": "忌",
+                  "star": "太阴",
+                  "target": "子",
+                  "self": false,
+                  "vis_self": false
+                }
+              ],
+              "termination": "已到转忌落宫",
+              "note": "",
+              "termination_code": "first_turn_end",
+              "truncated": false,
+              "requested_degree": null,
+              "degree_reached": false
+            }
+          ],
+          "excluded_paths": [
+            "禄转忌@疾厄（主题域外，排除）",
+            "追忌@疾厄（主题域外，排除）",
+            "追禄@疾厄（主题域外，排除）",
+            "禄转忌@田宅（主题域外，排除）",
+            "追禄@田宅（主题域外，排除）",
+            "追禄@父母（主题域外，排除）",
+            "禄转忌@仆役（主题域外，排除）",
+            "追禄@仆役（主题域外，排除）",
+            "追禄@福德（主题域外，排除）"
+          ],
+          "exceptions": [],
+          "missing_conditions": [
+            "追权续转未取得可核前提，本结构不含追权链。"
+          ],
+          "why_not": [
+            {
+              "condition": "liang_family_permitted",
+              "satisfied": true,
+              "detail": "配置放行 liang 家族"
+            },
+            {
+              "condition": "hop_node_bound",
+              "satisfied": true,
+              "detail": "用宮飞化节点已绑定"
+            }
+          ],
+          "sources": [
+            "梁若瑜 hot_195757（用歸於體）"
+          ]
+        },
+        {
+          "structure_id": "E1-2",
+          "title": "用歸於體",
+          "why_applies": "用宮之象回到主太極體宮，符合「用歸於體」的梁氏前提。",
+          "premises": [
+            {
+              "node_id": "flight-23",
+              "hop": {
+                "source": "申",
+                "stem": "庚",
+                "hua": "科",
+                "star": "太阴",
+                "target": "子",
+                "self": false,
+                "vis_self": false,
+                "role": "use",
+                "source_job": "田宅",
+                "target_job": "疾厄",
+                "opposite": "午"
+              },
+              "role": "use→body"
+            }
+          ],
+          "relevant_paths": [
+            {
+              "kind": "禄转忌",
+              "start": "午",
+              "start_job": "父母",
+              "linkage": "use_to_body",
+              "path": [
+                "午",
+                "丑",
+                "子"
+              ],
+              "stars": [
+                "贪狼",
+                "太阴"
+              ],
+              "steps": [
+                {
+                  "source": "午",
+                  "stem": "戊",
+                  "hua": "禄",
+                  "star": "贪狼",
+                  "target": "丑",
+                  "self": false,
+                  "vis_self": false
+                },
+                {
+                  "source": "丑",
+                  "stem": "乙",
+                  "hua": "忌",
+                  "star": "太阴",
+                  "target": "子",
+                  "self": false,
+                  "vis_self": false
+                }
+              ],
+              "termination": "已到转忌落宫",
+              "note": "",
+              "termination_code": "first_turn_end",
+              "truncated": false,
+              "requested_degree": null,
+              "degree_reached": false
+            },
+            {
+              "kind": "禄转忌",
+              "start": "未",
+              "start_job": "福德",
+              "linkage": "use_to_body",
+              "path": [
+                "未",
+                "丑",
+                "子"
+              ],
+              "stars": [
+                "武曲",
+                "太阴"
+              ],
+              "steps": [
+                {
+                  "source": "未",
+                  "stem": "己",
+                  "hua": "禄",
+                  "star": "武曲",
+                  "target": "丑",
+                  "self": false,
+                  "vis_self": true
+                },
+                {
+                  "source": "丑",
+                  "stem": "乙",
+                  "hua": "忌",
+                  "star": "太阴",
+                  "target": "子",
+                  "self": false,
+                  "vis_self": false
+                }
+              ],
+              "termination": "已到转忌落宫",
+              "note": "",
+              "termination_code": "first_turn_end",
+              "truncated": false,
+              "requested_degree": null,
+              "degree_reached": false
+            }
+          ],
+          "excluded_paths": [
+            "禄转忌@疾厄（主题域外，排除）",
+            "追忌@疾厄（主题域外，排除）",
+            "追禄@疾厄（主题域外，排除）",
+            "禄转忌@田宅（主题域外，排除）",
+            "追禄@田宅（主题域外，排除）",
+            "追禄@父母（主题域外，排除）",
+            "禄转忌@仆役（主题域外，排除）",
+            "追禄@仆役（主题域外，排除）",
+            "追禄@福德（主题域外，排除）"
+          ],
+          "exceptions": [],
+          "missing_conditions": [
+            "追权续转未取得可核前提，本结构不含追权链。"
+          ],
+          "why_not": [
+            {
+              "condition": "liang_family_permitted",
+              "satisfied": true,
+              "detail": "配置放行 liang 家族"
+            },
+            {
+              "condition": "hop_node_bound",
+              "satisfied": true,
+              "detail": "用宮飞化节点已绑定"
+            }
+          ],
+          "sources": [
+            "梁若瑜 hot_195757（用歸於體）"
+          ]
+        },
+        {
+          "structure_id": "E1-3",
+          "title": "用歸於體",
+          "why_applies": "用宮之象回到主太極體宮，符合「用歸於體」的梁氏前提。",
+          "premises": [
+            {
+              "node_id": "flight-24",
+              "hop": {
+                "source": "申",
+                "stem": "庚",
+                "hua": "忌",
+                "star": "天同",
+                "target": "子",
+                "self": false,
+                "vis_self": false,
+                "role": "use",
+                "source_job": "田宅",
+                "target_job": "疾厄",
+                "opposite": "午"
+              },
+              "role": "use→body"
+            }
+          ],
+          "relevant_paths": [
+            {
+              "kind": "禄转忌",
+              "start": "午",
+              "start_job": "父母",
+              "linkage": "use_to_body",
+              "path": [
+                "午",
+                "丑",
+                "子"
+              ],
+              "stars": [
+                "贪狼",
+                "太阴"
+              ],
+              "steps": [
+                {
+                  "source": "午",
+                  "stem": "戊",
+                  "hua": "禄",
+                  "star": "贪狼",
+                  "target": "丑",
+                  "self": false,
+                  "vis_self": false
+                },
+                {
+                  "source": "丑",
+                  "stem": "乙",
+                  "hua": "忌",
+                  "star": "太阴",
+                  "target": "子",
+                  "self": false,
+                  "vis_self": false
+                }
+              ],
+              "termination": "已到转忌落宫",
+              "note": "",
+              "termination_code": "first_turn_end",
+              "truncated": false,
+              "requested_degree": null,
+              "degree_reached": false
+            },
+            {
+              "kind": "禄转忌",
+              "start": "未",
+              "start_job": "福德",
+              "linkage": "use_to_body",
+              "path": [
+                "未",
+                "丑",
+                "子"
+              ],
+              "stars": [
+                "武曲",
+                "太阴"
+              ],
+              "steps": [
+                {
+                  "source": "未",
+                  "stem": "己",
+                  "hua": "禄",
+                  "star": "武曲",
+                  "target": "丑",
+                  "self": false,
+                  "vis_self": true
+                },
+                {
+                  "source": "丑",
+                  "stem": "乙",
+                  "hua": "忌",
+                  "star": "太阴",
+                  "target": "子",
+                  "self": false,
+                  "vis_self": false
+                }
+              ],
+              "termination": "已到转忌落宫",
+              "note": "",
+              "termination_code": "first_turn_end",
+              "truncated": false,
+              "requested_degree": null,
+              "degree_reached": false
+            }
+          ],
+          "excluded_paths": [
+            "禄转忌@疾厄（主题域外，排除）",
+            "追忌@疾厄（主题域外，排除）",
+            "追禄@疾厄（主题域外，排除）",
+            "禄转忌@田宅（主题域外，排除）",
+            "追禄@田宅（主题域外，排除）",
+            "追禄@父母（主题域外，排除）",
+            "禄转忌@仆役（主题域外，排除）",
+            "追禄@仆役（主题域外，排除）",
+            "追禄@福德（主题域外，排除）"
+          ],
+          "exceptions": [],
+          "missing_conditions": [
+            "追权续转未取得可核前提，本结构不含追权链。"
+          ],
+          "why_not": [
+            {
+              "condition": "liang_family_permitted",
+              "satisfied": true,
+              "detail": "配置放行 liang 家族"
+            },
+            {
+              "condition": "hop_node_bound",
+              "satisfied": true,
+              "detail": "用宮飞化节点已绑定"
+            }
+          ],
+          "sources": [
+            "梁若瑜 hot_195757（用歸於體）"
+          ]
+        }
+      ],
+      "negative_proofs": [
+        {
+          "structure_id": "N-detach-午-禄",
+          "title": "用離體（反证）",
+          "why_applies": "用宮飞化未回到主題太極，按「用不離體」不计入主題正向结构。",
+          "premises": [
+            {
+              "hop": {
+                "source": "午",
+                "stem": "戊",
+                "hua": "禄",
+                "star": "贪狼",
+                "target": "丑",
+                "self": false,
+                "vis_self": false,
+                "role": "use",
+                "source_job": "父母",
+                "target_job": "财帛",
+                "opposite": "未"
+              }
+            }
+          ],
+          "relevant_paths": [],
+          "excluded_paths": [],
+          "exceptions": [],
+          "missing_conditions": [
+            "若该用宫在其他主题下成为体宫，需在该主题透镜下重新评估。"
+          ],
+          "why_not": [
+            {
+              "condition": "returns_to_body",
+              "satisfied": false,
+              "detail": "用宮落点不在主题太極域内"
+            }
+          ],
+          "sources": [
+            "梁若瑜 hot_195757（用不離體）"
+          ]
+        },
+        {
+          "structure_id": "N-detach-午-忌",
+          "title": "用離體（反证）",
+          "why_applies": "用宮飞化未回到主題太極，按「用不離體」不计入主題正向结构。",
+          "premises": [
+            {
+              "hop": {
+                "source": "午",
+                "stem": "戊",
+                "hua": "忌",
+                "star": "天机",
+                "target": "辰",
+                "self": false,
+                "vis_self": false,
+                "role": "use",
+                "source_job": "父母",
+                "target_job": "兄弟",
+                "opposite": "戌"
+              }
+            }
+          ],
+          "relevant_paths": [],
+          "excluded_paths": [],
+          "exceptions": [],
+          "missing_conditions": [
+            "若该用宫在其他主题下成为体宫，需在该主题透镜下重新评估。"
+          ],
+          "why_not": [
+            {
+              "condition": "returns_to_body",
+              "satisfied": false,
+              "detail": "用宮落点不在主题太極域内"
+            }
+          ],
+          "sources": [
+            "梁若瑜 hot_195757（用不離體）"
+          ]
+        },
+        {
+          "structure_id": "N-detach-未-禄",
+          "title": "用離體（反证）",
+          "why_applies": "用宮飞化未回到主題太極，按「用不離體」不计入主題正向结构。",
+          "premises": [
+            {
+              "hop": {
+                "source": "未",
+                "stem": "己",
+                "hua": "禄",
+                "star": "武曲",
+                "target": "丑",
+                "self": false,
+                "vis_self": true,
+                "role": "use",
+                "source_job": "福德",
+                "target_job": "财帛",
+                "opposite": "未"
+              }
+            }
+          ],
+          "relevant_paths": [],
+          "excluded_paths": [],
+          "exceptions": [],
+          "missing_conditions": [
+            "若该用宫在其他主题下成为体宫，需在该主题透镜下重新评估。"
+          ],
+          "why_not": [
+            {
+              "condition": "returns_to_body",
+              "satisfied": false,
+              "detail": "用宮落点不在主题太極域内"
+            }
+          ],
+          "sources": [
+            "梁若瑜 hot_195757（用不離體）"
+          ]
+        },
+        {
+          "structure_id": "N-detach-未-权",
+          "title": "用離體（反证）",
+          "why_applies": "用宮飞化未回到主題太極，按「用不離體」不计入主題正向结构。",
+          "premises": [
+            {
+              "hop": {
+                "source": "未",
+                "stem": "己",
+                "hua": "权",
+                "star": "贪狼",
+                "target": "丑",
+                "self": false,
+                "vis_self": true,
+                "role": "use",
+                "source_job": "福德",
+                "target_job": "财帛",
+                "opposite": "未"
+              }
+            }
+          ],
+          "relevant_paths": [],
+          "excluded_paths": [],
+          "exceptions": [],
+          "missing_conditions": [
+            "若该用宫在其他主题下成为体宫，需在该主题透镜下重新评估。"
+          ],
+          "why_not": [
+            {
+              "condition": "returns_to_body",
+              "satisfied": false,
+              "detail": "用宮落点不在主题太極域内"
+            }
+          ],
+          "sources": [
+            "梁若瑜 hot_195757（用不離體）"
+          ]
+        },
+        {
+          "structure_id": "N-detach-未-科",
+          "title": "用離體（反证）",
+          "why_applies": "用宮飞化未回到主題太極，按「用不離體」不计入主題正向结构。",
+          "premises": [
+            {
+              "hop": {
+                "source": "未",
+                "stem": "己",
+                "hua": "科",
+                "star": "天梁",
+                "target": "辰",
+                "self": false,
+                "vis_self": false,
+                "role": "use",
+                "source_job": "福德",
+                "target_job": "兄弟",
+                "opposite": "戌"
+              }
+            }
+          ],
+          "relevant_paths": [],
+          "excluded_paths": [],
+          "exceptions": [],
+          "missing_conditions": [
+            "若该用宫在其他主题下成为体宫，需在该主题透镜下重新评估。"
+          ],
+          "why_not": [
+            {
+              "condition": "returns_to_body",
+              "satisfied": false,
+              "detail": "用宮落点不在主题太極域内"
+            }
+          ],
+          "sources": [
+            "梁若瑜 hot_195757（用不離體）"
+          ]
+        },
+        {
+          "structure_id": "N-detach-未-忌",
+          "title": "用離體（反证）",
+          "why_applies": "用宮飞化未回到主題太極，按「用不離體」不计入主題正向结构。",
+          "premises": [
+            {
+              "hop": {
+                "source": "未",
+                "stem": "己",
+                "hua": "忌",
+                "star": "文曲",
+                "target": "亥",
+                "self": false,
+                "vis_self": false,
+                "role": "use",
+                "source_job": "福德",
+                "target_job": "迁移",
+                "opposite": "巳"
+              }
+            }
+          ],
+          "relevant_paths": [],
+          "excluded_paths": [],
+          "exceptions": [],
+          "missing_conditions": [
+            "若该用宫在其他主题下成为体宫，需在该主题透镜下重新评估。"
+          ],
+          "why_not": [
+            {
+              "condition": "returns_to_body",
+              "satisfied": false,
+              "detail": "用宮落点不在主题太極域内"
+            }
+          ],
+          "sources": [
+            "梁若瑜 hot_195757（用不離體）"
+          ]
+        },
+        {
+          "structure_id": "N-detach-申-禄",
+          "title": "用離體（反证）",
+          "why_applies": "用宮飞化未回到主題太極，按「用不離體」不计入主題正向结构。",
+          "premises": [
+            {
+              "hop": {
+                "source": "申",
+                "stem": "庚",
+                "hua": "禄",
+                "star": "太阳",
+                "target": "寅",
+                "self": false,
+                "vis_self": true,
+                "role": "use",
+                "source_job": "田宅",
+                "target_job": "子女",
+                "opposite": "申"
+              }
+            }
+          ],
+          "relevant_paths": [],
+          "excluded_paths": [],
+          "exceptions": [],
+          "missing_conditions": [
+            "若该用宫在其他主题下成为体宫，需在该主题透镜下重新评估。"
+          ],
+          "why_not": [
+            {
+              "condition": "returns_to_body",
+              "satisfied": false,
+              "detail": "用宮落点不在主题太極域内"
+            }
+          ],
+          "sources": [
+            "梁若瑜 hot_195757（用不離體）"
+          ]
+        },
+        {
+          "structure_id": "N-detach-申-权",
+          "title": "用離體（反证）",
+          "why_applies": "用宮飞化未回到主題太極，按「用不離體」不计入主題正向结构。",
+          "premises": [
+            {
+              "hop": {
+                "source": "申",
+                "stem": "庚",
+                "hua": "权",
+                "star": "武曲",
+                "target": "丑",
+                "self": false,
+                "vis_self": false,
+                "role": "use",
+                "source_job": "田宅",
+                "target_job": "财帛",
+                "opposite": "未"
+              }
+            }
+          ],
+          "relevant_paths": [],
+          "excluded_paths": [],
+          "exceptions": [],
+          "missing_conditions": [
+            "若该用宫在其他主题下成为体宫，需在该主题透镜下重新评估。"
+          ],
+          "why_not": [
+            {
+              "condition": "returns_to_body",
+              "satisfied": false,
+              "detail": "用宮落点不在主题太極域内"
+            }
+          ],
+          "sources": [
+            "梁若瑜 hot_195757（用不離體）"
+          ]
+        },
+        {
+          "structure_id": "N-detach-戌-禄",
+          "title": "用離體（反证）",
+          "why_applies": "用宮飞化未回到主題太極，按「用不離體」不计入主題正向结构。",
+          "premises": [
+            {
+              "hop": {
+                "source": "戌",
+                "stem": "壬",
+                "hua": "禄",
+                "star": "天梁",
+                "target": "辰",
+                "self": false,
+                "vis_self": true,
+                "role": "use",
+                "source_job": "仆役",
+                "target_job": "兄弟",
+                "opposite": "戌"
+              }
+            }
+          ],
+          "relevant_paths": [],
+          "excluded_paths": [],
+          "exceptions": [],
+          "missing_conditions": [
+            "若该用宫在其他主题下成为体宫，需在该主题透镜下重新评估。"
+          ],
+          "why_not": [
+            {
+              "condition": "returns_to_body",
+              "satisfied": false,
+              "detail": "用宮落点不在主题太極域内"
+            }
+          ],
+          "sources": [
+            "梁若瑜 hot_195757（用不離體）"
+          ]
+        },
+        {
+          "structure_id": "N-detach-戌-科",
+          "title": "用離體（反证）",
+          "why_applies": "用宮飞化未回到主題太極，按「用不離體」不计入主題正向结构。",
+          "premises": [
+            {
+              "hop": {
+                "source": "戌",
+                "stem": "壬",
+                "hua": "科",
+                "star": "左辅",
+                "target": "寅",
+                "self": false,
+                "vis_self": false,
+                "role": "use",
+                "source_job": "仆役",
+                "target_job": "子女",
+                "opposite": "申"
+              }
+            }
+          ],
+          "relevant_paths": [],
+          "excluded_paths": [],
+          "exceptions": [],
+          "missing_conditions": [
+            "若该用宫在其他主题下成为体宫，需在该主题透镜下重新评估。"
+          ],
+          "why_not": [
+            {
+              "condition": "returns_to_body",
+              "satisfied": false,
+              "detail": "用宮落点不在主题太極域内"
+            }
+          ],
+          "sources": [
+            "梁若瑜 hot_195757（用不離體）"
+          ]
+        },
+        {
+          "structure_id": "N-detach-戌-忌",
+          "title": "用離體（反证）",
+          "why_applies": "用宮飞化未回到主題太極，按「用不離體」不计入主題正向结构。",
+          "premises": [
+            {
+              "hop": {
+                "source": "戌",
+                "stem": "壬",
+                "hua": "忌",
+                "star": "武曲",
+                "target": "丑",
+                "self": false,
+                "vis_self": false,
+                "role": "use",
+                "source_job": "仆役",
+                "target_job": "财帛",
+                "opposite": "未"
+              }
+            }
+          ],
+          "relevant_paths": [],
+          "excluded_paths": [],
+          "exceptions": [],
+          "missing_conditions": [
+            "若该用宫在其他主题下成为体宫，需在该主题透镜下重新评估。"
+          ],
+          "why_not": [
+            {
+              "condition": "returns_to_body",
+              "satisfied": false,
+              "detail": "用宮落点不在主题太極域内"
+            }
+          ],
+          "sources": [
+            "梁若瑜 hot_195757（用不離體）"
+          ]
+        }
+      ],
+      "unresolved": [
+        {
+          "structure": "E3-酉-禄",
+          "reason": "single_origin",
+          "detail": "独立来源不足两个，不构成会同"
+        },
+        {
+          "structure": "E3-酉-权",
+          "reason": "single_origin",
+          "detail": "独立来源不足两个，不构成会同"
+        },
+        {
+          "structure": "E3-丑-科",
+          "reason": "single_origin",
+          "detail": "独立来源不足两个，不构成会同"
+        },
+        {
+          "structure": "E3-丑-忌",
+          "reason": "single_origin",
+          "detail": "独立来源不足两个，不构成会同"
+        },
+        {
+          "structure": "E3-寅-禄",
+          "reason": "single_origin",
+          "detail": "独立来源不足两个，不构成会同"
+        },
+        {
+          "structure": "E3-寅-科",
+          "reason": "single_origin",
+          "detail": "独立来源不足两个，不构成会同"
+        },
+        {
+          "structure": "E3-巳-权",
+          "reason": "single_origin",
+          "detail": "独立来源不足两个，不构成会同"
+        },
+        {
+          "structure": "E3-辰-忌",
+          "reason": "single_origin",
+          "detail": "独立来源不足两个，不构成会同"
+        },
+        {
+          "structure": "E3-辰-禄",
+          "reason": "single_origin",
+          "detail": "独立来源不足两个，不构成会同"
+        },
+        {
+          "structure": "E3-亥-忌",
+          "reason": "single_origin",
+          "detail": "独立来源不足两个，不构成会同"
+        },
+        {
+          "path": "追禄",
+          "code": "no_matching_hop",
+          "reason": "化星不在盘或无符合条件续化，链条终止"
+        },
+        {
+          "path": "追禄",
+          "code": "no_matching_hop",
+          "reason": "化星不在盘或无符合条件续化，链条终止"
+        },
+        {
+          "path": "追禄",
+          "code": "no_matching_hop",
+          "reason": "化星不在盘或无符合条件续化，链条终止"
+        },
+        {
+          "path": "追禄",
+          "code": "no_matching_hop",
+          "reason": "化星不在盘或无符合条件续化，链条终止"
+        },
+        {
+          "path": "追禄",
+          "code": "no_matching_hop",
+          "reason": "化星不在盘或无符合条件续化，链条终止"
+        }
+      ],
+      "school_audit": [
+        {
+          "family": "engine",
+          "kind": "shared",
+          "label": "共用结构（不随流派设置关闭）",
+          "permitted": true,
+          "note": ""
+        },
+        {
+          "family": "xu",
+          "kind": "school_specific",
+          "label": "徐氏飞宫专属",
+          "permitted": true,
+          "note": ""
+        },
+        {
+          "family": "liang",
+          "kind": "school_specific",
+          "label": "梁氏飞星专属",
+          "permitted": true,
+          "note": ""
+        },
+        {
+          "family": "qipu",
+          "kind": "school_specific",
+          "label": "忌星棋谱结构（二手资料可计算子集）",
+          "permitted": false,
+          "note": ""
+        },
+        {
+          "family": "cai",
+          "kind": "school_specific",
+          "label": "蔡氏钦天四化结构",
+          "permitted": false,
+          "note": "部分结构算子已实现（T049–T053）；高阶秘仪 T061 正文未取得，保持 blocked。"
+        },
+        {
+          "family": "he_luo",
+          "kind": "school_specific",
+          "label": "河洛理数结构（待证子集）",
+          "permitted": false,
+          "note": "待证子集（T059/T060 partial）；理数应用缺可核原典，不展开断法。"
+        },
+        {
+          "family": "zhongzhou",
+          "kind": "school_specific",
+          "label": "中州派排盘口径",
+          "permitted": false,
+          "note": ""
+        },
+        {
+          "family": "beipai",
+          "kind": "school_specific",
+          "label": "北派自化结构",
+          "permitted": false,
+          "note": ""
+        }
+      ]
+    }
+  ],
+  "activation_example": {
+    "topic_id": "wealth",
+    "label": "财运",
+    "lens": {
+      "topic_id": "wealth",
+      "label": "财运",
+      "primary": {
+        "branch": "丑",
+        "job": "财帛"
+      },
+      "secondary_taiji": [
+        {
+          "branch": "巳",
+          "job": "命宫",
+          "roles": [
+            "体宫",
+            "六内",
+            "六亲"
+          ]
+        },
+        {
+          "branch": "丑",
+          "job": "财帛",
+          "roles": [
+            "用宫",
+            "六内",
+            "六事"
+          ]
+        }
+      ],
+      "use_palaces": [
+        {
+          "branch": "申",
+          "job": "田宅",
+          "roles": [
+            "体宫",
+            "六内",
+            "六事"
+          ]
+        },
+        {
+          "branch": "未",
+          "job": "福德",
+          "roles": [
+            "体宫",
+            "六内",
+            "六事"
+          ]
+        },
+        {
+          "branch": "巳",
+          "job": "命宫",
+          "roles": [
+            "体宫",
+            "六内",
+            "六亲"
+          ]
+        }
+      ],
+      "paired_palaces": [],
+      "palace_names": {
+        "巳": "命宫",
+        "辰": "兄弟",
+        "卯": "夫妻",
+        "寅": "子女",
+        "丑": "财帛",
+        "子": "疾厄",
+        "亥": "迁移",
+        "戌": "仆役",
+        "酉": "官禄",
+        "申": "田宅",
+        "未": "福德",
+        "午": "父母"
+      },
+      "contextual_roles": {
+        "子": [
+          "体宫",
+          "六内",
+          "六事"
+        ],
+        "丑": [
+          "用宫",
+          "六内",
+          "六事"
+        ],
+        "寅": [
+          "用宫",
+          "六外",
+          "六亲"
+        ],
+        "卯": [
+          "体宫",
+          "六外",
+          "六亲"
+        ],
+        "辰": [
+          "用宫",
+          "六外",
+          "六亲"
+        ],
+        "巳": [
+          "体宫",
+          "六内",
+          "六亲"
+        ],
+        "午": [
+          "体宫",
+          "六外",
+          "六亲"
+        ],
+        "未": [
+          "体宫",
+          "六内",
+          "六事"
+        ],
+        "申": [
+          "体宫",
+          "六内",
+          "六事"
+        ],
+        "酉": [
+          "用宫",
+          "六内",
+          "六事"
+        ],
+        "戌": [
+          "用宫",
+          "六外",
+          "六亲"
+        ],
+        "亥": [
+          "用宫",
+          "六外",
+          "六事"
+        ]
+      },
+      "applicable_school": "shared",
+      "supporting_doctrine": [
+        "qintian 02-taiji（A01/A03 f02 立太极/中太极）",
+        "qintian verified-supplements §四（六体/六用/六亲/六事分组）"
+      ],
+      "excluded": [
+        "忌入内/外宫的收藏解须按六内六外口径，不单列吉凶分数。"
+      ]
+    },
+    "activation": {
+      "family": "topic_activation",
+      "signals": [
+        {
+          "layer": "大限",
+          "hua": "禄",
+          "star": "贪狼",
+          "target": "丑",
+          "target_name": "财帛",
+          "L": 0,
+          "flags": [
+            "引动生年禄",
+            "入生年四化宫(禄)"
+          ]
+        },
+        {
+          "layer": "流日",
+          "hua": "科",
+          "star": "武曲",
+          "target": "丑",
+          "target_name": "财帛",
+          "L": 1,
+          "flags": [
+            "入生年四化宫(禄)"
+          ]
+        }
+      ],
+      "matched_edge_ids": [
+        "E3-0"
+      ],
+      "persistent_conditions": [
+        {
+          "family": "persistent_condition",
+          "hua": "禄",
+          "star": "贪狼",
+          "palace": "丑",
+          "job": "财帛",
+          "note": "生年体象持续在场；当期是否应事须另看飞化激活。"
+        }
+      ]
+    },
+    "temporal": {
+      "inheritance": [],
+      "funnel": [],
+      "structural_recurrence": []
+    },
+    "natal_kernel": {
+      "lens": {
+        "topic_id": "wealth",
+        "label": "财运",
+        "primary": {
+          "branch": "丑",
+          "job": "财帛"
+        },
+        "secondary_taiji": [
+          {
+            "branch": "巳",
+            "job": "命宫",
+            "roles": [
+              "体宫",
+              "六内",
+              "六亲"
+            ]
+          },
+          {
+            "branch": "丑",
+            "job": "财帛",
+            "roles": [
+              "用宫",
+              "六内",
+              "六事"
+            ]
+          }
+        ],
+        "use_palaces": [
+          {
+            "branch": "申",
+            "job": "田宅",
+            "roles": [
+              "体宫",
+              "六内",
+              "六事"
+            ]
+          },
+          {
+            "branch": "未",
+            "job": "福德",
+            "roles": [
+              "体宫",
+              "六内",
+              "六事"
+            ]
+          },
+          {
+            "branch": "巳",
+            "job": "命宫",
+            "roles": [
+              "体宫",
+              "六内",
+              "六亲"
+            ]
+          }
+        ],
+        "paired_palaces": [],
+        "palace_names": {
+          "巳": "命宫",
+          "辰": "兄弟",
+          "卯": "夫妻",
+          "寅": "子女",
+          "丑": "财帛",
+          "子": "疾厄",
+          "亥": "迁移",
+          "戌": "仆役",
+          "酉": "官禄",
+          "申": "田宅",
+          "未": "福德",
+          "午": "父母"
+        },
+        "contextual_roles": {
+          "子": [
+            "体宫",
+            "六内",
+            "六事"
+          ],
+          "丑": [
+            "用宫",
+            "六内",
+            "六事"
+          ],
+          "寅": [
+            "用宫",
+            "六外",
+            "六亲"
+          ],
+          "卯": [
+            "体宫",
+            "六外",
+            "六亲"
+          ],
+          "辰": [
+            "用宫",
+            "六外",
+            "六亲"
+          ],
+          "巳": [
+            "体宫",
+            "六内",
+            "六亲"
+          ],
+          "午": [
+            "体宫",
+            "六外",
+            "六亲"
+          ],
+          "未": [
+            "体宫",
+            "六内",
+            "六事"
+          ],
+          "申": [
+            "体宫",
+            "六内",
+            "六事"
+          ],
+          "酉": [
+            "用宫",
+            "六内",
+            "六事"
+          ],
+          "戌": [
+            "用宫",
+            "六外",
+            "六亲"
+          ],
+          "亥": [
+            "用宫",
+            "六外",
+            "六事"
+          ]
+        },
+        "applicable_school": "shared",
+        "supporting_doctrine": [
+          "qintian 02-taiji（A01/A03 f02 立太极/中太极）",
+          "qintian verified-supplements §四（六体/六用/六亲/六事分组）"
+        ],
+        "excluded": [
+          "忌入内/外宫的收藏解须按六内六外口径，不单列吉凶分数。"
+        ]
+      },
+      "nodes": [
+        {
+          "node_id": "natal-0",
+          "kind": "natal",
+          "label": "生年禄贪狼坐财帛",
+          "payload": {
+            "hua": "禄",
+            "star": "贪狼",
+            "palace": "丑",
+            "job": "财帛"
+          },
+          "school": "engine",
+          "source": "生年四化（体，先天定数）"
+        },
+        {
+          "node_id": "flight-0",
+          "kind": "flight",
+          "label": "疾厄科武曲→财帛",
+          "payload": {
+            "source": "子",
+            "stem": "甲",
+            "hua": "科",
+            "star": "武曲",
+            "target": "丑",
+            "self": false,
+            "vis_self": false,
+            "role": "neutral",
+            "source_job": "疾厄",
+            "target_job": "财帛",
+            "opposite": "未"
+          },
+          "school": "engine",
+          "source": "飞宫/自化（用，后天变数；释义家族见所属超边）"
+        },
+        {
+          "node_id": "flight-1",
+          "kind": "flight",
+          "label": "财帛禄天机→兄弟",
+          "payload": {
+            "source": "丑",
+            "stem": "乙",
+            "hua": "禄",
+            "star": "天机",
+            "target": "辰",
+            "self": false,
+            "vis_self": false,
+            "role": "body",
+            "source_job": "财帛",
+            "target_job": "兄弟",
+            "opposite": "戌"
+          },
+          "school": "engine",
+          "source": "飞宫/自化（用，后天变数；释义家族见所属超边）"
+        },
+        {
+          "node_id": "flight-2",
+          "kind": "flight",
+          "label": "财帛权天梁→兄弟",
+          "payload": {
+            "source": "丑",
+            "stem": "乙",
+            "hua": "权",
+            "star": "天梁",
+            "target": "辰",
+            "self": false,
+            "vis_self": false,
+            "role": "body",
+            "source_job": "财帛",
+            "target_job": "兄弟",
+            "opposite": "戌"
+          },
+          "school": "engine",
+          "source": "飞宫/自化（用，后天变数；释义家族见所属超边）"
+        },
+        {
+          "node_id": "flight-3",
+          "kind": "flight",
+          "label": "财帛科紫微→命宫",
+          "payload": {
+            "source": "丑",
+            "stem": "乙",
+            "hua": "科",
+            "star": "紫微",
+            "target": "巳",
+            "self": false,
+            "vis_self": false,
+            "role": "body",
+            "source_job": "财帛",
+            "target_job": "命宫",
+            "opposite": "亥"
+          },
+          "school": "engine",
+          "source": "飞宫/自化（用，后天变数；释义家族见所属超边）"
+        },
+        {
+          "node_id": "flight-4",
+          "kind": "flight",
+          "label": "财帛忌太阴→疾厄",
+          "payload": {
+            "source": "丑",
+            "stem": "乙",
+            "hua": "忌",
+            "star": "太阴",
+            "target": "子",
+            "self": false,
+            "vis_self": false,
+            "role": "body",
+            "source_job": "财帛",
+            "target_job": "疾厄",
+            "opposite": "午"
+          },
+          "school": "engine",
+          "source": "飞宫/自化（用，后天变数；释义家族见所属超边）"
+        },
+        {
+          "node_id": "flight-5",
+          "kind": "flight",
+          "label": "子女科武曲→财帛",
+          "payload": {
+            "source": "寅",
+            "stem": "甲",
+            "hua": "科",
+            "star": "武曲",
+            "target": "丑",
+            "self": false,
+            "vis_self": false,
+            "role": "neutral",
+            "source_job": "子女",
+            "target_job": "财帛",
+            "opposite": "未"
+          },
+          "school": "engine",
+          "source": "飞宫/自化（用，后天变数；释义家族见所属超边）"
+        },
+        {
+          "node_id": "flight-6",
+          "kind": "flight",
+          "label": "夫妻科紫微→命宫",
+          "payload": {
+            "source": "卯",
+            "stem": "乙",
+            "hua": "科",
+            "star": "紫微",
+            "target": "巳",
+            "self": false,
+            "vis_self": false,
+            "role": "neutral",
+            "source_job": "夫妻",
+            "target_job": "命宫",
+            "opposite": "亥"
+          },
+          "school": "engine",
+          "source": "飞宫/自化（用，后天变数；释义家族见所属超边）"
+        },
+        {
+          "node_id": "flight-7",
+          "kind": "flight",
+          "label": "命宫禄太阴→疾厄",
+          "payload": {
+            "source": "巳",
+            "stem": "丁",
+            "hua": "禄",
+            "star": "太阴",
+            "target": "子",
+            "self": false,
+            "vis_self": false,
+            "role": "use",
+            "source_job": "命宫",
+            "target_job": "疾厄",
+            "opposite": "午"
+          },
+          "school": "engine",
+          "source": "飞宫/自化（用，后天变数；释义家族见所属超边）"
+        },
+        {
+          "node_id": "flight-8",
+          "kind": "flight",
+          "label": "命宫权天同→疾厄",
+          "payload": {
+            "source": "巳",
+            "stem": "丁",
+            "hua": "权",
+            "star": "天同",
+            "target": "子",
+            "self": false,
+            "vis_self": false,
+            "role": "use",
+            "source_job": "命宫",
+            "target_job": "疾厄",
+            "opposite": "午"
+          },
+          "school": "engine",
+          "source": "飞宫/自化（用，后天变数；释义家族见所属超边）"
+        },
+        {
+          "node_id": "flight-9",
+          "kind": "flight",
+          "label": "命宫科天机→兄弟",
+          "payload": {
+            "source": "巳",
+            "stem": "丁",
+            "hua": "科",
+            "star": "天机",
+            "target": "辰",
+            "self": false,
+            "vis_self": false,
+            "role": "use",
+            "source_job": "命宫",
+            "target_job": "兄弟",
+            "opposite": "戌"
+          },
+          "school": "engine",
+          "source": "飞宫/自化（用，后天变数；释义家族见所属超边）"
+        },
+        {
+          "node_id": "flight-10",
+          "kind": "flight",
+          "label": "命宫忌巨门→子女",
+          "payload": {
+            "source": "巳",
+            "stem": "丁",
+            "hua": "忌",
+            "star": "巨门",
+            "target": "寅",
+            "self": false,
+            "vis_self": false,
+            "role": "use",
+            "source_job": "命宫",
+            "target_job": "子女",
+            "opposite": "申"
+          },
+          "school": "engine",
+          "source": "飞宫/自化（用，后天变数；释义家族见所属超边）"
+        },
+        {
+          "node_id": "flight-11",
+          "kind": "flight",
+          "label": "父母禄贪狼→财帛",
+          "payload": {
+            "source": "午",
+            "stem": "戊",
+            "hua": "禄",
+            "star": "贪狼",
+            "target": "丑",
+            "self": false,
+            "vis_self": false,
+            "role": "neutral",
+            "source_job": "父母",
+            "target_job": "财帛",
+            "opposite": "未"
+          },
+          "school": "engine",
+          "source": "飞宫/自化（用，后天变数；释义家族见所属超边）"
+        },
+        {
+          "node_id": "flight-12",
+          "kind": "flight",
+          "label": "福德禄武曲→财帛",
+          "payload": {
+            "source": "未",
+            "stem": "己",
+            "hua": "禄",
+            "star": "武曲",
+            "target": "丑",
+            "self": false,
+            "vis_self": true,
+            "role": "use",
+            "source_job": "福德",
+            "target_job": "财帛",
+            "opposite": "未"
+          },
+          "school": "engine",
+          "source": "飞宫/自化（用，后天变数；释义家族见所属超边）"
+        },
+        {
+          "node_id": "flight-13",
+          "kind": "flight",
+          "label": "福德权贪狼→财帛",
+          "payload": {
+            "source": "未",
+            "stem": "己",
+            "hua": "权",
+            "star": "贪狼",
+            "target": "丑",
+            "self": false,
+            "vis_self": true,
+            "role": "use",
+            "source_job": "福德",
+            "target_job": "财帛",
+            "opposite": "未"
+          },
+          "school": "engine",
+          "source": "飞宫/自化（用，后天变数；释义家族见所属超边）"
+        },
+        {
+          "node_id": "flight-14",
+          "kind": "flight",
+          "label": "福德科天梁→兄弟",
+          "payload": {
+            "source": "未",
+            "stem": "己",
+            "hua": "科",
+            "star": "天梁",
+            "target": "辰",
+            "self": false,
+            "vis_self": false,
+            "role": "use",
+            "source_job": "福德",
+            "target_job": "兄弟",
+            "opposite": "戌"
+          },
+          "school": "engine",
+          "source": "飞宫/自化（用，后天变数；释义家族见所属超边）"
+        },
+        {
+          "node_id": "flight-15",
+          "kind": "flight",
+          "label": "福德忌文曲→迁移",
+          "payload": {
+            "source": "未",
+            "stem": "己",
+            "hua": "忌",
+            "star": "文曲",
+            "target": "亥",
+            "self": false,
+            "vis_self": false,
+            "role": "use",
+            "source_job": "福德",
+            "target_job": "迁移",
+            "opposite": "巳"
+          },
+          "school": "engine",
+          "source": "飞宫/自化（用，后天变数；释义家族见所属超边）"
+        },
+        {
+          "node_id": "flight-16",
+          "kind": "flight",
+          "label": "田宅禄太阳→子女",
+          "payload": {
+            "source": "申",
+            "stem": "庚",
+            "hua": "禄",
+            "star": "太阳",
+            "target": "寅",
+            "self": false,
+            "vis_self": true,
+            "role": "use",
+            "source_job": "田宅",
+            "target_job": "子女",
+            "opposite": "申"
+          },
+          "school": "engine",
+          "source": "飞宫/自化（用，后天变数；释义家族见所属超边）"
+        },
+        {
+          "node_id": "flight-17",
+          "kind": "flight",
+          "label": "田宅权武曲→财帛",
+          "payload": {
+            "source": "申",
+            "stem": "庚",
+            "hua": "权",
+            "star": "武曲",
+            "target": "丑",
+            "self": false,
+            "vis_self": false,
+            "role": "use",
+            "source_job": "田宅",
+            "target_job": "财帛",
+            "opposite": "未"
+          },
+          "school": "engine",
+          "source": "飞宫/自化（用，后天变数；释义家族见所属超边）"
+        },
+        {
+          "node_id": "flight-18",
+          "kind": "flight",
+          "label": "田宅科太阴→疾厄",
+          "payload": {
+            "source": "申",
+            "stem": "庚",
+            "hua": "科",
+            "star": "太阴",
+            "target": "子",
+            "self": false,
+            "vis_self": false,
+            "role": "use",
+            "source_job": "田宅",
+            "target_job": "疾厄",
+            "opposite": "午"
+          },
+          "school": "engine",
+          "source": "飞宫/自化（用，后天变数；释义家族见所属超边）"
+        },
+        {
+          "node_id": "flight-19",
+          "kind": "flight",
+          "label": "田宅忌天同→疾厄",
+          "payload": {
+            "source": "申",
+            "stem": "庚",
+            "hua": "忌",
+            "star": "天同",
+            "target": "子",
+            "self": false,
+            "vis_self": false,
+            "role": "use",
+            "source_job": "田宅",
+            "target_job": "疾厄",
+            "opposite": "午"
+          },
+          "school": "engine",
+          "source": "飞宫/自化（用，后天变数；释义家族见所属超边）"
+        },
+        {
+          "node_id": "flight-20",
+          "kind": "flight",
+          "label": "仆役权紫微→命宫",
+          "payload": {
+            "source": "戌",
+            "stem": "壬",
+            "hua": "权",
+            "star": "紫微",
+            "target": "巳",
+            "self": false,
+            "vis_self": false,
+            "role": "neutral",
+            "source_job": "仆役",
+            "target_job": "命宫",
+            "opposite": "亥"
+          },
+          "school": "engine",
+          "source": "飞宫/自化（用，后天变数；释义家族见所属超边）"
+        },
+        {
+          "node_id": "flight-21",
+          "kind": "flight",
+          "label": "仆役忌武曲→财帛",
+          "payload": {
+            "source": "戌",
+            "stem": "壬",
+            "hua": "忌",
+            "star": "武曲",
+            "target": "丑",
+            "self": false,
+            "vis_self": false,
+            "role": "neutral",
+            "source_job": "仆役",
+            "target_job": "财帛",
+            "opposite": "未"
+          },
+          "school": "engine",
+          "source": "飞宫/自化（用，后天变数；释义家族见所属超边）"
+        },
+        {
+          "node_id": "flight-22",
+          "kind": "flight",
+          "label": "迁移忌贪狼→财帛",
+          "payload": {
+            "source": "亥",
+            "stem": "癸",
+            "hua": "忌",
+            "star": "贪狼",
+            "target": "丑",
+            "self": false,
+            "vis_self": false,
+            "role": "neutral",
+            "source_job": "迁移",
+            "target_job": "财帛",
+            "opposite": "未"
+          },
+          "school": "engine",
+          "source": "飞宫/自化（用，后天变数；释义家族见所属超边）"
+        }
+      ],
+      "edges": [
+        {
+          "edge_id": "E1-0",
+          "relation": "use_to_body",
+          "node_ids": [
+            "flight-12"
+          ],
+          "origin_ids": [
+            "未"
+          ],
+          "path_deps": [],
+          "premise_summary": "用宮福德化禄武曲入體宮财帛",
+          "school": "liang",
+          "sources": [
+            "梁若瑜 hot_195757（用歸於體）"
+          ],
+          "exceptions": []
+        },
+        {
+          "edge_id": "E1-1",
+          "relation": "use_to_body",
+          "node_ids": [
+            "flight-13"
+          ],
+          "origin_ids": [
+            "未"
+          ],
+          "path_deps": [],
+          "premise_summary": "用宮福德化权贪狼入體宮财帛",
+          "school": "liang",
+          "sources": [
+            "梁若瑜 hot_195757（用歸於體）"
+          ],
+          "exceptions": []
+        },
+        {
+          "edge_id": "E1-2",
+          "relation": "use_to_body",
+          "node_ids": [
+            "flight-17"
+          ],
+          "origin_ids": [
+            "申"
+          ],
+          "path_deps": [],
+          "premise_summary": "用宮田宅化权武曲入體宮财帛",
+          "school": "liang",
+          "sources": [
+            "梁若瑜 hot_195757（用歸於體）"
+          ],
+          "exceptions": []
+        },
+        {
+          "edge_id": "E3-0",
+          "relation": "corroborates",
+          "node_ids": [
+            "flight-0",
+            "flight-5"
+          ],
+          "origin_ids": [
+            "子",
+            "寅"
+          ],
+          "path_deps": [],
+          "premise_summary": "财帛有 2 个独立来源化科（异星可）",
+          "school": "liang",
+          "sources": [
+            "梁若瑜 hot_195757（独立来源；追禄同星）"
+          ],
+          "exceptions": []
+        },
+        {
+          "edge_id": "E3-1",
+          "relation": "corroborates",
+          "node_ids": [
+            "flight-11",
+            "flight-12"
+          ],
+          "origin_ids": [
+            "午",
+            "未"
+          ],
+          "path_deps": [],
+          "premise_summary": "财帛有 2 个独立来源化禄（异星可）",
+          "school": "liang",
+          "sources": [
+            "梁若瑜 hot_195757（独立来源；追禄同星）"
+          ],
+          "exceptions": []
+        },
+        {
+          "edge_id": "E3-2",
+          "relation": "corroborates",
+          "node_ids": [
+            "flight-13",
+            "flight-17"
+          ],
+          "origin_ids": [
+            "未",
+            "申"
+          ],
+          "path_deps": [],
+          "premise_summary": "财帛有 2 个独立来源化权（异星可）",
+          "school": "liang",
+          "sources": [
+            "梁若瑜 hot_195757（独立来源；追禄同星）"
+          ],
+          "exceptions": []
+        },
+        {
+          "edge_id": "E3-3",
+          "relation": "corroborates",
+          "node_ids": [
+            "flight-21",
+            "flight-22"
+          ],
+          "origin_ids": [
+            "亥",
+            "戌"
+          ],
+          "path_deps": [],
+          "premise_summary": "财帛有 2 个独立来源化忌（异星可）",
+          "school": "liang",
+          "sources": [
+            "梁若瑜 hot_195757（独立来源；追禄同星）"
+          ],
+          "exceptions": []
+        },
+        {
+          "edge_id": "E3-4",
+          "relation": "corroborates",
+          "node_ids": [
+            "flight-9",
+            "flight-14"
+          ],
+          "origin_ids": [
+            "巳",
+            "未"
+          ],
+          "path_deps": [],
+          "premise_summary": "兄弟有 2 个独立来源化科（异星可）",
+          "school": "liang",
+          "sources": [
+            "梁若瑜 hot_195757（独立来源；追禄同星）"
+          ],
+          "exceptions": []
+        },
+        {
+          "edge_id": "E3-5",
+          "relation": "corroborates",
+          "node_ids": [
+            "flight-3",
+            "flight-6"
+          ],
+          "origin_ids": [
+            "丑",
+            "卯"
+          ],
+          "path_deps": [],
+          "premise_summary": "命宫有 2 个独立来源化科（异星可）",
+          "school": "liang",
+          "sources": [
+            "梁若瑜 hot_195757（独立来源；追禄同星）"
+          ],
+          "exceptions": []
+        },
+        {
+          "edge_id": "E3-6",
+          "relation": "corroborates",
+          "node_ids": [
+            "flight-4",
+            "flight-19"
+          ],
+          "origin_ids": [
+            "丑",
+            "申"
+          ],
+          "path_deps": [],
+          "premise_summary": "疾厄有 2 个独立来源化忌（异星可）",
+          "school": "liang",
+          "sources": [
+            "梁若瑜 hot_195757（独立来源；追禄同星）"
+          ],
+          "exceptions": []
+        },
+        {
+          "edge_id": "E4-0",
+          "relation": "combo",
+          "node_ids": [
+            "flight-11",
+            "flight-22"
+          ],
+          "origin_ids": [
+            "午",
+            "亥"
+          ],
+          "path_deps": [
+            "flight-11",
+            "flight-22"
+          ],
+          "premise_summary": "同星贪狼祿忌會聚於财帛",
+          "school": "liang",
+          "sources": [
+            "既有 lu_ji_jiaohui 结构"
+          ],
+          "exceptions": [
+            "不同星曜的祿忌不構成本會聚"
+          ]
+        },
+        {
+          "edge_id": "E4-1",
+          "relation": "combo",
+          "node_ids": [
+            "flight-12",
+            "flight-21"
+          ],
+          "origin_ids": [
+            "未",
+            "戌"
+          ],
+          "path_deps": [
+            "flight-12",
+            "flight-21"
+          ],
+          "premise_summary": "同星武曲祿忌會聚於财帛",
+          "school": "liang",
+          "sources": [
+            "既有 lu_ji_jiaohui 结构"
+          ],
+          "exceptions": [
+            "不同星曜的祿忌不構成本會聚"
+          ]
+        }
+      ],
+      "positive_proofs": [
+        {
+          "structure_id": "E1-0",
+          "title": "用歸於體",
+          "why_applies": "用宮之象回到主太極體宮，符合「用歸於體」的梁氏前提。",
+          "premises": [
+            {
+              "node_id": "flight-12",
+              "hop": {
+                "source": "未",
+                "stem": "己",
+                "hua": "禄",
+                "star": "武曲",
+                "target": "丑",
+                "self": false,
+                "vis_self": true,
+                "role": "use",
+                "source_job": "福德",
+                "target_job": "财帛",
+                "opposite": "未"
+              },
+              "role": "use→body"
+            }
+          ],
+          "relevant_paths": [
+            {
+              "kind": "追禄",
+              "start": "未",
+              "start_job": "福德",
+              "linkage": "use_to_body",
+              "path": [
+                "未",
+                "丑"
+              ],
+              "stars": [
+                "武曲"
+              ],
+              "steps": [
+                {
+                  "source": "未",
+                  "stem": "己",
+                  "hua": "禄",
+                  "star": "武曲",
+                  "target": "丑",
+                  "self": false,
+                  "vis_self": true
+                }
+              ],
+              "termination": "断链（无符合条件的续化）",
+              "note": "",
+              "termination_code": "no_matching_hop",
+              "truncated": false,
+              "requested_degree": null,
+              "degree_reached": false
+            }
+          ],
+          "excluded_paths": [
+            "禄转忌@财帛（主题域外，排除）",
+            "追忌@财帛（主题域外，排除）",
+            "追禄@财帛（主题域外，排除）",
+            "禄转忌@田宅（主题域外，排除）",
+            "追忌@田宅（主题域外，排除）",
+            "追禄@田宅（主题域外，排除）",
+            "禄转忌@命宫（主题域外，排除）",
+            "追忌@命宫（主题域外，排除）",
+            "追禄@命宫（主题域外，排除）"
+          ],
+          "exceptions": [],
+          "missing_conditions": [
+            "追权续转未取得可核前提，本结构不含追权链。"
+          ],
+          "why_not": [
+            {
+              "condition": "liang_family_permitted",
+              "satisfied": true,
+              "detail": "配置放行 liang 家族"
+            },
+            {
+              "condition": "hop_node_bound",
+              "satisfied": true,
+              "detail": "用宮飞化节点已绑定"
+            }
+          ],
+          "sources": [
+            "梁若瑜 hot_195757（用歸於體）"
+          ]
+        },
+        {
+          "structure_id": "E1-1",
+          "title": "用歸於體",
+          "why_applies": "用宮之象回到主太極體宮，符合「用歸於體」的梁氏前提。",
+          "premises": [
+            {
+              "node_id": "flight-13",
+              "hop": {
+                "source": "未",
+                "stem": "己",
+                "hua": "权",
+                "star": "贪狼",
+                "target": "丑",
+                "self": false,
+                "vis_self": true,
+                "role": "use",
+                "source_job": "福德",
+                "target_job": "财帛",
+                "opposite": "未"
+              },
+              "role": "use→body"
+            }
+          ],
+          "relevant_paths": [
+            {
+              "kind": "追禄",
+              "start": "未",
+              "start_job": "福德",
+              "linkage": "use_to_body",
+              "path": [
+                "未",
+                "丑"
+              ],
+              "stars": [
+                "武曲"
+              ],
+              "steps": [
+                {
+                  "source": "未",
+                  "stem": "己",
+                  "hua": "禄",
+                  "star": "武曲",
+                  "target": "丑",
+                  "self": false,
+                  "vis_self": true
+                }
+              ],
+              "termination": "断链（无符合条件的续化）",
+              "note": "",
+              "termination_code": "no_matching_hop",
+              "truncated": false,
+              "requested_degree": null,
+              "degree_reached": false
+            }
+          ],
+          "excluded_paths": [
+            "禄转忌@财帛（主题域外，排除）",
+            "追忌@财帛（主题域外，排除）",
+            "追禄@财帛（主题域外，排除）",
+            "禄转忌@田宅（主题域外，排除）",
+            "追忌@田宅（主题域外，排除）",
+            "追禄@田宅（主题域外，排除）",
+            "禄转忌@命宫（主题域外，排除）",
+            "追忌@命宫（主题域外，排除）",
+            "追禄@命宫（主题域外，排除）"
+          ],
+          "exceptions": [],
+          "missing_conditions": [
+            "追权续转未取得可核前提，本结构不含追权链。"
+          ],
+          "why_not": [
+            {
+              "condition": "liang_family_permitted",
+              "satisfied": true,
+              "detail": "配置放行 liang 家族"
+            },
+            {
+              "condition": "hop_node_bound",
+              "satisfied": true,
+              "detail": "用宮飞化节点已绑定"
+            }
+          ],
+          "sources": [
+            "梁若瑜 hot_195757（用歸於體）"
+          ]
+        },
+        {
+          "structure_id": "E1-2",
+          "title": "用歸於體",
+          "why_applies": "用宮之象回到主太極體宮，符合「用歸於體」的梁氏前提。",
+          "premises": [
+            {
+              "node_id": "flight-17",
+              "hop": {
+                "source": "申",
+                "stem": "庚",
+                "hua": "权",
+                "star": "武曲",
+                "target": "丑",
+                "self": false,
+                "vis_self": false,
+                "role": "use",
+                "source_job": "田宅",
+                "target_job": "财帛",
+                "opposite": "未"
+              },
+              "role": "use→body"
+            }
+          ],
+          "relevant_paths": [
+            {
+              "kind": "追禄",
+              "start": "未",
+              "start_job": "福德",
+              "linkage": "use_to_body",
+              "path": [
+                "未",
+                "丑"
+              ],
+              "stars": [
+                "武曲"
+              ],
+              "steps": [
+                {
+                  "source": "未",
+                  "stem": "己",
+                  "hua": "禄",
+                  "star": "武曲",
+                  "target": "丑",
+                  "self": false,
+                  "vis_self": true
+                }
+              ],
+              "termination": "断链（无符合条件的续化）",
+              "note": "",
+              "termination_code": "no_matching_hop",
+              "truncated": false,
+              "requested_degree": null,
+              "degree_reached": false
+            }
+          ],
+          "excluded_paths": [
+            "禄转忌@财帛（主题域外，排除）",
+            "追忌@财帛（主题域外，排除）",
+            "追禄@财帛（主题域外，排除）",
+            "禄转忌@田宅（主题域外，排除）",
+            "追忌@田宅（主题域外，排除）",
+            "追禄@田宅（主题域外，排除）",
+            "禄转忌@命宫（主题域外，排除）",
+            "追忌@命宫（主题域外，排除）",
+            "追禄@命宫（主题域外，排除）"
+          ],
+          "exceptions": [],
+          "missing_conditions": [
+            "追权续转未取得可核前提，本结构不含追权链。"
+          ],
+          "why_not": [
+            {
+              "condition": "liang_family_permitted",
+              "satisfied": true,
+              "detail": "配置放行 liang 家族"
+            },
+            {
+              "condition": "hop_node_bound",
+              "satisfied": true,
+              "detail": "用宮飞化节点已绑定"
+            }
+          ],
+          "sources": [
+            "梁若瑜 hot_195757（用歸於體）"
+          ]
+        }
+      ],
+      "negative_proofs": [
+        {
+          "structure_id": "N-detach-巳-禄",
+          "title": "用離體（反证）",
+          "why_applies": "用宮飞化未回到主題太極，按「用不離體」不计入主題正向结构。",
+          "premises": [
+            {
+              "hop": {
+                "source": "巳",
+                "stem": "丁",
+                "hua": "禄",
+                "star": "太阴",
+                "target": "子",
+                "self": false,
+                "vis_self": false,
+                "role": "use",
+                "source_job": "命宫",
+                "target_job": "疾厄",
+                "opposite": "午"
+              }
+            }
+          ],
+          "relevant_paths": [],
+          "excluded_paths": [],
+          "exceptions": [],
+          "missing_conditions": [
+            "若该用宫在其他主题下成为体宫，需在该主题透镜下重新评估。"
+          ],
+          "why_not": [
+            {
+              "condition": "returns_to_body",
+              "satisfied": false,
+              "detail": "用宮落点不在主题太極域内"
+            }
+          ],
+          "sources": [
+            "梁若瑜 hot_195757（用不離體）"
+          ]
+        },
+        {
+          "structure_id": "N-detach-巳-权",
+          "title": "用離體（反证）",
+          "why_applies": "用宮飞化未回到主題太極，按「用不離體」不计入主題正向结构。",
+          "premises": [
+            {
+              "hop": {
+                "source": "巳",
+                "stem": "丁",
+                "hua": "权",
+                "star": "天同",
+                "target": "子",
+                "self": false,
+                "vis_self": false,
+                "role": "use",
+                "source_job": "命宫",
+                "target_job": "疾厄",
+                "opposite": "午"
+              }
+            }
+          ],
+          "relevant_paths": [],
+          "excluded_paths": [],
+          "exceptions": [],
+          "missing_conditions": [
+            "若该用宫在其他主题下成为体宫，需在该主题透镜下重新评估。"
+          ],
+          "why_not": [
+            {
+              "condition": "returns_to_body",
+              "satisfied": false,
+              "detail": "用宮落点不在主题太極域内"
+            }
+          ],
+          "sources": [
+            "梁若瑜 hot_195757（用不離體）"
+          ]
+        },
+        {
+          "structure_id": "N-detach-巳-科",
+          "title": "用離體（反证）",
+          "why_applies": "用宮飞化未回到主題太極，按「用不離體」不计入主題正向结构。",
+          "premises": [
+            {
+              "hop": {
+                "source": "巳",
+                "stem": "丁",
+                "hua": "科",
+                "star": "天机",
+                "target": "辰",
+                "self": false,
+                "vis_self": false,
+                "role": "use",
+                "source_job": "命宫",
+                "target_job": "兄弟",
+                "opposite": "戌"
+              }
+            }
+          ],
+          "relevant_paths": [],
+          "excluded_paths": [],
+          "exceptions": [],
+          "missing_conditions": [
+            "若该用宫在其他主题下成为体宫，需在该主题透镜下重新评估。"
+          ],
+          "why_not": [
+            {
+              "condition": "returns_to_body",
+              "satisfied": false,
+              "detail": "用宮落点不在主题太極域内"
+            }
+          ],
+          "sources": [
+            "梁若瑜 hot_195757（用不離體）"
+          ]
+        },
+        {
+          "structure_id": "N-detach-巳-忌",
+          "title": "用離體（反证）",
+          "why_applies": "用宮飞化未回到主題太極，按「用不離體」不计入主題正向结构。",
+          "premises": [
+            {
+              "hop": {
+                "source": "巳",
+                "stem": "丁",
+                "hua": "忌",
+                "star": "巨门",
+                "target": "寅",
+                "self": false,
+                "vis_self": false,
+                "role": "use",
+                "source_job": "命宫",
+                "target_job": "子女",
+                "opposite": "申"
+              }
+            }
+          ],
+          "relevant_paths": [],
+          "excluded_paths": [],
+          "exceptions": [],
+          "missing_conditions": [
+            "若该用宫在其他主题下成为体宫，需在该主题透镜下重新评估。"
+          ],
+          "why_not": [
+            {
+              "condition": "returns_to_body",
+              "satisfied": false,
+              "detail": "用宮落点不在主题太極域内"
+            }
+          ],
+          "sources": [
+            "梁若瑜 hot_195757（用不離體）"
+          ]
+        },
+        {
+          "structure_id": "N-detach-未-科",
+          "title": "用離體（反证）",
+          "why_applies": "用宮飞化未回到主題太極，按「用不離體」不计入主題正向结构。",
+          "premises": [
+            {
+              "hop": {
+                "source": "未",
+                "stem": "己",
+                "hua": "科",
+                "star": "天梁",
+                "target": "辰",
+                "self": false,
+                "vis_self": false,
+                "role": "use",
+                "source_job": "福德",
+                "target_job": "兄弟",
+                "opposite": "戌"
+              }
+            }
+          ],
+          "relevant_paths": [],
+          "excluded_paths": [],
+          "exceptions": [],
+          "missing_conditions": [
+            "若该用宫在其他主题下成为体宫，需在该主题透镜下重新评估。"
+          ],
+          "why_not": [
+            {
+              "condition": "returns_to_body",
+              "satisfied": false,
+              "detail": "用宮落点不在主题太極域内"
+            }
+          ],
+          "sources": [
+            "梁若瑜 hot_195757（用不離體）"
+          ]
+        },
+        {
+          "structure_id": "N-detach-未-忌",
+          "title": "用離體（反证）",
+          "why_applies": "用宮飞化未回到主題太極，按「用不離體」不计入主題正向结构。",
+          "premises": [
+            {
+              "hop": {
+                "source": "未",
+                "stem": "己",
+                "hua": "忌",
+                "star": "文曲",
+                "target": "亥",
+                "self": false,
+                "vis_self": false,
+                "role": "use",
+                "source_job": "福德",
+                "target_job": "迁移",
+                "opposite": "巳"
+              }
+            }
+          ],
+          "relevant_paths": [],
+          "excluded_paths": [],
+          "exceptions": [],
+          "missing_conditions": [
+            "若该用宫在其他主题下成为体宫，需在该主题透镜下重新评估。"
+          ],
+          "why_not": [
+            {
+              "condition": "returns_to_body",
+              "satisfied": false,
+              "detail": "用宮落点不在主题太極域内"
+            }
+          ],
+          "sources": [
+            "梁若瑜 hot_195757（用不離體）"
+          ]
+        },
+        {
+          "structure_id": "N-detach-申-禄",
+          "title": "用離體（反证）",
+          "why_applies": "用宮飞化未回到主題太極，按「用不離體」不计入主題正向结构。",
+          "premises": [
+            {
+              "hop": {
+                "source": "申",
+                "stem": "庚",
+                "hua": "禄",
+                "star": "太阳",
+                "target": "寅",
+                "self": false,
+                "vis_self": true,
+                "role": "use",
+                "source_job": "田宅",
+                "target_job": "子女",
+                "opposite": "申"
+              }
+            }
+          ],
+          "relevant_paths": [],
+          "excluded_paths": [],
+          "exceptions": [],
+          "missing_conditions": [
+            "若该用宫在其他主题下成为体宫，需在该主题透镜下重新评估。"
+          ],
+          "why_not": [
+            {
+              "condition": "returns_to_body",
+              "satisfied": false,
+              "detail": "用宮落点不在主题太極域内"
+            }
+          ],
+          "sources": [
+            "梁若瑜 hot_195757（用不離體）"
+          ]
+        },
+        {
+          "structure_id": "N-detach-申-科",
+          "title": "用離體（反证）",
+          "why_applies": "用宮飞化未回到主題太極，按「用不離體」不计入主題正向结构。",
+          "premises": [
+            {
+              "hop": {
+                "source": "申",
+                "stem": "庚",
+                "hua": "科",
+                "star": "太阴",
+                "target": "子",
+                "self": false,
+                "vis_self": false,
+                "role": "use",
+                "source_job": "田宅",
+                "target_job": "疾厄",
+                "opposite": "午"
+              }
+            }
+          ],
+          "relevant_paths": [],
+          "excluded_paths": [],
+          "exceptions": [],
+          "missing_conditions": [
+            "若该用宫在其他主题下成为体宫，需在该主题透镜下重新评估。"
+          ],
+          "why_not": [
+            {
+              "condition": "returns_to_body",
+              "satisfied": false,
+              "detail": "用宮落点不在主题太極域内"
+            }
+          ],
+          "sources": [
+            "梁若瑜 hot_195757（用不離體）"
+          ]
+        },
+        {
+          "structure_id": "N-detach-申-忌",
+          "title": "用離體（反证）",
+          "why_applies": "用宮飞化未回到主題太極，按「用不離體」不计入主題正向结构。",
+          "premises": [
+            {
+              "hop": {
+                "source": "申",
+                "stem": "庚",
+                "hua": "忌",
+                "star": "天同",
+                "target": "子",
+                "self": false,
+                "vis_self": false,
+                "role": "use",
+                "source_job": "田宅",
+                "target_job": "疾厄",
+                "opposite": "午"
+              }
+            }
+          ],
+          "relevant_paths": [],
+          "excluded_paths": [],
+          "exceptions": [],
+          "missing_conditions": [
+            "若该用宫在其他主题下成为体宫，需在该主题透镜下重新评估。"
+          ],
+          "why_not": [
+            {
+              "condition": "returns_to_body",
+              "satisfied": false,
+              "detail": "用宮落点不在主题太極域内"
+            }
+          ],
+          "sources": [
+            "梁若瑜 hot_195757（用不離體）"
+          ]
+        }
+      ],
+      "counterevidence": [
+        {
+          "source": "巳",
+          "stem": "丁",
+          "hua": "禄",
+          "star": "太阴",
+          "target": "子",
+          "self": false,
+          "vis_self": false,
+          "role": "use",
+          "source_job": "命宫",
+          "target_job": "疾厄",
+          "opposite": "午"
+        },
+        {
+          "source": "巳",
+          "stem": "丁",
+          "hua": "权",
+          "star": "天同",
+          "target": "子",
+          "self": false,
+          "vis_self": false,
+          "role": "use",
+          "source_job": "命宫",
+          "target_job": "疾厄",
+          "opposite": "午"
+        },
+        {
+          "source": "巳",
+          "stem": "丁",
+          "hua": "科",
+          "star": "天机",
+          "target": "辰",
+          "self": false,
+          "vis_self": false,
+          "role": "use",
+          "source_job": "命宫",
+          "target_job": "兄弟",
+          "opposite": "戌"
+        },
+        {
+          "source": "巳",
+          "stem": "丁",
+          "hua": "忌",
+          "star": "巨门",
+          "target": "寅",
+          "self": false,
+          "vis_self": false,
+          "role": "use",
+          "source_job": "命宫",
+          "target_job": "子女",
+          "opposite": "申"
+        },
+        {
+          "source": "未",
+          "stem": "己",
+          "hua": "科",
+          "star": "天梁",
+          "target": "辰",
+          "self": false,
+          "vis_self": false,
+          "role": "use",
+          "source_job": "福德",
+          "target_job": "兄弟",
+          "opposite": "戌"
+        },
+        {
+          "source": "未",
+          "stem": "己",
+          "hua": "忌",
+          "star": "文曲",
+          "target": "亥",
+          "self": false,
+          "vis_self": false,
+          "role": "use",
+          "source_job": "福德",
+          "target_job": "迁移",
+          "opposite": "巳"
+        },
+        {
+          "source": "申",
+          "stem": "庚",
+          "hua": "禄",
+          "star": "太阳",
+          "target": "寅",
+          "self": false,
+          "vis_self": true,
+          "role": "use",
+          "source_job": "田宅",
+          "target_job": "子女",
+          "opposite": "申"
+        },
+        {
+          "source": "申",
+          "stem": "庚",
+          "hua": "科",
+          "star": "太阴",
+          "target": "子",
+          "self": false,
+          "vis_self": false,
+          "role": "use",
+          "source_job": "田宅",
+          "target_job": "疾厄",
+          "opposite": "午"
+        },
+        {
+          "source": "申",
+          "stem": "庚",
+          "hua": "忌",
+          "star": "天同",
+          "target": "子",
+          "self": false,
+          "vis_self": false,
+          "role": "use",
+          "source_job": "田宅",
+          "target_job": "疾厄",
+          "opposite": "午"
+        }
+      ],
+      "unresolved": [
+        {
+          "structure": "E3-辰-禄",
+          "reason": "single_origin",
+          "detail": "独立来源不足两个，不构成会同"
+        },
+        {
+          "structure": "E3-辰-权",
+          "reason": "single_origin",
+          "detail": "独立来源不足两个，不构成会同"
+        },
+        {
+          "structure": "E3-巳-权",
+          "reason": "single_origin",
+          "detail": "独立来源不足两个，不构成会同"
+        },
+        {
+          "structure": "E3-子-禄",
+          "reason": "single_origin",
+          "detail": "独立来源不足两个，不构成会同"
+        },
+        {
+          "structure": "E3-子-权",
+          "reason": "single_origin",
+          "detail": "独立来源不足两个，不构成会同"
+        },
+        {
+          "structure": "E3-子-科",
+          "reason": "single_origin",
+          "detail": "独立来源不足两个，不构成会同"
+        },
+        {
+          "structure": "E3-寅-忌",
+          "reason": "single_origin",
+          "detail": "独立来源不足两个，不构成会同"
+        },
+        {
+          "structure": "E3-寅-禄",
+          "reason": "single_origin",
+          "detail": "独立来源不足两个，不构成会同"
+        },
+        {
+          "structure": "E3-亥-忌",
+          "reason": "single_origin",
+          "detail": "独立来源不足两个，不构成会同"
+        },
+        {
+          "path": "追禄",
+          "code": "no_matching_hop",
+          "reason": "化星不在盘或无符合条件续化，链条终止"
+        },
+        {
+          "path": "追禄",
+          "code": "no_matching_hop",
+          "reason": "化星不在盘或无符合条件续化，链条终止"
+        },
+        {
+          "path": "追禄",
+          "code": "no_matching_hop",
+          "reason": "化星不在盘或无符合条件续化，链条终止"
+        },
+        {
+          "path": "追禄",
+          "code": "no_matching_hop",
+          "reason": "化星不在盘或无符合条件续化，链条终止"
+        }
+      ],
+      "school_audit": [
+        {
+          "family": "engine",
+          "kind": "shared",
+          "label": "共用结构（不随流派设置关闭）",
+          "permitted": true,
+          "note": ""
+        },
+        {
+          "family": "xu",
+          "kind": "school_specific",
+          "label": "徐氏飞宫专属",
+          "permitted": true,
+          "note": ""
+        },
+        {
+          "family": "liang",
+          "kind": "school_specific",
+          "label": "梁氏飞星专属",
+          "permitted": true,
+          "note": ""
+        },
+        {
+          "family": "qipu",
+          "kind": "school_specific",
+          "label": "忌星棋谱结构（二手资料可计算子集）",
+          "permitted": false,
+          "note": ""
+        },
+        {
+          "family": "cai",
+          "kind": "school_specific",
+          "label": "蔡氏钦天四化结构",
+          "permitted": false,
+          "note": "部分结构算子已实现（T049–T053）；高阶秘仪 T061 正文未取得，保持 blocked。"
+        },
+        {
+          "family": "he_luo",
+          "kind": "school_specific",
+          "label": "河洛理数结构（待证子集）",
+          "permitted": false,
+          "note": "待证子集（T059/T060 partial）；理数应用缺可核原典，不展开断法。"
+        },
+        {
+          "family": "zhongzhou",
+          "kind": "school_specific",
+          "label": "中州派排盘口径",
+          "permitted": false,
+          "note": ""
+        },
+        {
+          "family": "beipai",
+          "kind": "school_specific",
+          "label": "北派自化结构",
+          "permitted": false,
+          "note": ""
+        }
+      ],
+      "sources": [
+        "qintian 02-taiji（A01/A03 f02 立太极/中太极）",
+        "qintian verified-supplements §四（六体/六用/六亲/六事分组）",
+        "梁若瑜 hot_195757（串连四型/忌出/停止条件/路径重叠不重计）",
+        "qintian verified-supplements §二（忌沖見凶、祿權科照見吉）",
+        "qintian glossary/03/05（生年為體、飛宮自化為用）",
+        "qintian 09-dual-symbol（雙象組合；單象不湊雙象）"
+      ]
+    },
+    "source_readings": [],
+    "day_in_month": []
+  }
+}

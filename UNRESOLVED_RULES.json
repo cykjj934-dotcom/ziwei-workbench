@@ -1,0 +1,1099 @@
+{
+  "generated_at": "2026-12-02T17:16:50+0800",
+  "engine_version": "1.0.0",
+  "ruleset_version": "2026.12.02.2",
+  "policy": "凡梁氏公开原典未明文定义、输入条件缺失（如是否双胞胎）或读者来信生辰存疑者，一律显式隔离标注，绝不以后人臆测或他派规则静默替代。",
+  "unresolved_or_conditional_rules": [
+    {
+      "rule_id": "LR-010",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2C-QINTIAN-SIHUA",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_212500-cn.html · 文集P99 自化出与直接出辨析（本地归档237篇梁氏语料核验）",
+      "source_evidence_type": "CROSS_SCHOOL_BOUNDARY",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "unsupported_branch_notice",
+          "branch": "centrifugal_centripetal_self_hua"
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "unsupported_branch_notice",
+          "branch": "centrifugal_centripetal_self_hua"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "CENTRIFUGAL_CENTRIPETAL_EXCLUDED_IN_LIANG",
+          "polarity": "unsupported"
+        }
+      ],
+      "interpretation_template": "「离心自化／向心自化」属钦天四化（徐氏/蔡氏）术语，在本地已归档核验之梁氏237篇公开文献中未见采用；梁派主推理链统一按「本宫自化出」与「化入对宫直接出」判定（工作台钦天对照模块独立分层展示，不混入梁派主链）。",
+      "validation_cases": [
+        "SYNTH-CANON-01"
+      ],
+      "implementation_status": "UNSUPPORTED",
+      "title": "钦天/北派「离心自化／向心自化」跨派隔离边界",
+      "category": "four_transformations",
+      "question_links": [],
+      "limitations": [
+        "跨派术语，仅在切换至 xu/beipai 门派配置时开放参照，梁派引擎明确隔离。"
+      ]
+    },
+    {
+      "rule_id": "LR-042",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-H117791",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_117791-cn.html & hot_118540 & P144",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "ke_carrier_check"
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": "UNKNOWN",
+        "carrier_hua": [
+          "禄",
+          "忌"
+        ]
+      },
+      "positive_conditions": [
+        {
+          "op": "ke_carrier_check"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-004"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "KE_CARRIER_GATE_AND_ENTANGLEMENT",
+          "polarity": "conditional"
+        }
+      ],
+      "interpretation_template": "{palace}见化科（{star}）：科不得单独转忌，须借同宫之禄或忌带领（见忌成科忌纠缠，主拖拉反复但能缓厄）；跨宫带引与独立二跳细则原文未载明，保持 UNKNOWN。",
+      "validation_cases": [
+        "P143"
+      ],
+      "implementation_status": "PARTIALLY_VERIFIED",
+      "title": "化科载体闸门与科忌纠缠",
+      "category": "mixed_transformations",
+      "question_links": [
+        "Q01",
+        "Q02",
+        "R02",
+        "A1",
+        "A2"
+      ],
+      "limitations": [
+        "化科被带领后的跨宫匹配及专属二跳停止条件无梁氏原文判定式，仅输出载体闸门与同宫组合释义。"
+      ]
+    },
+    {
+      "rule_id": "LR-046",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-LIANG-09",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_283148-cn.html · 异化交会边界",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "ti_yong_relation",
+          "polarity": "mixed_candidate"
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "ti_yong_relation",
+          "polarity": "mixed_candidate"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [
+        "LR-004"
+      ],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "MIXED_TI_YONG_MEETING_CANDIDATE",
+          "polarity": "conditional"
+        }
+      ],
+      "interpretation_template": "《体用合一》(hot_283148) 分别于「吉化串连」与「凶化串连」单章内定义体用合一（同化吉聚或同星禄权交拱已归入吉化体用合一）；体用若呈一吉一凶异质或异星异化交会第三宫，原文无自动合并定式，保持待参候选（UNKNOWN）。",
+      "validation_cases": [
+        "SYNTH-CANON-01"
+      ],
+      "implementation_status": "PARTIALLY_VERIFIED",
+      "title": "吉凶异质或异星异化体用交会候选（保持 UNKNOWN 不自动合链）",
+      "category": "ti_yong_structure",
+      "question_links": [
+        "Q10",
+        "R04"
+      ],
+      "limitations": [
+        "同化吉聚与同星禄权交拱已归入 LR-044 吉化体用合一；一吉一凶异质或异星异化交会保持 UNKNOWN。"
+      ]
+    },
+    {
+      "rule_id": "LR-052",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2B-WIKISOURCE-QUANSHU",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_196405-cn.html & 《紫微斗数全书》看对宫",
+      "source_evidence_type": "CLASSICAL_TEXT",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "fact_exists",
+          "fact": "empty_palace_check"
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "fact_exists",
+          "fact": "empty_palace_check"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "EMPTY_PALACE_STEM_FLIGHT_VALID",
+          "polarity": "structural"
+        }
+      ],
+      "interpretation_template": "盘中无十四主星之空宫仍具完整天干地支，宫干飞化100%照常参与串连；星性可参考对宫，不使用无原文依据之借星打折数值。",
+      "validation_cases": [
+        "LIANG-JI-CHAIN-03"
+      ],
+      "implementation_status": "PARTIALLY_VERIFIED",
+      "title": "空宫宫干照常飞化与借星边界",
+      "category": "ti_yong_structure",
+      "question_links": [
+        "Q16"
+      ],
+      "limitations": [
+        "梁氏重宫干飞化而不采用三合派空宫借星力量折半约定。"
+      ]
+    },
+    {
+      "rule_id": "LR-060",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2E-HKO-CONVERSION",
+      "source_location": "https://www.hko.gov.hk/sc/gts/time/conversion.htm & hot_117577",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "disputed_convention_notice",
+          "convention": "year_month_boundary"
+        }
+      ],
+      "temporal_scope": [
+        "annual",
+        "monthly"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "disputed_convention_notice",
+          "convention": "year_month_boundary"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "YEAR_MONTH_BOUNDARY_CONFIGURABLE",
+          "polarity": "conditional"
+        }
+      ],
+      "interpretation_template": "流年换年默认采用农历正月初一（紫微通行口径），并提供立春换年（lichun）显式版本化开关；立春至春节间日期主动提示口径差异。",
+      "validation_cases": [
+        "SYNTH-CANON-01"
+      ],
+      "implementation_status": "DISPUTED",
+      "title": "流年/流月历法交界跨派分歧披露（正月初一 vs 立春）",
+      "category": "temporal_six_layers",
+      "question_links": [
+        "Q17",
+        "Q18",
+        "Q30",
+        "R07"
+      ],
+      "limitations": [
+        "梁氏公开文献默认按农历年/月叙述，未见专门裁断立春与正月初一动盘优劣之专文，故保留显式双配置并披露。"
+      ]
+    },
+    {
+      "rule_id": "LR-061",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-H487191",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_487191-cn.html · 学理小教室：论闰月",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "unsupported_branch_notice",
+          "branch": "leap_month_dynamic_board"
+        }
+      ],
+      "temporal_scope": [
+        "monthly",
+        "daily",
+        "hourly"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "unsupported_branch_notice",
+          "branch": "leap_month_dynamic_board"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "LEAP_MONTH_DYNAMIC_PALACE_UNKNOWN",
+          "polarity": "unsupported"
+        }
+      ],
+      "interpretation_template": "查询日期处于农历闰月时：梁氏《论闰月》(hot_487191) 区分「常规排盘（1-15日作当月、16-30日作下月）」与「梁师个人实务经验（上旬1-10日当月、下旬21-30日下月、中旬11-20日须双盘验事定盘）」，且仅规范本命安星而未定流月动盘换盘法；默认严格模式下显式标为 UNKNOWN。",
+      "validation_cases": [
+        "SYNTH-CANON-01"
+      ],
+      "implementation_status": "UNSUPPORTED",
+      "title": "闰月流月动盘换盘未决分支隔离",
+      "category": "temporal_six_layers",
+      "question_links": [
+        "Q19",
+        "R08",
+        "B1"
+      ],
+      "limitations": [
+        "不将本命闰月安星规则静默外推为流月动盘定论；闰月查询显式返回双候选与 UNKNOWN 状态。"
+      ]
+    },
+    {
+      "rule_id": "LR-062",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-H239585",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_239585-cn.html · 文集P130 流日飞化",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "unsupported_branch_notice",
+          "branch": "daily_stem_sihua_judgment"
+        }
+      ],
+      "temporal_scope": [
+        "daily"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "unsupported_branch_notice",
+          "branch": "daily_stem_sihua_judgment"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "DAILY_STEM_SIHUA_UNKNOWN",
+          "polarity": "unsupported"
+        }
+      ],
+      "interpretation_template": "文集P130(hot_239585) 认可「以流日之干〈用〉飞化归入流月〈体〉作断语」：本引擎运限层默认实现 `liang_p130_return`（取流日所踏原命盘宫干飞化归回流月体盘）；唯八字四柱历法流日天干飞化无梁氏原典依据，严格隔离标为 UNSUPPORTED。",
+      "validation_cases": [
+        "SYNTH-CANON-01"
+      ],
+      "implementation_status": "UNSUPPORTED",
+      "title": "历法四柱流日干飞化隔离与P130原盘宫干归流月体边界",
+      "category": "temporal_six_layers",
+      "question_links": [
+        "Q22",
+        "R11",
+        "B2"
+      ],
+      "limitations": [
+        "原盘宫干归流月体已在 temporal 引擎默认支持（liang_p130_return）；历法四柱日干飞化在梁派模式下保持隔离。"
+      ]
+    },
+    {
+      "rule_id": "LR-063",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-H117577",
+      "source_location": "https://www.transtar-csft-liang.url.tw/hot_117577-cn.html · 天地人三盘 7",
+      "source_evidence_type": "PRIMARY_DOCTRINE",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "unsupported_branch_notice",
+          "branch": "hourly_stem_sihua_judgment"
+        }
+      ],
+      "temporal_scope": [
+        "daily",
+        "hourly"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "unsupported_branch_notice",
+          "branch": "hourly_stem_sihua_judgment"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "HOURLY_STEM_SIHUA_UNKNOWN",
+          "polarity": "unsupported"
+        }
+      ],
+      "interpretation_template": "梁氏公开文献仅给出流时宫位起法（流日所在宫起子时），未给出流时干飞化断语实例；流时仅提供走位定位，不伪造时辰级事件断言。",
+      "validation_cases": [
+        "SYNTH-CANON-01"
+      ],
+      "implementation_status": "UNSUPPORTED",
+      "title": "流时干四化与日时层宫职重标未决分支隔离",
+      "category": "temporal_six_layers",
+      "question_links": [
+        "Q23",
+        "Q24",
+        "R12",
+        "B3",
+        "B5"
+      ],
+      "limitations": [
+        "流日/流时重标十二宫职属工程外推，流时飞化断语无梁氏一手例证，严格隔离为 UNSUPPORTED。"
+      ]
+    },
+    {
+      "rule_id": "LR-064",
+      "school_id": "liang",
+      "rule_version": "1.0.0",
+      "source_id": "SRC-2A-LIANG-16",
+      "source_location": "https://www.xinyi.hk/goods-2769.html & product_cg215560-cn.html",
+      "source_evidence_type": "BOOK_TOC_ONLY",
+      "prerequisites": [
+        {
+          "check": "school_active",
+          "school": "liang"
+        }
+      ],
+      "predicates": [
+        {
+          "op": "unsupported_branch_notice",
+          "branch": "copyrighted_book_exclusive_chapters"
+        }
+      ],
+      "temporal_scope": [
+        "natal"
+      ],
+      "subject_scope": [
+        "all"
+      ],
+      "body_palaces": [],
+      "use_palaces": [],
+      "carrier_constraints": {
+        "same_star": null,
+        "carrier_hua": []
+      },
+      "positive_conditions": [
+        {
+          "op": "unsupported_branch_notice",
+          "branch": "copyrighted_book_exclusive_chapters"
+        }
+      ],
+      "negative_conditions": [],
+      "exception_conditions": [],
+      "dependencies": [],
+      "continuation_conditions": [],
+      "termination_conditions": [],
+      "priority_source": "PRIMARY_LIANG_CORPUS_S01_S20",
+      "conclusions": [
+        {
+          "code": "COPYRIGHTED_BOOK_CHAPTERS_UNSUPPORTED",
+          "polarity": "unsupported"
+        }
+      ],
+      "interpretation_template": "仅在出版书目目录可见而官网237篇公开文献未披露具体条件之纸本专章，严格遵守版权与证据纪律，标记为 UNSUPPORTED 绝不凭目录臆造规则。",
+      "validation_cases": [
+        "SYNTH-CANON-01"
+      ],
+      "implementation_status": "UNSUPPORTED",
+      "title": "《道藏飞秘》《十二宫六七二象》未公开纸本专章隔离边界",
+      "category": "four_transformations",
+      "question_links": [
+        "Q39",
+        "Q40"
+      ],
+      "limitations": [
+        "书籍目录不构成规则实现依据；未合法取得公开授权全文之章节保持显式隔离。"
+      ]
+    }
+  ],
+  "question_resolution_ledger": [
+    {
+      "question_id": "Q01",
+      "topic": "科载体匹配条件",
+      "resolution_status": "PARTIALLY_VERIFIED",
+      "rule_ids": [
+        "LR-042"
+      ],
+      "source_ids": [
+        "SRC-2A-H117791",
+        "SRC-2A-H118540"
+      ],
+      "summary": "原文明定化科无法单独转忌，必须借化禄或化忌带领；同宫落点可列载体，跨宫带引与二跳细则原文未载明，严格保持 UNKNOWN 闸门。"
+    },
+    {
+      "question_id": "Q02",
+      "topic": "科忌纠缠的终止",
+      "resolution_status": "PARTIALLY_VERIFIED",
+      "rule_ids": [
+        "LR-042"
+      ],
+      "source_ids": [
+        "SRC-2A-H117791",
+        "SRC-2A-H250901"
+      ],
+      "summary": "科由忌带领成科忌纠缠（拖拉缓厄），续转完全依所附忌链自身停止三条件执行，不另造独立科链。"
+    },
+    {
+      "question_id": "Q03",
+      "topic": "迁移、父母忌出的后续",
+      "resolution_status": "VERIFIED",
+      "rule_ids": [
+        "LR-008",
+        "LR-025"
+      ],
+      "source_ids": [
+        "SRC-2A-H117575",
+        "SRC-2A-H119411",
+        "SRC-2A-H196405"
+      ],
+      "summary": "一手文献（196405/196882/222027/248001）铁证：四化入迁移或父母仅表社会舞台外显之出，绝不终止转忌或追禄/追忌，亦不额外多计一忌。"
+    },
+    {
+      "question_id": "Q04",
+      "topic": "不能追忌的精确条件",
+      "resolution_status": "VERIFIED",
+      "rule_ids": [
+        "LR-026",
+        "LR-027"
+      ],
+      "source_ids": [
+        "SRC-2A-H118554",
+        "SRC-2A-H119411",
+        "SRC-2A-LIANG-05"
+      ],
+      "summary": "斗数一得4与凶化纲要确证：二度/三度再度转忌须落宫坐生年忌/命忌、或获论事体用宫飞忌追入、或坐忌逢对宫忌出；无昌曲截断或空宫截断。"
+    },
+    {
+      "question_id": "Q05",
+      "topic": "追权能否单独续链",
+      "resolution_status": "VERIFIED",
+      "rule_ids": [
+        "LR-016",
+        "LR-040"
+      ],
+      "source_ids": [
+        "SRC-2A-H117791",
+        "SRC-2A-H118673"
+      ],
+      "summary": "化权属力量非因缘，绝不能单独转忌；必须同星曜逢禄带领（禄权交拱）或随同宫之忌合参（权忌争战）。"
+    },
+    {
+      "question_id": "Q06",
+      "topic": "同宫相迫与两头见忌计数",
+      "resolution_status": "VERIFIED",
+      "rule_ids": [
+        "LR-028",
+        "LR-029",
+        "LR-030"
+      ],
+      "source_ids": [
+        "SRC-2A-LIANG-05",
+        "SRC-2A-H195547",
+        "SRC-2A-H196405"
+      ],
+      "summary": "按独立肇因源（BY-忌及12宫G-branch-忌，上限13）取并集计数；转忌+0、本宫自化忌+0、路径重叠不双计；坐忌再化忌入对宫构成两头见忌则该宫干忌+1；无坐忌单向直接忌出对宫不算两头见忌。"
+    },
+    {
+      "question_id": "Q07",
+      "topic": "自化忌出的边界",
+      "resolution_status": "VERIFIED",
+      "rule_ids": [
+        "LR-005",
+        "LR-024",
+        "LR-031"
+      ],
+      "source_ids": [
+        "SRC-2A-H165123",
+        "SRC-2A-LIANG-05",
+        "SRC-2A-H172549"
+      ],
+      "summary": "先收录到达宫之合格坐忌与追忌，再由本宫自化忌出终止后续转忌（自化本身+0忌）；单忌自化消散不冲对宫，双忌以上自化削减冲对宫之力。"
+    },
+    {
+      "question_id": "Q08",
+      "topic": "三吉照的范围",
+      "resolution_status": "VERIFIED",
+      "rule_ids": [
+        "LR-049"
+      ],
+      "source_ids": [
+        "SRC-2A-LIANG-10",
+        "SRC-2A-H117577"
+      ],
+      "summary": "静盘论照专指禄权科坐福德三方（福、夫、迁）照命三方（财、官、命）；入田宅三方为吉化入库，照田宅三方为吉不入室；动盘兼论照大限/流年对宫。"
+    },
+    {
+      "question_id": "Q09",
+      "topic": "四组三方的宫位集合",
+      "resolution_status": "VERIFIED",
+      "rule_ids": [
+        "LR-049"
+      ],
+      "source_ids": [
+        "SRC-2A-LIANG-10",
+        "SRC-2A-H117577"
+      ],
+      "summary": "命三方(命财官·阳·我)、福德三方(福夫迁·阳·他)、田宅三方(田兄疾·阴·我·收藏)、交友三方(友父子·阴·他)四组完全确证。"
+    },
+    {
+      "question_id": "Q10",
+      "topic": "体用合一的条件",
+      "resolution_status": "VERIFIED",
+      "rule_ids": [
+        "LR-044",
+        "LR-045",
+        "LR-046"
+      ],
+      "source_ids": [
+        "SRC-2A-LIANG-09",
+        "SRC-2A-H195547"
+      ],
+      "summary": "吉化体用合一为体用同化交会第三宫；凶化体用合一含同宫相迫及同一对宫线两头见忌；混合异化交会列为 PARTIALLY_VERIFIED / UNKNOWN 候选。"
+    },
+    {
+      "question_id": "Q11",
+      "topic": "同星禄权交拱的来会与无效例外",
+      "resolution_status": "VERIFIED",
+      "rule_ids": [
+        "LR-016",
+        "LR-017"
+      ],
+      "source_ids": [
+        "SRC-2A-H118673",
+        "SRC-2A-LIANG-09"
+      ],
+      "summary": "跨宫禄权交拱必须同星曜且同实落点；若体用宫化权逢非体用宫同星化禄来会，该体用宫化权无效（hot_283148 #2）。"
+    },
+    {
+      "question_id": "Q12",
+      "topic": "用归于体的吉凶双分支",
+      "resolution_status": "VERIFIED",
+      "rule_ids": [
+        "LR-044",
+        "LR-045"
+      ],
+      "source_ids": [
+        "SRC-2A-LIANG-09"
+      ],
+      "summary": "用归于体分吉化（用宫禄权直入或禄转忌入体）与凶化（用宫化忌或忌转忌入体）两类，分别归入正向与反向体用链。"
+    },
+    {
+      "question_id": "Q13",
+      "topic": "用冲破体与生年忌冲体区分",
+      "resolution_status": "VERIFIED",
+      "rule_ids": [
+        "LR-045"
+      ],
+      "source_ids": [
+        "SRC-2A-LIANG-09",
+        "SRC-2A-LIANG-05"
+      ],
+      "summary": "用冲破体须由合格用宫起飞（首落点或转忌落体对宫）；仅生年忌坐体宫对宫单独标注「生年忌冲体」，两者并列去重。"
+    },
+    {
+      "question_id": "Q14",
+      "topic": "三吉坐照的四化层来源",
+      "resolution_status": "VERIFIED",
+      "rule_ids": [
+        "LR-049"
+      ],
+      "source_ids": [
+        "SRC-2A-LIANG-10",
+        "SRC-2A-H165124"
+      ],
+      "summary": "本命、大限、流年四化均可检视坐照关系，保留各边所属时间层与 source_id，不跨层混同计数。"
+    },
+    {
+      "question_id": "Q15",
+      "topic": "单忌分组的使用层级",
+      "resolution_status": "VERIFIED",
+      "rule_ids": [
+        "LR-032"
+      ],
+      "source_ids": [
+        "SRC-2A-H117787",
+        "SRC-2A-H165124"
+      ],
+      "summary": "本命与大限均明确适用单忌四组三方判读；流年以下仅陈述坐忌/冲忌事实与结构参考。"
+    },
+    {
+      "question_id": "Q16",
+      "topic": "空宫飞化与借星边界",
+      "resolution_status": "PARTIALLY_VERIFIED",
+      "rule_ids": [
+        "LR-052"
+      ],
+      "source_ids": [
+        "SRC-2A-H117577",
+        "SRC-2B-WIKISOURCE-QUANSHU"
+      ],
+      "summary": "梁派飞星以宫干四化为核心，空宫有宫干即正常飞化（如196405命乙卯空宫）；不使用无原文依据的借星打折数值系数。"
+    },
+    {
+      "question_id": "Q17",
+      "topic": "流年换年边界",
+      "resolution_status": "DISPUTED",
+      "rule_ids": [
+        "LR-060"
+      ],
+      "source_ids": [
+        "SRC-2A-H117577",
+        "SRC-2E-HKO-CONVERSION"
+      ],
+      "summary": "紫微及梁派默认以农历正月初一换年，同时提供显式版本化立春换年配置（lichun）供跨派与竞赛题对拍。"
+    },
+    {
+      "question_id": "Q18",
+      "topic": "流月换月边界",
+      "resolution_status": "DISPUTED",
+      "rule_ids": [
+        "LR-060"
+      ],
+      "source_ids": [
+        "SRC-2A-H117577",
+        "SRC-2A-H239585"
+      ],
+      "summary": "默认以农历初一换月，显式披露历法口径。"
+    },
+    {
+      "question_id": "Q19",
+      "topic": "闰月流月动盘处理",
+      "resolution_status": "UNSUPPORTED",
+      "rule_ids": [
+        "LR-061"
+      ],
+      "source_ids": [
+        "SRC-2A-H487191"
+      ],
+      "summary": "《论闰月》仅规定本命排盘（1-15本月、16-30下月、中旬双盘）；流月动盘遇闰月无梁氏明文，严格隔离为双候选（本月/下月）并标 UNKNOWN，绝不静默伪造。"
+    },
+    {
+      "question_id": "Q20",
+      "topic": "流日29/30日大小月与跨月",
+      "resolution_status": "VERIFIED",
+      "rule_ids": [
+        "LR-057"
+      ],
+      "source_ids": [
+        "SRC-2A-H165124",
+        "SRC-2A-H239585"
+      ],
+      "summary": "流日初一落流月顺时针下一宫，严格用 LunarMonth 校验大小月（小月29日止，拒绝第30日），次月初一重取新流月宫顺进一格。"
+    },
+    {
+      "question_id": "Q21",
+      "topic": "流时定位与过23点晚子换日",
+      "resolution_status": "VERIFIED",
+      "rule_ids": [
+        "LR-058"
+      ],
+      "source_ids": [
+        "SRC-2A-H117577",
+        "SRC-2A-H224855"
+      ],
+      "summary": "流日所在宫起子时顺行；P114明文确立过23:00算次日子时，zi23口径先推进有效日期再统一重算农历年月日与各层宫位。"
+    },
+    {
+      "question_id": "Q22",
+      "topic": "流日干四化归流月体",
+      "resolution_status": "UNSUPPORTED",
+      "rule_ids": [
+        "LR-062"
+      ],
+      "source_ids": [
+        "SRC-2A-H239585"
+      ],
+      "summary": "P130仅提及流日之干飞化归流月体之原则，未给取干来源（原宫干 vs 历法日干）与断语公式；严格隔离为 UNSUPPORTED 候选。"
+    },
+    {
+      "question_id": "Q23",
+      "topic": "流时干四化",
+      "resolution_status": "UNSUPPORTED",
+      "rule_ids": [
+        "LR-063"
+      ],
+      "source_ids": [
+        "SRC-2A-H117577"
+      ],
+      "summary": "梁氏公开文献无流时干飞化断语实例，梁派严格模式下流时仅作宫位走位，不生成流时飞化忌源。"
+    },
+    {
+      "question_id": "Q24",
+      "topic": "流月/流日/流时命宫定义",
+      "resolution_status": "VERIFIED",
+      "rule_ids": [
+        "LR-056",
+        "LR-057",
+        "LR-058",
+        "LR-063"
+      ],
+      "source_ids": [
+        "SRC-2A-H225376",
+        "SRC-2A-H239585"
+      ],
+      "summary": "流月锚点重标十二宫职有 P116/P129/P169 原文支持；流日与流时锚点重标十二宫职显式标注为工程外推（POSITION_ONLY_ANCHOR_EXTRAPOLATION）。"
+    },
+    {
+      "question_id": "Q25",
+      "topic": "大限起运岁与少小限衔接",
+      "resolution_status": "VERIFIED",
+      "rule_ids": [
+        "LR-053",
+        "LR-054"
+      ],
+      "source_ids": [
+        "SRC-2A-H165123",
+        "SRC-2A-H189809"
+      ],
+      "summary": "大限起运虚岁等于五行局数（2..6岁）；第二大限以前（1 <= 虚岁 < 局数+10）少小限寄于夫妻宫并以父母宫立太极。"
+    },
+    {
+      "question_id": "Q26",
+      "topic": "大限顺逆规则",
+      "resolution_status": "VERIFIED",
+      "rule_ids": [
+        "LR-053"
+      ],
+      "source_ids": [
+        "SRC-2A-H117577"
+      ],
+      "summary": "按生年地支阴阳配性别：阳男阴女顺行、阴男阳女逆行，与 iztro 388 例 100% 对拍一致。"
+    },
+    {
+      "question_id": "Q27",
+      "topic": "流年命宫与飞化取干",
+      "resolution_status": "VERIFIED",
+      "rule_ids": [
+        "LR-055"
+      ],
+      "source_ids": [
+        "SRC-2A-H117577",
+        "SRC-2A-H223981"
+      ],
+      "summary": "流年地支宫即流年命宫；P113铁证梁派流年飞化必用所踏原命盘宫干，绝不用流年太岁天干。"
+    },
+    {
+      "question_id": "Q28",
+      "topic": "流月寅方法与斗君法分派",
+      "resolution_status": "VERIFIED",
+      "rule_ids": [
+        "LR-056"
+      ],
+      "source_ids": [
+        "SRC-2A-H117577",
+        "SRC-2A-H239585"
+      ],
+      "summary": "梁派默认采用寅方法（流年盘与本命寅方同宫职处为正月），斗君法作为显式门派配置保留。"
+    },
+    {
+      "question_id": "Q29",
+      "topic": "时间盘跨派冲突裁决",
+      "resolution_status": "VERIFIED",
+      "rule_ids": [
+        "LR-055",
+        "LR-056",
+        "LR-057",
+        "LR-058"
+      ],
+      "source_ids": [
+        "SRC-2A-H223981",
+        "SRC-2C-IZTRO"
+      ],
+      "summary": "以显式 school/config 版本化配置隔离：梁派模式严格执行梁氏一手原文；通行/徐氏模式保留 iztro 对拍口径，绝不暗混。"
+    },
+    {
+      "question_id": "Q30",
+      "topic": "公历日期与农历年参数语义",
+      "resolution_status": "VERIFIED",
+      "rule_ids": [
+        "LR-055",
+        "LR-060"
+      ],
+      "source_ids": [
+        "SRC-2A-H117577"
+      ],
+      "summary": "标准查询接口统一接收精确公历日期时刻（YYYY-MM-DD[ HH:MM]）并自动换算所属农历年；底层农历年整数参数显式命名区分。"
+    },
+    {
+      "question_id": "Q31",
+      "topic": "直接输入农历生日支持",
+      "resolution_status": "VERIFIED",
+      "rule_ids": [
+        "LR-058",
+        "LR-061"
+      ],
+      "source_ids": [
+        "SRC-2A-H487191"
+      ],
+      "summary": "已实现 BirthData.from_lunar 与 chart_from_lunar（含真闰月、大小月29/30日与晚子校验）并在 CLI/UI 开放。"
+    },
+    {
+      "question_id": "Q32",
+      "topic": "真太阳时、历史时区与夏令时",
+      "resolution_status": "VERIFIED",
+      "rule_ids": [
+        "LR-058"
+      ],
+      "source_ids": [
+        "SRC-2E-HKO-CONVERSION"
+      ],
+      "summary": "已实现 ziwei_e/dst.py：完整支持 IANA 历史时区、1986-1991 大陆及港台历史夏令时、1988-04-10..17 分歧预警、Spencer/NOAA 均时差与时辰交界5分钟预警。"
+    },
+    {
+      "question_id": "Q33",
+      "topic": "感情、财运、官运专题与梁派分题体用",
+      "resolution_status": "VERIFIED",
+      "rule_ids": [
+        "LR-047",
+        "LR-048"
+      ],
+      "source_ids": [
+        "SRC-2A-LIANG-11",
+        "SRC-2A-H191051",
+        "SRC-2A-H203818"
+      ],
+      "summary": "完整映射梁派七大格局（家道、财产、事业、健康、读书、寿元、根器）与 P66/P67/P70 十一项分题选宫指引（结婚/离婚/婚姻相处/置产/现金周转/官运等），旧通用入口显式标注 convention。"
+    },
+    {
+      "question_id": "Q34",
+      "topic": "七大主题体用与搭桥宫核定",
+      "resolution_status": "VERIFIED",
+      "rule_ids": [
+        "LR-047"
+      ],
+      "source_ids": [
+        "SRC-2A-LIANG-11"
+      ],
+      "summary": "逐字核对独门心法10七大格局体、用、搭桥宫（事业补入兄弟搭桥并按 source_id 去重；后天财产显式支持财官友与交友三方说明）。"
+    },
+    {
+      "question_id": "Q35",
+      "topic": "必要宫位与辅助宫位语义",
+      "resolution_status": "VERIFIED",
+      "rule_ids": [
+        "LR-047",
+        "LR-048"
+      ],
+      "source_ids": [
+        "SRC-2A-LIANG-11",
+        "SRC-2A-H191051"
+      ],
+      "summary": "体用宫主成敗（必要相关宫位），搭桥宫仅助追禄不主成败（辅助宫位）；P66/P67逐题列表作为选宫范围指引而非强制合取（required_conjunction=False）。"
+    }
+  ],
+  "documented_case_ambiguities": [
+    {
+      "case_id": "LIANG-CASE-P112-LIMITATION",
+      "source_id": "SRC-2A-H224855",
+      "input_type": "documented_source_input_ambiguity",
+      "chart_inputs": {
+        "raw_post_text": "民国67年(1978戊午)农历11月4日晚上23:00后 女"
+      },
+      "rule_version": "2026.12.02.2",
+      "expected_palace_facts": {
+        "post_claim": "交友戊天机忌会生年忌于命"
+      },
+      "expected_transformation_edges": [],
+      "expected_intermediate_chain": [],
+      "expected_conclusion": "原帖读者自报生辰与内文宫干在 zi23/zi00 下均存在排盘输入不一致，诚实标为 INPUT_UNVERIFIED，不硬改生日或规则。",
+      "exceptions": [
+        "INPUT_UNVERIFIED"
+      ],
+      "actual_output": {
+        "status": "ABSTAIN_INPUT_UNVERIFIED"
+      },
+      "status": "DOCUMENTED_LIMITATION",
+      "discrepancy_explanation": "读者来信生辰或时辰记录误差，保留审计记录而不强行拟合。"
+    }
+  ]
+}
